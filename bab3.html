@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 3 Cara Berubahnya | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#4c1d95,#7c3aed 55%,#6d28d9)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#4c1d95;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.chip{background:#fff;border-radius:.9rem;padding:8px 4px;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.08)}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+</style>
+</head>
+<body data-halaman="bab3">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-violet-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-font"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-violet-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">الْمُعْرَبَاتُ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">CARA BERUBAHNYA</h1>
+      <p class="font-semibold text-slate-600">(Ada yang bunyinya, ada yang hurufnya)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-violet-800 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 3</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="border-2 border-dashed border-violet-300 rounded-3xl p-5 bg-violet-50/60 text-center">
+      <p class="arab text-2xl">الْمُعْرَبَاتُ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ</p>
+      <p class="text-sm text-slate-600 mt-2">Kata yang akhirannya berubah itu ada dua macam: ada yang berubah <strong>bunyi akhirnya</strong>, ada yang berubah <strong>huruf akhirnya</strong>.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-sm">
+      <div class="rounded-3xl p-5 bg-violet-50 border-2 border-violet-200">
+        <p class="font-bold text-violet-700"><i class="fa-solid fa-font"></i> Bunyinya yang berubah</p>
+        <p class="arab text-3xl text-center mt-2">الطَّالِبُ، الطَّالِبَ، الطَّالِبِ</p>
+        <p class="text-slate-600 text-center">Hurufnya tetap sama, cuma bunyi akhirnya ganti u, a, i.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-pink-50 border-2 border-pink-200">
+        <p class="font-bold text-pink-700"><i class="fa-solid fa-a"></i> Hurufnya yang berubah</p>
+        <p class="arab text-3xl text-center mt-2">الْمُسْلِمُونَ، الْمُسْلِمِينَ</p>
+        <p class="text-slate-600 text-center">Huruf di belakangnya ikut berganti, wawu jadi ya.</p>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">
+      Masing-masing ada 4 macam, <span class="text-violet-700">klik kotaknya</span>
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-4 items-start">
+
+      <!-- HARAKAT -->
+      <div>
+        <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('harakat',this)">
+          <div class="flex justify-between items-start">
+            <div><p class="arab text-4xl font-bold">يُعْرَبُ بِالْحَرَكَاتِ</p><p class="font-extrabold">BERUBAH BUNYINYA</p></div>
+            <i class="fa-solid fa-font text-3xl text-violet-500"></i>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">Akhirnya cuma ganti bunyi u, a, i. Ada 4 macam kata.</p>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk melihatnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-harakat" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-violet-50 rounded-2xl p-2">فَالَّذِي يُعْرَبُ بِالْحَرَكَاتِ أَرْبَعَةُ أَنْوَاعٍ: الِاسْمُ الْمُفْرَدُ، وَجَمْعُ التَّكْسِيرِ، وَجَمْعُ الْمُؤَنَّثِ السَّالِمُ، وَالْفِعْلُ الْمُضَارِعُ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ</p>
+          <p class="baris"><span class="nomor bg-violet-500">1</span><span><span class="arab text-2xl">الِاسْمُ الْمُفْرَدُ</span><strong>Kata benda tunggal</strong><span class="arab text-2xl">الطَّالِبُ، الطَّالِبَ، الطَّالِبِ</span></span></p>
+          <p class="baris"><span class="nomor bg-violet-500">2</span><span><span class="arab text-2xl">جَمْعُ التَّكْسِيرِ</span><strong>Jamak yang bentuknya berubah</strong><span class="arab text-2xl">الرِّجَالُ، الرِّجَالَ، الرِّجَالِ</span></span></p>
+          <p class="baris"><span class="nomor bg-violet-500">3</span><span><span class="arab text-2xl">جَمْعُ الْمُؤَنَّثِ السَّالِمُ</span><strong>Jamak perempuan</strong><span class="arab text-2xl">الطَّالِبَاتُ، الطَّالِبَاتِ</span></span></p>
+          <p class="baris"><span class="nomor bg-violet-500">4</span><span><span class="arab text-2xl">الْفِعْلُ الْمُضَارِعُ</span><strong>Kata kerja sekarang</strong>, yang belakangnya tidak ada tambahan<span class="arab text-2xl">يَكْتُبُ، لَنْ يَكْتُبَ، لَمْ يَكْتُبْ</span></span></p>
+          <div class="bg-red-50 border-2 border-dashed border-red-300 rounded-2xl p-3">
+            <p class="font-bold text-red-600">Hati-hati, ada yang beda sendiri:</p>
+            <p class="mt-1">Jamak perempuan bunyi a-nya pakai kasrah: <span class="arab text-2xl">رَأَيْتُ الطَّالِبَاتِ</span></p>
+            <p class="arab text-xl mt-1">وَكُلُّهَا تُرْفَعُ بِالضَّمَّةِ، وَتُنْصَبُ بِالْفَتْحَةِ، وَتُخْفَضُ بِالْكَسْرَةِ، وَتُجْزَمُ بِالسُّكُونِ، إِلَّا جَمْعَ الْمُؤَنَّثِ السَّالِمَ، فَإِنَّهُ يُنْصَبُ بِالْكَسْرَةِ</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- HURUF -->
+      <div>
+        <div class="kotak-jenis bg-pink-50 text-pink-800" onclick="buka('huruf',this)">
+          <div class="flex justify-between items-start">
+            <div><p class="arab text-4xl font-bold">يُعْرَبُ بِالْحُرُوفِ</p><p class="font-extrabold">BERUBAH HURUFNYA</p></div>
+            <i class="fa-solid fa-a text-3xl text-pink-500"></i>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">Huruf di belakangnya ikut berganti. Ada 4 macam kata.</p>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk melihatnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-huruf" class="detail bg-white border-2 border-pink-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-pink-50 rounded-2xl p-2">وَالَّذِي يُعْرَبُ بِالْحُرُوفِ أَرْبَعَةُ أَنْوَاعٍ: التَّثْنِيَةُ، وَجَمْعُ الْمُذَكَّرِ السَّالِمُ، وَالْأَسْمَاءُ الْخَمْسَةُ، وَالْأَفْعَالُ الْخَمْسَةُ</p>
+          <p class="baris"><span class="nomor bg-pink-500">1</span><span><span class="arab text-2xl">التَّثْنِيَةُ</span><strong>Berdua</strong>. Bunyi u pakai alif, bunyi a dan i pakai ya<span class="arab text-2xl">الطَّالِبَانِ، الطَّالِبَيْنِ</span></span></p>
+          <p class="baris"><span class="nomor bg-pink-500">2</span><span><span class="arab text-2xl">جَمْعُ الْمُذَكَّرِ السَّالِمُ</span><strong>Jamak laki-laki</strong>. Bunyi u pakai wawu, bunyi a dan i pakai ya<span class="arab text-2xl">الْمُسْلِمُونَ، الْمُسْلِمِينَ</span></span></p>
+          <p class="baris"><span class="nomor bg-pink-500">3</span><span><span class="arab text-2xl">الْأَسْمَاءُ الْخَمْسَةُ</span><strong>Lima kata khusus</strong>: أب، أخ، حم، فو، ذو. Bunyi u pakai wawu, a pakai alif, i pakai ya<span class="arab text-2xl">أَبُوكَ، أَبَاكَ، أَبِيكَ</span></span></p>
+          <p class="baris"><span class="nomor bg-pink-500">4</span><span><span class="arab text-2xl">الْأَفْعَالُ الْخَمْسَةُ</span><strong>Lima kata kerja khusus</strong>. Bunyi u nunnya tetap, bunyi a dan mati nunnya dibuang, حَذْفُ النُّونِ<span class="arab text-2xl">يَكْتُبُونَ، لَنْ يَكْتُبُوا، لَمْ يَكْتُبُوا</span></span></p>
+        </div>
+      </div>
+    </div>
+
+    <!-- TABEL -->
+    <div class="bg-white border-2 border-violet-200 rounded-3xl p-5">
+      <p class="text-center font-extrabold text-violet-900">TABEL YANG HURUFNYA BERUBAH</p>
+      <div class="overflow-x-auto mt-3">
+      <table class="w-full text-sm text-center min-w-[520px]">
+        <tr class="bg-gradient-to-r from-violet-500 to-purple-600 text-white">
+          <th class="p-3 text-left rounded-tl-3xl">Macam kata</th><th>Bunyi u</th><th>Bunyi a</th><th>Bunyi i</th><th class="rounded-tr-3xl">Mati</th></tr>
+        <tr class="border-b"><td class="p-3 text-left font-bold">Berdua<br><span class="arab text-lg">التَّثْنِيَةُ</span></td>
+          <td class="arab text-xl p-3">الطَّالِبَانِ</td><td class="arab text-xl p-3">الطَّالِبَيْنِ</td><td class="arab text-xl p-3">بِالطَّالِبَيْنِ</td><td>-</td></tr>
+        <tr class="border-b bg-violet-50"><td class="p-3 text-left font-bold">Jamak laki-laki<br><span class="arab text-lg">جَمْعُ الْمُذَكَّرِ السَّالِمُ</span></td>
+          <td class="arab text-xl p-3">الْمُسْلِمُونَ</td><td class="arab text-xl p-3">الْمُسْلِمِينَ</td><td class="arab text-xl p-3">بِالْمُسْلِمِينَ</td><td>-</td></tr>
+        <tr class="border-b"><td class="p-3 text-left font-bold">Lima kata khusus<br><span class="arab text-lg">الْأَسْمَاءُ الْخَمْسَةُ</span></td>
+          <td class="arab text-xl p-3">أَبُوكَ</td><td class="arab text-xl p-3">أَبَاكَ</td><td class="arab text-xl p-3">أَبِيكَ</td><td>-</td></tr>
+        <tr class="bg-violet-50"><td class="p-3 text-left font-bold">Lima kata kerja<br><span class="arab text-lg">الْأَفْعَالُ الْخَمْسَةُ</span></td>
+          <td class="arab text-xl p-3">يَكْتُبُونَ</td><td class="arab text-xl p-3">لَنْ يَكْتُبُوا</td><td>-</td><td class="arab text-xl p-3">لَمْ يَكْتُبُوا</td></tr>
+      </table>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 text-center text-sm">
+      <div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5">
+        <p class="arab text-3xl">رَأَيْتُ الطَّالِبَاتِ</p>
+        <p class="font-bold mt-2">Jamak perempuan</p>
+        <p class="text-slate-500">Harusnya bunyi a, ternyata bunyi i</p></div>
+      <div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5">
+        <p class="arab text-3xl">مَرَرْتُ بِأَحْمَدَ</p>
+        <p class="font-bold mt-2">Nama Ahmad</p>
+        <p class="text-slate-500">Harusnya bunyi i, ternyata bunyi a. Namanya الِاسْمُ الَّذِي لَا يَنْصَرِفُ</p></div>
+      <div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5">
+        <p class="arab text-3xl">لَمْ يَدْعُ</p>
+        <p class="font-bold mt-2">Kata kerja berakhir huruf lemah</p>
+        <p class="text-slate-500">Huruf terakhirnya dibuang, الْحَذْفُ</p></div>
+    </div>
+  </div>
+
+  <!-- CONTOH KLIK -->
+  <div class="bg-gradient-to-r from-slate-900 to-violet-900 text-white p-6 text-center">
+    <p class="text-sm text-violet-200">Klik katanya, lihat cara berubahnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('thalib',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">الطَّالِبُ</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Bunyinya</span></button>
+      <button onclick="kata('muslimun',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">الْمُسْلِمُونَ</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Hurufnya</span></button>
+      <button onclick="kata('thalibat',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">الطَّالِبَاتُ</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Bunyinya</span></button>
+      <button onclick="kata('yaktubun',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">يَكْتُبُونَ</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Hurufnya</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">4 macam berubah bunyinya, 4 macam berubah hurufnya</p>
+  </div>
+</div>
+
+<a href="bab4.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 4: Kata Kerja</a>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+function buka(nama, kotak){
+  const d = document.getElementById('detail-' + nama);
+  const sudah = d.classList.contains('muncul');
+  document.querySelectorAll('.detail').forEach(x => x.classList.remove('muncul'));
+  document.querySelectorAll('.kotak-jenis').forEach(x => x.classList.remove('terbuka'));
+  if(!sudah){ d.classList.add('muncul'); kotak.classList.add('terbuka'); }
+}
+
+const isiKata = {
+thalib:{warna:'text-violet-600',latar:'bg-violet-50',judul:'الطَّالِبُ — الِاسْمُ الْمُفْرَدُ',
+isi:`<p>Kata benda tunggal, berubah <strong>bunyinya</strong>.</p>
+<p class="arab text-2xl mt-2">الطَّالِبُ، الطَّالِبَ، الطَّالِبِ</p>
+<p class="mt-1">Hurufnya sama persis, yang ganti cuma bunyi akhirnya: dhammah, fathah, kasrah.</p>`},
+muslimun:{warna:'text-pink-600',latar:'bg-pink-50',judul:'الْمُسْلِمُونَ — جَمْعُ الْمُذَكَّرِ السَّالِمُ',
+isi:`<p>Jamak laki-laki, berubah <strong>hurufnya</strong>.</p>
+<p class="arab text-2xl mt-2">الْمُسْلِمُونَ، الْمُسْلِمِينَ</p>
+<p class="mt-1">Bunyi u pakai wawu, bunyi a dan i pakai ya. Hurufnya yang berganti.</p>`},
+thalibat:{warna:'text-violet-600',latar:'bg-violet-50',judul:'الطَّالِبَاتُ — جَمْعُ الْمُؤَنَّثِ السَّالِمُ',
+isi:`<p>Jamak perempuan, berubah <strong>bunyinya</strong>.</p>
+<p class="arab text-2xl mt-2">الطَّالِبَاتُ، رَأَيْتُ الطَّالِبَاتِ</p>
+<p class="mt-1">Hati-hati: bunyi a-nya tidak pakai fathah, tapi pakai kasrah. Ini pengecualian.</p>`},
+yaktubun:{warna:'text-pink-600',latar:'bg-pink-50',judul:'يَكْتُبُونَ — الْأَفْعَالُ الْخَمْسَةُ',
+isi:`<p>Lima kata kerja khusus, berubah <strong>hurufnya</strong>.</p>
+<p class="arab text-2xl mt-2">يَكْتُبُونَ، لَنْ يَكْتُبُوا، لَمْ يَكْتُبُوا</p>
+<p class="mt-1">Bunyi u nunnya tetap ada. Bunyi a dan mati nunnya dibuang, namanya حَذْفُ النُّونِ.</p>`}
+};
+
+function kata(nama, tombol){
+  const kotak = document.getElementById('penjelasan-kata');
+  const sudah = tombol.classList.contains('bg-white/20');
+  document.querySelectorAll('.kata-btn').forEach(x => x.classList.remove('bg-white/20','ring-2','ring-amber-300'));
+  if(sudah){ kotak.classList.add('hidden'); return; }
+  tombol.classList.add('bg-white/20','ring-2','ring-amber-300');
+  const k = isiKata[nama];
+  kotak.innerHTML = `<p class="arab text-3xl font-bold ${k.warna}">${k.judul}</p>
+  <div class="text-sm leading-relaxed mt-2 ${k.latar} rounded-2xl p-4">${k.isi}</div>`;
+  kotak.classList.remove('hidden'); kotak.classList.add('naik');
+}
+</script>
+</body>
+</html>
