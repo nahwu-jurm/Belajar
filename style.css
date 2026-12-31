@@ -1,7 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Amiri:wght@400;700&display=swap');
 
 body{font-family:'Poppins',sans-serif;background:#fff9ec;color:#1e293b;margin:0;min-height:100vh}
-.arab{font-family:'Amiri',serif;direction:rtl;line-height:2.1}
+
+/* Tulisan Arab: tinggi baris dibuat longgar dan dipaksa,
+   supaya harakat tidak bertumpuk dengan baris lain */
+.arab{font-family:'Amiri',serif;direction:rtl;line-height:2 !important}
+p.arab,span.arab{display:block}
+span.arab.inline{display:inline}
+.arab .arab{display:inline}
+
+/* Arab besar di judul kotak, beri ruang atas bawah */
+.kotak-jenis p.arab{line-height:1.75 !important;padding:6px 0 2px;margin:0}
+
+/* Contoh Arab di dalam daftar tanda, taruh di baris sendiri */
+.baris .arab{display:block;line-height:1.8 !important;margin-top:2px}
+.baris{align-items:flex-start !important}
+
+/* Arab di dalam kalimat Indonesia, jangan terlalu tinggi */
+p .arab,span .arab,small .arab{display:inline;line-height:1.6 !important}
+
 @keyframes naik{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
 .naik{animation:naik .5s ease both}
 .kartu{transition:.25s}
