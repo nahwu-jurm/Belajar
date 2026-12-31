@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 10 'Athof | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#365314,#65a30d 55%,#16a34a)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#365314;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab10">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-lime-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-link"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-lime-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْعَطْفِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">'ATHOF</h1>
+      <p class="font-semibold text-slate-600">(Kata sambung, huruf 'athof ada sepuluh)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-lime-900 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 10</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-lime-400 rounded-3xl p-5 bg-lime-50/60">
+        <span class="bg-lime-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">حُرُوفُ الْعَطْفِ</span></span>
+        <p class="arab text-2xl text-center mt-3">عَشَرَةٌ، وَهِيَ: الْوَاوُ، وَالْفَاءُ، وَثُمَّ، وَأَوْ، وَأَمْ، وَإِمَّا، وَبَلْ، وَلَا، وَلَكِنْ، وَحَتَّى فِي بَعْضِ الْمَوَاضِعِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Huruf 'athof ada sepuluh.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">'Athof itu menyambung kata sesudahnya ke kata sebelumnya. Yang disambung namanya ma'thuf 'alaih, yang menyambung namanya ma'thuf. I'rabnya ikut yang sebelumnya.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ زَيْدٌ وَعَمْرٌو</span><span>Zaid dan Amr berdiri. Dua-duanya rofa' dhommah</span></p>
+          <p class="baris"><span class="arab text-2xl">رَأَيْتُ زَيْدًا وَعَمْرًا</span><span>Saya melihat Zaid dan Amr. Dua-duanya nashob fathah</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="kotak-jenis bg-lime-50 text-lime-800" onclick="buka('huruf',this)">
+        <p class="arab text-5xl font-bold">حُرُوفُ الْعَطْفِ</p>
+        <p class="font-extrabold">HURUF 'ATHOF, ada 10</p>
+        <p class="arab text-3xl text-center mt-2">وَ، فَ، ثُمَّ، أَوْ، أَمْ</p>
+        <p class="text-center font-bold text-sm mt-2">Klik untuk sepuluhnya <i class="fa-solid fa-chevron-down putar"></i></p>
+      </div>
+      <div id="detail-huruf" class="detail bg-white border-2 border-lime-300 rounded-3xl p-4 mt-3">
+        <table class="text-sm text-center">
+          <tr class="bg-gradient-to-r from-lime-600 to-green-600 text-white">
+            <th class="text-left rounded-tl-2xl">Huruf</th><th>Artinya</th><th class="rounded-tr-2xl">Contoh</th></tr>
+          <tr class="border-b"><td class="arab text-xl">الْوَاوُ</td><td class="text-left">Dan</td><td class="arab text-xl">جَاءَ زَيْدٌ وَعَمْرٌو</td></tr>
+          <tr class="border-b bg-lime-50"><td class="arab text-xl">الْفَاءُ</td><td class="text-left">Lalu, langsung</td><td class="arab text-xl">جَاءَ زَيْدٌ فَعَمْرٌو</td></tr>
+          <tr class="border-b"><td class="arab text-xl">ثُمَّ</td><td class="text-left">Kemudian, selang lama</td><td class="arab text-xl">جَاءَ زَيْدٌ ثُمَّ عَمْرٌو</td></tr>
+          <tr class="border-b bg-lime-50"><td class="arab text-xl">أَوْ</td><td class="text-left">Atau</td><td class="arab text-xl">جَاءَ زَيْدٌ أَوْ عَمْرٌو</td></tr>
+          <tr class="border-b"><td class="arab text-xl">أَمْ</td><td class="text-left">Atau, sesudah pertanyaan</td><td class="arab text-xl">أَزَيْدٌ عِنْدَكَ أَمْ عَمْرٌو</td></tr>
+          <tr class="border-b bg-lime-50"><td class="arab text-xl">إِمَّا</td><td class="text-left">Entah, atau</td><td class="arab text-xl">جَاءَ إِمَّا زَيْدٌ وَإِمَّا عَمْرٌو</td></tr>
+          <tr class="border-b"><td class="arab text-xl">بَلْ</td><td class="text-left">Bahkan, melainkan</td><td class="arab text-xl">مَا جَاءَ زَيْدٌ بَلْ عَمْرٌو</td></tr>
+          <tr class="border-b bg-lime-50"><td class="arab text-xl">لَا</td><td class="text-left">Bukan</td><td class="arab text-xl">جَاءَ زَيْدٌ لَا عَمْرٌو</td></tr>
+          <tr class="border-b"><td class="arab text-xl">لَكِنْ</td><td class="text-left">Tetapi</td><td class="arab text-xl">مَا جَاءَ زَيْدٌ لَكِنْ عَمْرٌو</td></tr>
+          <tr class="bg-lime-50"><td class="arab text-xl">حَتَّى</td><td class="text-left">Sampai, di sebagian tempat</td><td class="arab text-xl">أَكَلْتُ السَّمَكَةَ حَتَّى رَأْسَهَا</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <p class="arab text-2xl text-center bg-slate-100 rounded-3xl p-4">فَإِنْ عَطَفْتَ بِهَا عَلَى مَرْفُوعٍ رَفَعْتَ، أَوْ عَلَى مَنْصُوبٍ نَصَبْتَ، أَوْ عَلَى مَخْفُوضٍ خَفَضْتَ، أَوْ عَلَى مَجْزُومٍ جَزَمْتَ</p>
+    <p class="text-center text-sm text-slate-600 -mt-3">Kalau kamu 'athofkan ke yang rofa', rofa'kan. Ke yang nashob, nashobkan. Ke yang khofadh, khofadhkan. Ke yang jazm, jazmkan.</p>
+
+    <div class="bg-white border-2 border-lime-300 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-lime-900">CONTOH KITABNYA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-lime-600 to-green-600 text-white">
+          <th class="text-left rounded-tl-2xl">I'rab</th><th>Ma'thuf 'alaih</th><th>Ma'thuf</th><th class="rounded-tr-2xl">Kalimatnya</th></tr>
+        <tr class="border-b"><td class="text-left font-bold text-emerald-700">Rofa'</td>
+          <td class="arab text-xl">زَيْدٌ</td><td class="arab text-xl">عَمْرٌو</td><td class="arab text-xl">قَامَ زَيْدٌ وَعَمْرٌو</td></tr>
+        <tr class="border-b bg-lime-50"><td class="text-left font-bold text-amber-700">Nashob</td>
+          <td class="arab text-xl">زَيْدًا</td><td class="arab text-xl">عَمْرًا</td><td class="arab text-xl">رَأَيْتُ زَيْدًا وَعَمْرًا</td></tr>
+        <tr class="border-b"><td class="text-left font-bold text-sky-700">Khofadh</td>
+          <td class="arab text-xl">زَيْدٍ</td><td class="arab text-xl">عَمْرٍو</td><td class="arab text-xl">مَرَرْتُ بِزَيْدٍ وَعَمْرٍو</td></tr>
+        <tr class="bg-lime-50"><td class="text-left font-bold text-red-600">Jazm</td>
+          <td class="arab text-xl">يَقُمْ</td><td class="arab text-xl">يَقْعُدْ</td><td class="arab text-xl">زَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ</td></tr>
+      </table>
+      <p class="text-sm text-slate-500 text-center mt-3">Yang jazm itu fi'il mudhori', karena isim tidak bisa jazm.</p>
+    </div>
+
+    <div class="grid md:grid-cols-3 gap-4 text-center text-sm">
+      <div class="bg-lime-50 border-2 border-lime-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ زَيْدٌ وَعَمْرٌو</p>
+        <p class="font-bold text-lime-700 mt-2">Wawu, bersama</p>
+        <p class="text-slate-500">Zaid dan Amr datang, tidak jelas siapa duluan</p></div>
+      <div class="bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ زَيْدٌ فَعَمْرٌو</p>
+        <p class="font-bold text-emerald-700 mt-2">Fa', langsung</p>
+        <p class="text-slate-500">Zaid datang, lalu Amr langsung sesudahnya</p></div>
+      <div class="bg-teal-50 border-2 border-teal-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ زَيْدٌ ثُمَّ عَمْرٌو</p>
+        <p class="font-bold text-teal-700 mt-2">Tsumma, selang lama</p>
+        <p class="text-slate-500">Zaid datang, kemudian Amr, ada jarak waktunya</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-lime-900 text-white p-6 text-center">
+    <p class="text-sm text-lime-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('rofa',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-lime-100" style="line-height:1.9">قَامَ زَيْدٌ وَعَمْرٌو</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Rofa'</span></button>
+      <button onclick="kata('nashob',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-lime-100" style="line-height:1.9">رَأَيْتُ زَيْدًا وَعَمْرًا</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Nashob</span></button>
+      <button onclick="kata('khofadh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-lime-100" style="line-height:1.9">مَرَرْتُ بِزَيْدٍ وَعَمْرٍو</span>
+        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Khofadh</span></button>
+      <button onclick="kata('jazm',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-lime-100" style="line-height:1.9">لَمْ يَقُمْ وَلَمْ يَقْعُدْ</span>
+        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Jazm</span></button>
+      <button onclick="kata('aw',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-lime-100" style="line-height:1.9">جَاءَ زَيْدٌ أَوْ عَمْرٌو</span>
+        <span class="block bg-lime-600 text-white text-xs font-bold rounded-full px-3 py-1">Aw, atau</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Huruf 'athof ada sepuluh, ma'thuf ikut ma'thuf 'alaihnya</p>
+  </div>
+</div>
+
+<a href="bab11.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 11: Taukid</a>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+rofa:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'قَامَ زَيْدٌ وَعَمْرٌو — Rofa\'',
+isi:`<p>Zaid dan Amr berdiri. زَيْدٌ ma'thuf 'alaih, fa'il rofa' dhommah.</p>
+<p class="mt-2">عَمْرٌو ma'thuf, ikut rofa' dhommah.</p>`},
+nashob:{warna:'text-amber-600',latar:'bg-amber-50',judul:'رَأَيْتُ زَيْدًا وَعَمْرًا — Nashob',
+isi:`<p>Saya melihat Zaid dan Amr. زَيْدًا maf'ul bih nashob fathah.</p>
+<p class="mt-2">عَمْرًا ma'thuf, ikut nashob fathah.</p>`},
+khofadh:{warna:'text-sky-700',latar:'bg-sky-50',judul:'مَرَرْتُ بِزَيْدٍ وَعَمْرٍو — Khofadh',
+isi:`<p>Saya lewat dekat Zaid dan Amr. زَيْدٍ sesudah huruf jar, khofadh kasroh.</p>
+<p class="mt-2">عَمْرٍو ma'thuf, ikut khofadh kasroh.</p>`},
+jazm:{warna:'text-red-600',latar:'bg-red-50',judul:'زَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ — Jazm',
+isi:`<p>Zaid tidak berdiri dan tidak duduk.</p>
+<p class="mt-2">يَقُمْ jazm sukun karena لَمْ, يَقْعُدْ ma'thuf ikut jazm sukun.</p>`},
+aw:{warna:'text-lime-700',latar:'bg-lime-50',judul:'جَاءَ زَيْدٌ أَوْ عَمْرٌو — Aw',
+isi:`<p>Zaid atau Amr datang. أَوْ huruf 'athof artinya atau.</p>
+<p class="mt-2">عَمْرٌو ma'thuf, ikut rofa' dhommah seperti زَيْدٌ.</p>`}
+};
+</script>
+</body>
+</html>
