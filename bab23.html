@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 23 Maf'ul Ma'ah | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#134e4a,#0d9488 55%,#0891b2)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#134e4a;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+</style>
+</head>
+<body data-halaman="bab23">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-teal-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-user-group"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-teal-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْمَفْعُولِ مَعَهُ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MAF'UL MA'AH</h1>
+      <p class="font-semibold text-slate-600">(Bersama siapa, wawu ma'iyyah)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-teal-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 23</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-teal-300 rounded-3xl p-5 bg-teal-50/60">
+        <span class="bg-teal-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْمَفْعُولُ مَعَهُ</span></span>
+        <p class="arab text-2xl text-center mt-3">هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ لِبَيَانِ مَنْ فُعِلَ مَعَهُ الْفِعْلُ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Maf'ul ma'ah adalah isim yang nashob, yang disebutkan untuk menjelaskan siapa yang pekerjaan itu dilakukan bersamanya.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Sesudah wawu yang artinya <strong>bersama</strong>, bukan wawu yang artinya dan. Wawu itu namanya wawu ma'iyyah.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">جَاءَ الْأَمِيرُ وَالْجَيْشَ</span><span>Amir datang bersama pasukan. الْجَيْشَ nashob fathah</span></p>
+          <p class="baris"><span class="arab text-2xl">اِسْتَوَى الْمَاءُ وَالْخَشَبَةَ</span><span>Air rata bersama kayu itu</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Contoh kitabnya, <span class="text-teal-700">klik kotaknya</span></p>
+
+    <div class="grid md:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-teal-50 text-teal-800" onclick="buka('jaisy',this)">
+          <p class="arab text-4xl font-bold">وَالْجَيْشَ</p>
+          <p class="font-extrabold">BERSAMA PASUKAN</p>
+          <p class="arab text-3xl text-center mt-2">جَاءَ الْأَمِيرُ وَالْجَيْشَ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-jaisy" class="detail bg-white border-2 border-teal-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Amir datang bersama pasukan.</p>
+          <p class="baris"><span><span class="arab text-2xl">جَاءَ</span>fi'il madhi</span></p>
+          <p class="baris"><span><span class="arab text-2xl">الْأَمِيرُ</span>fa'il, rofa' dhommah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">وَالْجَيْشَ</span>wawu ma'iyyah, الْجَيْشَ maf'ul ma'ah nashob fathah</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-cyan-50 text-cyan-800" onclick="buka('khasyabah',this)">
+          <p class="arab text-4xl font-bold">وَالْخَشَبَةَ</p>
+          <p class="font-extrabold">BERSAMA KAYU</p>
+          <p class="arab text-3xl text-center mt-2">اِسْتَوَى الْمَاءُ وَالْخَشَبَةَ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-khasyabah" class="detail bg-white border-2 border-cyan-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Air rata bersama kayu itu, maksudnya airnya naik sampai setinggi kayu.</p>
+          <p class="baris"><span><span class="arab text-2xl">اِسْتَوَى</span>fi'il madhi</span></p>
+          <p class="baris"><span><span class="arab text-2xl">الْمَاءُ</span>fa'il, rofa' dhommah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">وَالْخَشَبَةَ</span>wawu ma'iyyah, الْخَشَبَةَ maf'ul ma'ah nashob fathah</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-teal-50 border-2 border-teal-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ الْأَمِيرُ وَالْجَيْشَ</p>
+        <p class="font-bold text-teal-700 mt-2">Wawu ma'iyyah, bersama</p>
+        <p class="text-slate-500">الْجَيْشَ nashob fathah, maf'ul ma'ah</p></div>
+      <div class="bg-lime-50 border-2 border-lime-400 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ الْأَمِيرُ وَالْجَيْشُ</p>
+        <p class="font-bold text-lime-700 mt-2">Wawu 'athof, dan, Bab 10</p>
+        <p class="text-slate-500">الْجَيْشُ rofa' dhommah, ikut الْأَمِيرُ</p></div>
+    </div>
+    <p class="text-center text-sm text-slate-500 -mt-2">Bedanya cuma harakat akhirnya: fathah bersama, dhommah dan.</p>
+
+    <p class="arab text-xl text-center bg-slate-100 rounded-3xl p-4">وَأَمَّا خَبَرُ كَانَ وَأَخَوَاتِهَا، وَاسْمُ إِنَّ وَأَخَوَاتِهَا، فَقَدْ تَقَدَّمَ ذِكْرُهُمَا فِي الْمَرْفُوعَاتِ، وَكَذَلِكَ التَّوَابِعُ فَقَدْ تَقَدَّمَتْ هُنَاكَ</p>
+    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5 text-sm">
+      <p class="text-center font-extrabold text-sky-900">MANSHUBAT SUDAH SELESAI</p>
+      <p class="text-slate-600 mt-2 text-center">Khobar kana dan isim inna sudah dibahas di Bab 8, tabi' sudah dibahas di Bab 9 sampai 12. Jadi manshubat lima belas sudah lengkap semua.</p>
+      <div class="flex flex-wrap justify-center gap-2 mt-3 font-bold text-xs">
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Maf'ul bih 14</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Mashdar 15</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Dzhorof 16</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Hal 17</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Tamyiz 18</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Istitsna' 19</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Laa 20</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Munada 21</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Maf'ul min ajlih 22</span>
+        <span class="bg-white rounded-full px-3 py-1 shadow-sm">Maf'ul ma'ah 23</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-teal-900 text-white p-6 text-center">
+    <p class="text-sm text-teal-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('jaisy',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">جَاءَ الْأَمِيرُ وَالْجَيْشَ</span>
+        <span class="block bg-teal-500 text-white text-xs font-bold rounded-full px-3 py-1">Maf'ul ma'ah</span></button>
+      <button onclick="kata('khasyabah',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">اِسْتَوَى الْمَاءُ وَالْخَشَبَةَ</span>
+        <span class="block bg-cyan-600 text-white text-xs font-bold rounded-full px-3 py-1">Maf'ul ma'ah</span></button>
+      <button onclick="kata('nahr',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">سِرْتُ وَالنَّهْرَ</span>
+        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Maf'ul ma'ah</span></button>
+      <button onclick="kata('athof',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">جَاءَ الْأَمِيرُ وَالْجَيْشُ</span>
+        <span class="block bg-lime-600 text-white text-xs font-bold rounded-full px-3 py-1">'Athof</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Maf'ul ma'ah sesudah wawu bersama</p>
+  </div>
+</div>
+
+<a href="bab24.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 24: Makhfudhatul Asma'</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+jaisy:{warna:'text-teal-700',latar:'bg-teal-50',judul:'جَاءَ الْأَمِيرُ وَالْجَيْشَ — Maf\'ul ma\'ah',
+isi:`<p>Amir datang bersama pasukan.</p>
+<p class="mt-2">الْجَيْشَ maf'ul ma'ah, nashob fathah, sesudah wawu ma'iyyah.</p>`},
+khasyabah:{warna:'text-cyan-700',latar:'bg-cyan-50',judul:'اِسْتَوَى الْمَاءُ وَالْخَشَبَةَ — Maf\'ul ma\'ah',
+isi:`<p>Air rata bersama kayu itu, naik sampai setinggi kayu.</p>
+<p class="mt-2">الْخَشَبَةَ maf'ul ma'ah, nashob fathah.</p>`},
+nahr:{warna:'text-sky-700',latar:'bg-sky-50',judul:'سِرْتُ وَالنَّهْرَ — Maf\'ul ma\'ah',
+isi:`<p>Saya berjalan menyusuri sungai, bersama sungai.</p>
+<p class="mt-2">النَّهْرَ maf'ul ma'ah, nashob fathah.</p>`},
+athof:{warna:'text-lime-700',latar:'bg-lime-50',judul:'جَاءَ الْأَمِيرُ وَالْجَيْشُ — \'Athof',
+isi:`<p>Amir dan pasukan datang. Wawunya wawu 'athof, artinya dan.</p>
+<p class="mt-2">الْجَيْشُ rofa' dhommah, ikut الْأَمِيرُ. Beda dengan maf'ul ma'ah yang fathah.</p>`}
+};
+</script>
+</body>
+</html>
