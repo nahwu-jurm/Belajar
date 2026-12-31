@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 21 Munada | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#581c87,#9333ea 55%,#7c3aed)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#581c87;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab21">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-purple-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-bullhorn"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-purple-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْمُنَادَى</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MUNADA</h1>
+      <p class="font-semibold text-slate-600">(Yang dipanggil, yaa...)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-purple-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 21</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-purple-300 rounded-3xl p-5 bg-purple-50/60">
+        <span class="bg-purple-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْمُنَادَى</span></span>
+        <p class="arab text-2xl text-center mt-3">خَمْسَةُ أَنْوَاعٍ: الْمُفْرَدُ الْعَلَمُ، وَالنَّكِرَةُ الْمَقْصُودَةُ، وَالنَّكِرَةُ غَيْرُ الْمَقْصُودَةِ، وَالْمُضَافُ، وَالشَّبِيهُ بِالْمُضَافِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Munada ada lima macam.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Munada itu yang dipanggil, biasanya pakai يَا. Dua macam dibangun dhommah, tiga macam nashob.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">يَا زَيْدُ</span><span>Wahai Zaid. Dhommah tanpa tanwin</span></p>
+          <p class="baris"><span class="arab text-2xl">يَا عَبْدَ اللهِ</span><span>Wahai Abdullah. Fathah, nashob</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="arab text-2xl text-center bg-slate-100 rounded-3xl p-4">فَأَمَّا الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ فَيُبْنَيَانِ عَلَى الضَّمِّ مِنْ غَيْرِ تَنْوِينٍ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Dua yang dibangun dhommah, <span class="text-purple-700">klik kotaknya</span></p>
+
+    <div class="grid md:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-purple-50 text-purple-800" onclick="buka('alam',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-purple-500">1</span>
+          <div><p class="arab text-3xl font-bold">الْمُفْرَدُ الْعَلَمُ</p>
+          <p class="font-extrabold">MUFROD 'ALAM</p>
+          <p class="text-sm text-slate-600">Satu kata, nama</p></div></div>
+          <p class="arab text-4xl text-center mt-2">يَا زَيْدُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-alam" class="detail bg-white border-2 border-purple-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Dibangun dhommah tanpa tanwin, يُبْنَى عَلَى الضَّمِّ.</p>
+          <p class="baris"><span><span class="arab text-2xl">يَا زَيْدُ</span>wahai Zaid</span></p>
+          <p class="baris"><span><span class="arab text-2xl">يَا مُحَمَّدُ</span>wahai Muhammad</span></p>
+          <p class="baris"><span><span class="arab text-2xl">يَا فَاطِمَةُ</span>wahai Fatimah</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('maqshudah',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-violet-500">2</span>
+          <div><p class="arab text-3xl font-bold">النَّكِرَةُ الْمَقْصُودَةُ</p>
+          <p class="font-extrabold">NAKIROH MAQSHUDAH</p>
+          <p class="text-sm text-slate-600">Nakiroh, tapi orangnya tertentu</p></div></div>
+          <p class="arab text-4xl text-center mt-2">يَا رَجُلُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-maqshudah" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Dibangun dhommah tanpa tanwin juga.</p>
+          <p class="baris"><span><span class="arab text-2xl">يَا رَجُلُ</span>wahai laki-laki, maksudnya laki-laki yang di depan saya ini</span></p>
+          <p class="baris"><span><span class="arab text-2xl">يَا طَالِبُ</span>wahai siswa, yang saya maksud kamu</span></p>
+          <p class="bg-violet-50 rounded-2xl p-3">Karena orangnya tertentu, hukumnya seperti nama.</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="arab text-2xl text-center bg-slate-100 rounded-3xl p-4">وَالثَّلَاثَةُ الْبَاقِيَةُ مَنْصُوبَةٌ لَا غَيْرُ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Tiga sisanya nashob, tidak boleh lain</p>
+
+    <div class="grid lg:grid-cols-3 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-fuchsia-50 text-fuchsia-800" onclick="buka('ghoiru',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-fuchsia-500">3</span>
+          <div><p class="arab text-3xl font-bold">النَّكِرَةُ غَيْرُ الْمَقْصُودَةِ</p>
+          <p class="font-extrabold">NAKIROH GHOIRU MAQSHUDAH</p>
+          <p class="text-sm text-slate-600">Nakiroh, orangnya tidak tertentu</p></div></div>
+          <p class="arab text-4xl text-center mt-2">يَا رَجُلًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-ghoiru" class="detail bg-white border-2 border-fuchsia-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Nashob fathah pakai tanwin.</p>
+          <p class="baris"><span><span class="arab text-2xl">يَا رَجُلًا خُذْ بِيَدِي</span>wahai laki-laki, siapa saja, tolong saya. Orang buta yang memanggil siapa saja yang lewat</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-pink-50 text-pink-800" onclick="buka('mudhof',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-pink-500">4</span>
+          <div><p class="arab text-3xl font-bold">الْمُضَافُ</p>
+          <p class="font-extrabold">MUDHOF</p>
+          <p class="text-sm text-slate-600">Disandarkan ke kata sesudahnya</p></div></div>
+          <p class="arab text-4xl text-center mt-2">يَا عَبْدَ اللهِ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-mudhof" class="detail bg-white border-2 border-pink-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Nashob fathah.</p>
+          <p class="baris"><span><span class="arab text-2xl">يَا عَبْدَ اللهِ</span>wahai Abdullah. عَبْدَ mudhof nashob, اللهِ mudhof ilaih khofadh</span></p>
+          <p class="baris"><span><span class="arab text-2xl">يَا طَالِبَ الْعِلْمِ</span>wahai penuntut ilmu</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-rose-50 text-rose-800" onclick="buka('syabih',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-rose-500">5</span>
+          <div><p class="arab text-3xl font-bold">الشَّبِيهُ بِالْمُضَافِ</p>
+          <p class="font-extrabold">SYABIH BIL MUDHOF</p>
+          <p class="text-sm text-slate-600">Mirip mudhof</p></div></div>
+          <p class="arab text-4xl text-center mt-2">يَا طَالِعًا جَبَلًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-syabih" class="detail bg-white border-2 border-rose-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Nashob fathah pakai tanwin.</p>
+          <p class="baris"><span><span class="arab text-2xl">يَا طَالِعًا جَبَلًا</span>wahai yang naik gunung. طَالِعًا nashob, جَبَلًا maf'ul bihnya</span></p>
+          <p class="baris"><span><span class="arab text-2xl">يَا حَسَنًا وَجْهُهُ</span>wahai yang tampan wajahnya</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white border-2 border-purple-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-purple-900">TABEL RINGKASANNYA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-purple-600 to-violet-600 text-white">
+          <th class="text-left rounded-tl-2xl">Macam</th><th>Contoh</th><th class="rounded-tr-2xl">Hukumnya</th></tr>
+        <tr class="border-b"><td class="text-left font-bold">Mufrod 'alam</td>
+          <td class="arab text-xl">يَا زَيْدُ</td><td>Dibangun dhommah</td></tr>
+        <tr class="border-b bg-purple-50"><td class="text-left font-bold">Nakiroh maqshudah</td>
+          <td class="arab text-xl">يَا رَجُلُ</td><td>Dibangun dhommah</td></tr>
+        <tr class="border-b"><td class="text-left font-bold">Nakiroh ghoiru maqshudah</td>
+          <td class="arab text-xl">يَا رَجُلًا</td><td>Nashob</td></tr>
+        <tr class="border-b bg-purple-50"><td class="text-left font-bold">Mudhof</td>
+          <td class="arab text-xl">يَا عَبْدَ اللهِ</td><td>Nashob</td></tr>
+        <tr class="bg-purple-50"><td class="text-left font-bold">Syabih bil mudhof</td>
+          <td class="arab text-xl">يَا طَالِعًا جَبَلًا</td><td>Nashob</td></tr>
+      </table>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-violet-50 border-2 border-violet-300 rounded-3xl p-5">
+        <p class="arab text-3xl">يَا رَجُلُ</p>
+        <p class="font-bold text-violet-700 mt-2">Maqshudah, dhommah</p>
+        <p class="text-slate-500">Wahai laki-laki, maksudnya kamu yang di depan saya</p></div>
+      <div class="bg-fuchsia-50 border-2 border-fuchsia-300 rounded-3xl p-5">
+        <p class="arab text-3xl">يَا رَجُلًا</p>
+        <p class="font-bold text-fuchsia-700 mt-2">Ghoiru maqshudah, nashob</p>
+        <p class="text-slate-500">Wahai laki-laki, siapa saja yang mendengar</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-purple-900 text-white p-6 text-center">
+    <p class="text-sm text-purple-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('zaid',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-purple-100" style="line-height:1.9">يَا زَيْدُ</span>
+        <span class="block bg-purple-500 text-white text-xs font-bold rounded-full px-3 py-1">Mufrod 'alam</span></button>
+      <button onclick="kata('rajulu',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-purple-100" style="line-height:1.9">يَا رَجُلُ</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Maqshudah</span></button>
+      <button onclick="kata('rajulan',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-purple-100" style="line-height:1.9">يَا رَجُلًا</span>
+        <span class="block bg-fuchsia-500 text-white text-xs font-bold rounded-full px-3 py-1">Ghoiru maqshudah</span></button>
+      <button onclick="kata('abdullah',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-purple-100" style="line-height:1.9">يَا عَبْدَ اللهِ</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Mudhof</span></button>
+      <button onclick="kata('thali',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-purple-100" style="line-height:1.9">يَا طَالِعًا جَبَلًا</span>
+        <span class="block bg-rose-500 text-white text-xs font-bold rounded-full px-3 py-1">Syabih bil mudhof</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Munada ada lima, dua dhommah tiga nashob</p>
+  </div>
+</div>
+
+<a href="bab22.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 22: Maf'ul Min Ajlih</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+zaid:{warna:'text-purple-600',latar:'bg-purple-50',judul:'يَا زَيْدُ — Mufrod \'alam',
+isi:`<p>Wahai Zaid. Satu kata dan nama.</p>
+<p class="mt-2">Dibangun dhommah tanpa tanwin, يُبْنَى عَلَى الضَّمِّ.</p>`},
+rajulu:{warna:'text-violet-600',latar:'bg-violet-50',judul:'يَا رَجُلُ — Nakiroh maqshudah',
+isi:`<p>Wahai laki-laki, maksudnya kamu yang di depan saya.</p>
+<p class="mt-2">Dibangun dhommah tanpa tanwin, seperti nama.</p>`},
+rajulan:{warna:'text-fuchsia-600',latar:'bg-fuchsia-50',judul:'يَا رَجُلًا — Nakiroh ghoiru maqshudah',
+isi:`<p>Wahai laki-laki, siapa saja. Orangnya tidak tertentu.</p>
+<p class="mt-2">Nashob fathah pakai tanwin.</p>`},
+abdullah:{warna:'text-pink-600',latar:'bg-pink-50',judul:'يَا عَبْدَ اللهِ — Mudhof',
+isi:`<p>Wahai Abdullah. عَبْدَ mudhof, nashob fathah.</p>
+<p class="mt-2">اللهِ mudhof ilaih, khofadh kasroh.</p>`},
+thali:{warna:'text-rose-600',latar:'bg-rose-50',judul:'يَا طَالِعًا جَبَلًا — Syabih bil mudhof',
+isi:`<p>Wahai yang naik gunung. طَالِعًا nashob fathah pakai tanwin.</p>
+<p class="mt-2">جَبَلًا maf'ul bihnya, jadi mirip mudhof karena ada kata sesudahnya yang berkaitan.</p>`}
+};
+</script>
+</body>
+</html>
