@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bab 3 Tanda-Tanda I'rab | Ajurrumiyyah</title>
+<title>Bab 3 Fi'il | Ajurrumiyyah</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="style.css?v=3">
@@ -11,21 +11,20 @@
 .poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
 .kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
 background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
-linear-gradient(135deg,#713f12,#ca8a04 55%,#a16207)}
+linear-gradient(135deg,#7c2d12,#ea580c 55%,#dc2626)}
 .kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
 background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
-.judul-putih{display:inline-block;background:#fff8e7;color:#713f12;border-radius:1.4rem;
+.judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;
 padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
 .kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
 .kotak-jenis.terbuka{border-color:currentColor}
+.chip{background:#fff;border-radius:.9rem;padding:8px 4px;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.08)}
 .detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
 .nomor{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;
 display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
 .baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
-.lencana{width:64px;height:64px;border-radius:50%;color:#fff;font-weight:800;font-size:13px;
-display:flex;align-items:center;justify-content:center;text-align:center;box-shadow:0 6px 14px rgba(0,0,0,.2);flex-shrink:0;line-height:1.15}
 </style>
 </head>
 <body data-halaman="bab3">
@@ -36,193 +35,168 @@ display:flex;align-items:center;justify-content:center;text-align:center;box-sha
 <div class="poster naik">
 
   <div class="kepala-poster">
-    <p class="text-yellow-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-signs-post"></i> <i class="fa-solid fa-star"></i></p>
-    <p class="arab text-5xl sm:text-6xl font-bold text-yellow-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ</p>
+    <p class="text-orange-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-person-running"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-orange-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْأَفْعَالِ</p>
     <div class="judul-putih mt-2">
-      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">TANDA-TANDA I'RAB</h1>
-      <p class="font-semibold text-slate-600">(Tandanya apa saja, ini daftarnya)</p>
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">FI'IL</h1>
+      <p class="font-semibold text-slate-600">(Madhi, mudhori', dan amr)</p>
     </div>
-    <p class="relative z-10 inline-block bg-yellow-800 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 3</p>
+    <p class="relative z-10 inline-block bg-orange-800 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 3</p>
   </div>
 
   <div class="p-4 sm:p-6 space-y-5">
-    <div class="border-2 border-dashed border-yellow-400 rounded-3xl p-5 bg-yellow-50/70 text-center">
-      <p class="text-sm text-slate-600">Kemarin kita tahu akhir kata bisa <strong>rofa', nashob, khofadh</strong>, atau <strong>jazm</strong>. Sekarang kita belajar tandanya apa saja. Jumlahnya tidak sama: rofa' 4, nashob 5, khofadh 3, jazm 2.</p>
-      <div class="flex flex-wrap justify-center gap-2 mt-3 font-extrabold">
-        <span class="bg-emerald-500 text-white rounded-full px-4 py-1.5">Rofa' 4 tanda</span>
-        <span class="bg-amber-500 text-white rounded-full px-4 py-1.5">Nashob 5 tanda</span>
-        <span class="bg-sky-500 text-white rounded-full px-4 py-1.5">Khofadh 3 tanda</span>
-        <span class="bg-red-500 text-white rounded-full px-4 py-1.5">Jazm 2 tanda</span>
-      </div>
+    <div class="border-2 border-dashed border-orange-300 rounded-3xl p-5 bg-orange-50/60 text-center">
+      <p class="arab text-2xl">الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ</p>
+      <p class="text-sm text-slate-600 mt-2">Fi'il itu ada tiga: <strong>madhi</strong> yang sudah lewat, <strong>mudhori'</strong> yang sekarang atau akan datang, dan <strong>amr</strong> perintah.</p>
     </div>
 
-    <p class="text-center font-extrabold text-lg text-slate-700">Klik kotaknya untuk melihat tandanya</p>
-
-    <div class="grid sm:grid-cols-2 gap-4 items-start">
-
-      <!-- ROFA -->
+    <div class="grid md:grid-cols-3 gap-4 items-start">
       <div>
-        <div class="kotak-jenis bg-emerald-50 text-emerald-800" onclick="buka('rofa',this)">
-          <div class="flex justify-between items-start">
-            <div><p class="arab text-5xl font-bold">الرَّفْعُ</p><p class="font-extrabold">ROFA'</p>
-            <p class="text-sm font-semibold text-emerald-600">tandanya dhommah</p></div>
-            <span class="lencana bg-emerald-500">dhom<br>mah</span>
-          </div>
-          <p class="text-sm text-slate-600 mt-2">Untuk fa'il dan mubtada'. Tandanya ada 4.</p>
-          <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
+        <div class="kotak-jenis bg-slate-100 text-slate-800" onclick="buka('madhi',this)">
+          <p class="arab text-5xl font-bold text-center">ضَرَبَ</p>
+          <p class="font-extrabold text-center mt-1">MADHI</p>
+          <p class="text-sm text-slate-600 text-center">Sudah lewat, telah memukul</p>
+          <p class="text-center font-bold text-sm mt-3">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
-        <div id="detail-rofa" class="detail bg-white border-2 border-emerald-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="arab text-2xl text-center bg-emerald-50 rounded-2xl p-2">لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ</p>
-          <p class="baris"><span class="nomor bg-emerald-500">1</span><span><span class="arab text-2xl">الضَّمَّةُ</span><strong>Dhommah</strong>, yang paling sering<span class="arab text-2xl">الطَّالِبُ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">2</span><span><span class="arab text-2xl">الْوَاوُ</span><strong>Wawu</strong>, untuk jamak mudzakkar salim<span class="arab text-2xl">الْمُسْلِمُونَ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">3</span><span><span class="arab text-2xl">الْأَلِفُ</span><strong>Alif</strong>, untuk tatsniyah, berdua<span class="arab text-2xl">الطَّالِبَانِ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">4</span><span><span class="arab text-2xl">النُّونُ</span><strong>Tetapnya nun</strong>, untuk af'alul khomsah<span class="arab text-2xl">يَكْتُبُونَ</span></span></p>
+        <div id="detail-madhi" class="detail bg-white border-2 border-slate-300 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-slate-100 rounded-2xl p-2">فَالْمَاضِي مَفْتُوحُ الْآخِرِ أَبَدًا</p>
+          <p>Fi'il madhi itu akhirnya <strong>fathah terus</strong>, tidak berubah.</p>
+          <p class="arab text-2xl text-center">ضَرَبَ، كَتَبَ، ذَهَبَ، جَاءَ</p>
         </div>
       </div>
 
-      <!-- NASHOB -->
       <div>
-        <div class="kotak-jenis bg-amber-50 text-amber-800" onclick="buka('nashob',this)">
-          <div class="flex justify-between items-start">
-            <div><p class="arab text-5xl font-bold">النَّصْبُ</p><p class="font-extrabold">NASHOB</p>
-            <p class="text-sm font-semibold text-amber-600">tandanya fathah</p></div>
-            <span class="lencana bg-amber-500">fat<br>hah</span>
-          </div>
-          <p class="text-sm text-slate-600 mt-2">Untuk maf'ul bih. Tandanya ada 5.</p>
-          <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
+        <div class="kotak-jenis bg-emerald-50 text-emerald-800" onclick="buka('mudhori',this)">
+          <p class="arab text-5xl font-bold text-center">يَضْرِبُ</p>
+          <p class="font-extrabold text-center mt-1">MUDHORI'</p>
+          <p class="text-sm text-slate-600 text-center">Sekarang atau akan datang, sedang memukul</p>
+          <p class="text-center font-bold text-sm mt-3">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
-        <div id="detail-nashob" class="detail bg-white border-2 border-amber-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="arab text-2xl text-center bg-amber-50 rounded-2xl p-2">وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الْفَتْحَةُ، وَالْأَلِفُ، وَالْكَسْرَةُ، وَالْيَاءُ، وَحَذْفُ النُّونِ</p>
-          <p class="baris"><span class="nomor bg-amber-500">1</span><span><span class="arab text-2xl">الْفَتْحَةُ</span><strong>Fathah</strong>, yang paling sering<span class="arab text-2xl">الطَّالِبَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">2</span><span><span class="arab text-2xl">الْأَلِفُ</span><strong>Alif</strong>, untuk asma'ul khomsah<span class="arab text-2xl">رَأَيْتُ أَبَاكَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">3</span><span><span class="arab text-2xl">الْكَسْرَةُ</span><strong>Kasroh</strong>, untuk jamak muannats salim<span class="arab text-2xl">رَأَيْتُ الطَّالِبَاتِ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">4</span><span><span class="arab text-2xl">الْيَاءُ</span><strong>Ya'</strong>, untuk tatsniyah dan jamak mudzakkar salim<span class="arab text-2xl">الْمُسْلِمِينَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">5</span><span><span class="arab text-2xl">حَذْفُ النُّونِ</span><strong>Dibuangnya nun</strong>, untuk af'alul khomsah<span class="arab text-2xl">لَنْ يَكْتُبُوا</span></span></p>
+        <div id="detail-mudhori" class="detail bg-white border-2 border-emerald-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-emerald-50 rounded-2xl p-2">وَالْمُضَارِعُ مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ، يَجْمَعُهَا قَوْلُكَ: أَنَيْتُ، وَهُوَ مَرْفُوعٌ أَبَدًا، حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ</p>
+          <p>Fi'il mudhori' itu huruf pertamanya salah satu dari empat huruf <span class="arab text-xl">أَنَيْتُ</span>:</p>
+          <div class="grid grid-cols-2 gap-2 text-center">
+            <div class="chip"><p class="arab text-2xl">أَضْرِبُ</p><small>saya</small></div>
+            <div class="chip"><p class="arab text-2xl">نَضْرِبُ</p><small>kami</small></div>
+            <div class="chip"><p class="arab text-2xl">يَضْرِبُ</p><small>dia laki-laki</small></div>
+            <div class="chip"><p class="arab text-2xl">تَضْرِبُ</p><small>kamu</small></div>
+          </div>
+          <p>Asalnya <strong>rofa' dhommah terus</strong>, sampai masuk amil nashob atau amil jazm.</p>
         </div>
       </div>
 
-      <!-- KHOFADH -->
       <div>
-        <div class="kotak-jenis bg-sky-50 text-sky-800" onclick="buka('khofadh',this)">
-          <div class="flex justify-between items-start">
-            <div><p class="arab text-5xl font-bold">الْخَفْضُ</p><p class="font-extrabold">KHOFADH</p>
-            <p class="text-sm font-semibold text-sky-600">tandanya kasroh</p></div>
-            <span class="lencana bg-sky-500">kas<br>roh</span>
-          </div>
-          <p class="text-sm text-slate-600 mt-2">Sesudah huruf jar. Hanya untuk isim. Tandanya ada 3.</p>
-          <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
+        <div class="kotak-jenis bg-red-50 text-red-800" onclick="buka('amr',this)">
+          <p class="arab text-5xl font-bold text-center">اِضْرِبْ</p>
+          <p class="font-extrabold text-center mt-1">AMR</p>
+          <p class="text-sm text-slate-600 text-center">Perintah, pukullah</p>
+          <p class="text-center font-bold text-sm mt-3">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
-        <div id="detail-khofadh" class="detail bg-white border-2 border-sky-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="arab text-2xl text-center bg-sky-50 rounded-2xl p-2">وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ، وَالْيَاءُ، وَالْفَتْحَةُ</p>
-          <p class="baris"><span class="nomor bg-sky-500">1</span><span><span class="arab text-2xl">الْكَسْرَةُ</span><strong>Kasroh</strong>, yang paling sering<span class="arab text-2xl">بِالطَّالِبِ</span></span></p>
-          <p class="baris"><span class="nomor bg-sky-500">2</span><span><span class="arab text-2xl">الْيَاءُ</span><strong>Ya'</strong>, untuk tatsniyah dan jamak mudzakkar salim<span class="arab text-2xl">بِالْمُسْلِمِينَ</span></span></p>
-          <p class="baris"><span class="nomor bg-sky-500">3</span><span><span class="arab text-2xl">الْفَتْحَةُ</span><strong>Fathah</strong>, untuk isim yang tidak bisa tanwin, الِاسْمُ الَّذِي لَا يَنْصَرِفُ<span class="arab text-2xl">بِأَحْمَدَ</span></span></p>
-        </div>
-      </div>
-
-      <!-- JAZM -->
-      <div>
-        <div class="kotak-jenis bg-red-50 text-red-800" onclick="buka('jazm',this)">
-          <div class="flex justify-between items-start">
-            <div><p class="arab text-5xl font-bold">الْجَزْمُ</p><p class="font-extrabold">JAZM</p>
-            <p class="text-sm font-semibold text-red-600">tandanya sukun</p></div>
-            <span class="lencana bg-red-500">su<br>kun</span>
-          </div>
-          <p class="text-sm text-slate-600 mt-2">Hanya untuk fi'il mudhori'. Tandanya ada 2.</p>
-          <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
-        </div>
-        <div id="detail-jazm" class="detail bg-white border-2 border-red-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="arab text-2xl text-center bg-red-50 rounded-2xl p-2">وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ، وَالْحَذْفُ</p>
-          <p class="baris"><span class="nomor bg-red-500">1</span><span><span class="arab text-2xl">السُّكُونُ</span><strong>Sukun</strong><span class="arab text-2xl">لَمْ يَكْتُبْ</span>dia belum menulis</span></p>
-          <p class="baris"><span class="nomor bg-red-500">2</span><span><span class="arab text-2xl">الْحَذْفُ</span><strong>Dibuang</strong>, huruf illat atau nunnya<span class="arab text-2xl">لَمْ يَدْعُ</span>huruf wawunya dibuang<span class="arab text-2xl">لَمْ يَكْتُبُوا</span>nunnya dibuang, حَذْفُ النُّونِ</span></p>
+        <div id="detail-amr" class="detail bg-white border-2 border-red-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-red-50 rounded-2xl p-2">وَالْأَمْرُ مَجْزُومٌ أَبَدًا</p>
+          <p>Fi'il amr itu <strong>jazm terus</strong>, tandanya sukun.</p>
+          <p class="arab text-2xl text-center">اِضْرِبْ، اُكْتُبْ، اِذْهَبْ</p>
         </div>
       </div>
     </div>
 
-    <div class="bg-white border-2 border-yellow-300 rounded-3xl p-5">
-      <p class="text-center font-extrabold text-yellow-900">TABEL SEMUA TANDA</p>
-      <div class="overflow-x-auto mt-3">
-      <table class="w-full text-sm text-center min-w-[520px]">
-        <tr class="bg-gradient-to-r from-yellow-600 to-amber-600 text-white">
-          <th class="p-3 text-left rounded-tl-3xl">I'rab</th><th>Jumlah</th><th class="rounded-tr-3xl">Tandanya</th></tr>
-        <tr class="border-b"><td class="p-3 text-left font-bold text-emerald-700">Rofa', dhommah</td><td class="font-bold">4</td>
-          <td class="arab text-xl p-3">الضَّمَّةُ، الْوَاوُ، الْأَلِفُ، النُّونُ</td></tr>
-        <tr class="border-b bg-yellow-50"><td class="p-3 text-left font-bold text-amber-700">Nashob, fathah</td><td class="font-bold">5</td>
-          <td class="arab text-xl p-3">الْفَتْحَةُ، الْأَلِفُ، الْكَسْرَةُ، الْيَاءُ، حَذْفُ النُّونِ</td></tr>
-        <tr class="border-b"><td class="p-3 text-left font-bold text-sky-700">Khofadh, kasroh</td><td class="font-bold">3</td>
-          <td class="arab text-xl p-3">الْكَسْرَةُ، الْيَاءُ، الْفَتْحَةُ</td></tr>
-        <tr class="bg-yellow-50"><td class="p-3 text-left font-bold text-red-600">Jazm, sukun</td><td class="font-bold">2</td>
-          <td class="arab text-xl p-3">السُّكُونُ، الْحَذْفُ</td></tr>
-      </table>
+    <div class="grid lg:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-amber-50 text-amber-800" onclick="buka('nawashib',this)">
+          <p class="arab text-4xl font-bold">النَّوَاصِبُ</p>
+          <p class="font-extrabold">AMIL NASHOB, ada 10</p>
+          <p class="text-sm text-slate-600 mt-1">Yang membuat fi'il mudhori' jadi nashob fathah.</p>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk daftarnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-nawashib" class="detail bg-white border-2 border-amber-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-amber-50 rounded-2xl p-2">فَالنَّوَاصِبُ عَشَرَةٌ، وَهِيَ: أَنْ، وَلَنْ، وَإِذَنْ، وَكَيْ، وَلَامُ كَيْ، وَلَامُ الْجُحُودِ، وَحَتَّى، وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ، وَأَوْ</p>
+          <p class="baris"><span class="nomor bg-amber-500">1</span><span><span class="arab text-2xl">أَنْ</span>an<span class="arab text-2xl">أُرِيدُ أَنْ أَذْهَبَ</span>saya ingin pergi</span></p>
+          <p class="baris"><span class="nomor bg-amber-500">2</span><span><span class="arab text-2xl">لَنْ</span>lan, tidak akan<span class="arab text-2xl">لَنْ أَذْهَبَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">3</span><span><span class="arab text-2xl">إِذَنْ</span>idzan, kalau begitu<span class="arab text-2xl">إِذَنْ أُكْرِمَكَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">4</span><span><span class="arab text-2xl">كَيْ</span>kay, supaya<span class="arab text-2xl">كَيْ أَتَعَلَّمَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">5</span><span><span class="arab text-2xl">لَامُ كَيْ</span>lam kay, supaya<span class="arab text-2xl">لِأَتَعَلَّمَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">6</span><span><span class="arab text-2xl">لَامُ الْجُحُودِ</span>lam juhud, sesudah ma kana<span class="arab text-2xl">مَا كَانَ لِيَظْلِمَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">7</span><span><span class="arab text-2xl">حَتَّى</span>hatta, sampai<span class="arab text-2xl">حَتَّى يَرْجِعَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">8</span><span><span class="arab text-2xl">الْجَوَابُ بِالْفَاءِ</span>fa' jawaban<span class="arab text-2xl">اِجْتَهِدْ فَتَنْجَحَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">9</span><span><span class="arab text-2xl">الْجَوَابُ بِالْوَاوِ</span>wawu jawaban<span class="arab text-2xl">وَتَكْذِبَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">10</span><span><span class="arab text-2xl">أَوْ</span>aw, sampai atau kecuali<span class="arab text-2xl">أَوْ تَقْضِيَنِي</span></span></p>
+        </div>
       </div>
-      <p class="text-center text-sm text-slate-500 mt-3">Cara mengingat jumlahnya: <strong>4, 5, 3, 2</strong></p>
+
+      <div>
+        <div class="kotak-jenis bg-red-50 text-red-800" onclick="buka('jawazim',this)">
+          <p class="arab text-4xl font-bold">الْجَوَازِمُ</p>
+          <p class="font-extrabold">AMIL JAZM, ada 18</p>
+          <p class="text-sm text-slate-600 mt-1">Yang membuat fi'il mudhori' jadi jazm sukun.</p>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk daftarnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-jawazim" class="detail bg-white border-2 border-red-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-red-50 rounded-2xl p-2">وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ: لَمْ، وَلَمَّا، وَأَلَمْ، وَأَلَمَّا، وَلَامُ الْأَمْرِ وَالدُّعَاءِ، وَلَا فِي النَّهْيِ وَالدُّعَاءِ، وَإِنْ، وَمَا، وَمَنْ، وَمَهْمَا، وَإِذْمَا، وَأَيٌّ، وَمَتَى، وَأَيَّانَ، وَأَيْنَ، وَأَنَّى، وَحَيْثُمَا، وَكَيْفَمَا، وَإِذَا فِي الشِّعْرِ خَاصَّةً</p>
+          <p class="font-bold">Yang menjazmkan satu fi'il, ada 6:</p>
+          <p class="baris"><span><span class="arab text-2xl">لَمْ يَذْهَبْ</span>lam, belum</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لَمَّا يَذْهَبْ</span>lamma, belum sampai sekarang</span></p>
+          <p class="baris"><span><span class="arab text-2xl">أَلَمْ يَذْهَبْ</span>alam, bukankah belum</span></p>
+          <p class="baris"><span><span class="arab text-2xl">أَلَمَّا يَذْهَبْ</span>alamma, bukankah belum</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لِيَذْهَبْ</span>lamul amri, hendaklah dia pergi</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لَا تَذْهَبْ</span>la nahyi, jangan pergi</span></p>
+          <p class="font-bold pt-2">Yang menjazmkan dua fi'il, ada 12, ini kata syarat:</p>
+          <p class="arab text-2xl text-center bg-red-50 rounded-2xl p-3">إِنْ، مَا، مَنْ، مَهْمَا، إِذْمَا، أَيٌّ، مَتَى، أَيَّانَ، أَيْنَ، أَنَّى، حَيْثُمَا، كَيْفَمَا</p>
+          <p class="baris"><span><span class="arab text-2xl">إِنْ تَجْتَهِدْ تَنْجَحْ</span>jika kamu rajin, kamu berhasil. Dua fi'ilnya jazm sukun semua.</span></p>
+        </div>
+      </div>
     </div>
   </div>
 
-  <div class="bg-gradient-to-r from-slate-900 to-yellow-900 text-white p-6 text-center">
-    <p class="text-sm text-yellow-200">Klik tandanya, lihat dipakai di mana:</p>
+  <div class="bg-gradient-to-r from-slate-900 to-orange-900 text-white p-6 text-center">
+    <p class="text-sm text-orange-200">Klik fi'ilnya:</p>
     <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
-      <button onclick="kata('dhommah',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
-        <span class="arab block text-4xl font-bold text-yellow-100" style="line-height:1.9">الضَّمَّةُ</span>
-        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Dhommah, rofa'</span></button>
-      <button onclick="kata('fathah',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
-        <span class="arab block text-4xl font-bold text-yellow-100" style="line-height:1.9">الْفَتْحَةُ</span>
-        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Fathah, nashob</span></button>
-      <button onclick="kata('kasroh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
-        <span class="arab block text-4xl font-bold text-yellow-100" style="line-height:1.9">الْكَسْرَةُ</span>
-        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Kasroh, khofadh</span></button>
-      <button onclick="kata('sukun',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
-        <span class="arab block text-4xl font-bold text-yellow-100" style="line-height:1.9">السُّكُونُ</span>
-        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Sukun, jazm</span></button>
+      <button onclick="kata('dhoroba',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-orange-100" style="line-height:1.9">ضَرَبَ</span>
+        <span class="block bg-slate-500 text-white text-xs font-bold rounded-full px-3 py-1">Madhi</span></button>
+      <button onclick="kata('yadhribu',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-orange-100" style="line-height:1.9">يَضْرِبُ</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Mudhori' rofa'</span></button>
+      <button onclick="kata('lan',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-orange-100" style="line-height:1.9">لَنْ يَضْرِبَ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Mudhori' nashob</span></button>
+      <button onclick="kata('lam',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-orange-100" style="line-height:1.9">لَمْ يَضْرِبْ</span>
+        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Mudhori' jazm</span></button>
+      <button onclick="kata('idhrib',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-orange-100" style="line-height:1.9">اِضْرِبْ</span>
+        <span class="block bg-red-700 text-white text-xs font-bold rounded-full px-3 py-1">Amr</span></button>
     </div>
     <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
-    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Rofa' 4, nashob 5, khofadh 3, jazm 2</p>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Madhi fathah terus, mudhori' rofa' dhommah, amr jazm sukun</p>
   </div>
 </div>
 
-<a href="bab4.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 4: Cara Berubahnya</a>
+<a href="bab4.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 4: Marfu'atul Asma'</a>
 </main>
 
 <div id="kaki-web"></div>
 
 <script src="app.js"></script>
 <script>
-function buka(nama, kotak){
-  const d = document.getElementById('detail-' + nama);
-  const sudah = d.classList.contains('muncul');
-  document.querySelectorAll('.detail').forEach(x => x.classList.remove('muncul'));
-  document.querySelectorAll('.kotak-jenis').forEach(x => x.classList.remove('terbuka'));
-  if(!sudah){ d.classList.add('muncul'); kotak.classList.add('terbuka'); }
-}
 const isiKata = {
-dhommah:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'الضَّمَّةُ — Dhommah, tanda rofa\'',
-isi:`<p>Tanda rofa' yang paling sering.</p>
-<p class="arab text-2xl mt-2">الطَّالِبُ، الْكِتَابُ، يَكْتُبُ</p>
-<p class="mt-1">Dipakai untuk isim mufrod, jamak taksir, jamak muannats salim, dan fi'il mudhori'.</p>`},
-fathah:{warna:'text-amber-600',latar:'bg-amber-50',judul:'الْفَتْحَةُ — Fathah, tanda nashob',
-isi:`<p>Tanda nashob yang paling sering.</p>
-<p class="arab text-2xl mt-2">الطَّالِبَ، الْكِتَابَ، لَنْ يَكْتُبَ</p>
-<p class="mt-1">Juga jadi tanda khofadh untuk isim yang tidak bisa tanwin: بِأَحْمَدَ.</p>`},
-kasroh:{warna:'text-sky-600',latar:'bg-sky-50',judul:'الْكَسْرَةُ — Kasroh, tanda khofadh',
-isi:`<p>Tanda khofadh yang paling sering.</p>
-<p class="arab text-2xl mt-2">بِالطَّالِبِ، فِي الْمَسْجِدِ</p>
-<p class="mt-1">Juga jadi tanda nashob untuk jamak muannats salim: رَأَيْتُ الطَّالِبَاتِ.</p>`},
-sukun:{warna:'text-red-600',latar:'bg-red-50',judul:'السُّكُونُ — Sukun, tanda jazm',
-isi:`<p>Tanda jazm yang paling sering.</p>
-<p class="arab text-2xl mt-2">لَمْ يَكْتُبْ، اُكْتُبْ</p>
-<p class="mt-1">Hanya untuk fi'il, isim tidak bisa jazm.</p>`}
+dhoroba:{warna:'text-slate-600',latar:'bg-slate-100',judul:'ضَرَبَ — Fi\'il madhi',
+isi:`<p>Artinya <strong>telah memukul</strong>, sudah lewat.</p>
+<p class="arab text-xl mt-2">فَالْمَاضِي مَفْتُوحُ الْآخِرِ أَبَدًا</p>
+<p class="mt-1">Akhirnya fathah terus, tidak berubah-ubah.</p>`},
+yadhribu:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'يَضْرِبُ — Fi\'il mudhori\' rofa\'',
+isi:`<p>Artinya <strong>sedang memukul</strong>. Huruf pertamanya ya', salah satu huruf أَنَيْتُ.</p>
+<p class="mt-2">Tidak ada amil nashob dan amil jazm, jadi rofa' tandanya dhommah.</p>`},
+lan:{warna:'text-amber-600',latar:'bg-amber-50',judul:'لَنْ يَضْرِبَ — Fi\'il mudhori\' nashob',
+isi:`<p>Artinya <strong>tidak akan memukul</strong>.</p>
+<p class="mt-2">Didahului لَنْ, salah satu nawashib, jadi nashob tandanya fathah.</p>`},
+lam:{warna:'text-red-600',latar:'bg-red-50',judul:'لَمْ يَضْرِبْ — Fi\'il mudhori\' jazm',
+isi:`<p>Artinya <strong>belum memukul</strong>.</p>
+<p class="mt-2">Didahului لَمْ, salah satu jawazim, jadi jazm tandanya sukun.</p>`},
+idhrib:{warna:'text-red-700',latar:'bg-red-50',judul:'اِضْرِبْ — Fi\'il amr',
+isi:`<p>Artinya <strong>pukullah</strong>, perintah.</p>
+<p class="arab text-xl mt-2">وَالْأَمْرُ مَجْزُومٌ أَبَدًا</p>
+<p class="mt-1">Fi'il amr itu jazm terus, tandanya sukun.</p>`}
 };
-function kata(nama, tombol){
-  const kotak = document.getElementById('penjelasan-kata');
-  const sudah = tombol.classList.contains('bg-white/20');
-  document.querySelectorAll('.kata-btn').forEach(x => x.classList.remove('bg-white/20','ring-2','ring-amber-300'));
-  if(sudah){ kotak.classList.add('hidden'); return; }
-  tombol.classList.add('bg-white/20','ring-2','ring-amber-300');
-  const k = isiKata[nama];
-  kotak.innerHTML = `<p class="arab text-3xl font-bold ${k.warna}">${k.judul}</p>
-  <div class="text-sm leading-relaxed mt-2 ${k.latar} rounded-2xl p-4">${k.isi}</div>`;
-  kotak.classList.remove('hidden'); kotak.classList.add('naik');
-}
 </script>
 </body>
 </html>
