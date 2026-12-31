@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ajurrumiyyah | Ilmu Nahwu</title>
+<meta name="description" content="Belajar ilmu nahwu kitab Ajurrumiyyah dari awal kitab sampai Bab 24">
+<meta name="theme-color" content="#064e3b">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="style.css?v=3">
@@ -22,10 +27,12 @@ box-shadow:0 4px 14px rgba(0,0,0,.07);border-top:6px solid}
 </style>
 </head>
 <body data-halaman="index">
+
 <div id="kepala-web"></div>
 
 <main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
 <div class="poster naik">
+
   <div class="kepala-poster">
     <p class="text-amber-300 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-book-open"></i> <i class="fa-solid fa-star"></i></p>
     <p class="arab text-6xl sm:text-7xl font-bold text-amber-200" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">الْآجُرُّومِيَّةُ</p>
@@ -46,21 +53,28 @@ box-shadow:0 4px 14px rgba(0,0,0,.07);border-top:6px solid}
     <div class="grid sm:grid-cols-3 gap-3 text-center text-sm">
       <div class="bg-rose-50 border-2 border-rose-200 rounded-3xl p-4">
         <p class="arab text-3xl">الْمَرْفُوعَاتُ سَبْعَةٌ</p>
-        <p class="font-bold text-rose-700 mt-1">Marfu'at 7</p><p class="text-slate-500">Bab 4 sampai 12</p></div>
+        <p class="font-bold text-rose-700 mt-1">Marfu'at 7</p>
+        <p class="text-slate-500">Bab 4 sampai 12</p>
+      </div>
       <div class="bg-amber-50 border-2 border-amber-200 rounded-3xl p-4">
         <p class="arab text-3xl">الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ</p>
-        <p class="font-bold text-amber-700 mt-1">Manshubat 15</p><p class="text-slate-500">Bab 13 sampai 23</p></div>
+        <p class="font-bold text-amber-700 mt-1">Manshubat 15</p>
+        <p class="text-slate-500">Bab 13 sampai 23</p>
+      </div>
       <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-4">
         <p class="arab text-3xl">الْمَخْفُوضَاتُ ثَلَاثَةٌ</p>
-        <p class="font-bold text-sky-700 mt-1">Makhfudhat 3</p><p class="text-slate-500">Bab 24</p></div>
+        <p class="font-bold text-sky-700 mt-1">Makhfudhat 3</p>
+        <p class="text-slate-500">Bab 24</p>
+      </div>
     </div>
 
     <p class="text-center font-extrabold text-lg text-slate-700">Daftar Bab</p>
     <div id="daftar-bab" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
 
     <p class="arab text-4xl text-center font-bold text-emerald-800 pt-2">تَمَّ بِحَمْدِ اللهِ</p>
-    <p class="text-center text-sm text-slate-500 -mt-3">Selesai dengan memuji Allah.</p>
+    <p class="text-center text-sm text-slate-500">Selesai dengan memuji Allah.</p>
   </div>
+
 </div>
 </main>
 
@@ -68,13 +82,14 @@ box-shadow:0 4px 14px rgba(0,0,0,.07);border-top:6px solid}
 
 <script src="app.js"></script>
 <script>
-document.getElementById('daftar-bab').innerHTML = DAFTAR_BAB.map(b => `
-<a href="${b.file}" class="kartu-bab" style="border-top-color:${b.warna}">
-  <span class="text-white text-xs font-bold px-3 py-1 rounded-full" style="background:${b.warna}">${b.bab}</span>
-  <p class="arab text-3xl font-bold mt-3" style="color:${b.warna}">${b.arab}</p>
-  <p class="font-extrabold text-slate-800 mt-1">${b.judul}</p>
-  <p class="text-sm text-slate-500">${b.ket}</p>
-</a>`).join('');
+document.getElementById('daftar-bab').innerHTML = DAFTAR_BAB.map(function(b) {
+  return '<a href="' + b.file + '" class="kartu-bab" style="border-top-color:' + b.warna + '">' +
+    '<span class="text-white text-xs font-bold px-3 py-1 rounded-full" style="background:' + b.warna + '">' + b.bab + '</span>' +
+    '<p class="arab text-3xl font-bold mt-3" style="color:' + b.warna + '">' + b.arab + '</p>' +
+    '<p class="font-extrabold text-slate-800 mt-1">' + b.judul + '</p>' +
+    '<p class="text-sm text-slate-500">' + b.ket + '</p>' +
+  '</a>';
+}).join('');
 </script>
 </body>
 </html>
