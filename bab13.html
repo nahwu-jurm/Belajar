@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 13 Manshubatul Asma' | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#7c2d12,#d97706 55%,#ea580c)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:16px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:13px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+</style>
+</head>
+<body data-halaman="bab13">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-amber-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-arrow-down"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-5xl sm:text-6xl font-bold text-amber-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ مَنْصُوبَاتِ الْأَسْمَاءِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MANSHUBATUL ASMA'</h1>
+      <p class="font-semibold text-slate-600">(Isim yang nashob ada lima belas)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-amber-900 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 13</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="border-2 border-dashed border-amber-300 rounded-3xl p-5 bg-amber-50/60 text-center">
+      <p class="arab text-xl">الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ، وَهِيَ: الْمَفْعُولُ بِهِ، وَالْمَصْدَرُ، وَظَرْفُ الزَّمَانِ، وَظَرْفُ الْمَكَانِ، وَالْحَالُ، وَالتَّمْيِيزُ، وَالْمُسْتَثْنَى، وَاسْمُ لَا، وَالْمُنَادَى، وَالْمَفْعُولُ مِنْ أَجْلِهِ، وَالْمَفْعُولُ مَعَهُ، وَخَبَرُ كَانَ وَأَخَوَاتِهَا، وَاسْمُ إِنَّ وَأَخَوَاتِهَا، وَالتَّابِعُ لِلْمَنْصُوبِ</p>
+      <p class="text-sm text-slate-600 mt-2">Isim yang nashob itu ada <strong>lima belas</strong>. Tanda nashobnya fathah, atau alif, kasroh, ya', dibuangnya nun, seperti Bab 2.</p>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Klik kotaknya untuk contohnya</p>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 items-start" id="daftar"></div>
+
+    <div>
+      <div class="kotak-jenis bg-teal-50 text-teal-800" onclick="buka('tabi',this)">
+        <div class="flex gap-3 items-start"><span class="nomor bg-teal-500">14</span>
+        <div><p class="arab text-4xl font-bold">التَّابِعُ لِلْمَنْصُوبِ</p>
+        <p class="font-extrabold">TABI' LIL MANSHUB</p>
+        <p class="text-sm text-slate-600">Yang mengikuti isim nashob, ada empat macam</p></div></div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3 text-center">
+          <div class="bg-white rounded-2xl p-3 shadow-sm"><p class="arab text-3xl">النَّعْتُ</p><small class="font-bold">Na'at, Bab 9</small></div>
+          <div class="bg-white rounded-2xl p-3 shadow-sm"><p class="arab text-3xl">الْعَطْفُ</p><small class="font-bold">'Athof, Bab 10</small></div>
+          <div class="bg-white rounded-2xl p-3 shadow-sm"><p class="arab text-3xl">التَّوْكِيدُ</p><small class="font-bold">Taukid, Bab 11</small></div>
+          <div class="bg-white rounded-2xl p-3 shadow-sm"><p class="arab text-3xl">الْبَدَلُ</p><small class="font-bold">Badal, Bab 12</small></div>
+        </div>
+        <p class="text-center font-bold text-sm mt-3">Klik untuk contohnya <i class="fa-solid fa-chevron-down putar"></i></p>
+      </div>
+      <div id="detail-tabi" class="detail bg-white border-2 border-teal-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+        <p class="arab text-xl text-center bg-teal-50 rounded-2xl p-2">وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ</p>
+        <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ زَيْدًا الْعَاقِلَ</span>الْعَاقِلَ na'at, ikut nashob</span></p>
+        <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ زَيْدًا وَعَمْرًا</span>عَمْرًا 'athof, ikut nashob</span></p>
+        <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ الْقَوْمَ كُلَّهُمْ</span>كُلَّهُمْ taukid, ikut nashob</span></p>
+        <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ زَيْدًا أَخَاكَ</span>أَخَاكَ badal, ikut nashob</span></p>
+        <p class="bg-teal-50 rounded-2xl p-3">Tabi' ini yang membuat jumlahnya lima belas, karena dia dihitung satu, isinya empat.</p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-rose-50 border-2 border-rose-300 rounded-3xl p-5">
+        <p class="arab text-3xl">الْمَرْفُوعَاتُ سَبْعَةٌ</p>
+        <p class="font-bold text-rose-700 mt-2">Marfu'at ada tujuh, Bab 4</p>
+        <p class="text-slate-500">Fa'il, na'ibul fa'il, mubtada', khobar, isim kana, khobar inna, tabi'</p></div>
+      <div class="bg-amber-50 border-2 border-amber-300 rounded-3xl p-5">
+        <p class="arab text-3xl">الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ</p>
+        <p class="font-bold text-amber-700 mt-2">Manshubat ada lima belas, Bab 13</p>
+        <p class="text-slate-500">Jauh lebih banyak, karena maf'ul saja ada lima macam</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-amber-900 text-white p-6 text-center">
+    <p class="text-sm text-amber-200">Klik kalimatnya, ini termasuk yang mana:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('dars',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-amber-100" style="line-height:1.9">كَتَبْتُ الدَّرْسَ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Nomor 1</span></button>
+      <button onclick="kata('rakib',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-amber-100" style="line-height:1.9">جَاءَ زَيْدٌ رَاكِبًا</span>
+        <span class="block bg-orange-500 text-white text-xs font-bold rounded-full px-3 py-1">Nomor 5</span></button>
+      <button onclick="kata('yauma',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-amber-100" style="line-height:1.9">سَافَرْتُ يَوْمَ الْجُمُعَةِ</span>
+        <span class="block bg-yellow-600 text-white text-xs font-bold rounded-full px-3 py-1">Nomor 3</span></button>
+      <button onclick="kata('ya',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-amber-100" style="line-height:1.9">يَا عَبْدَ اللهِ</span>
+        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Nomor 9</span></button>
+      <button onclick="kata('kana',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-amber-100" style="line-height:1.9">كَانَ زَيْدٌ قَائِمًا</span>
+        <span class="block bg-indigo-500 text-white text-xs font-bold rounded-full px-3 py-1">Nomor 12</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Manshubatul asma' ada lima belas</p>
+  </div>
+</div>
+
+<a href="bab14.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 14: Maf'ul Bih</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const daftar = [
+['الْمَفْعُولُ بِهِ',"MAF'UL BIH",'Yang dikenai pekerjaan','كَتَبْتُ الدَّرْسَ','Bab 14','amber'],
+['الْمَصْدَرُ','MASHDAR',"Maf'ul muthlaq",'ضَرَبْتُ ضَرْبًا','Bab 15','orange'],
+['ظَرْفُ الزَّمَانِ','DZHOROF ZAMAN','Keterangan waktu','سَافَرْتُ يَوْمَ الْجُمُعَةِ','Bab 16','yellow'],
+['ظَرْفُ الْمَكَانِ','DZHOROF MAKAN','Keterangan tempat','جَلَسْتُ أَمَامَ الْمُعَلِّمِ','Bab 16','lime'],
+['الْحَالُ','HAL','Keadaan','جَاءَ زَيْدٌ رَاكِبًا','Bab 17','emerald'],
+['التَّمْيِيزُ','TAMYIZ','Penjelas yang samar','طَابَ زَيْدٌ نَفْسًا','Bab 18','teal'],
+['الْمُسْتَثْنَى','MUSTATSNA','Yang dikecualikan','قَامَ الْقَوْمُ إِلَّا زَيْدًا','Bab 19','cyan'],
+['اسْمُ لَا','ISIM LA','Isim laa nafi lil jinsi','لَا طَالِبَ فِي الْفَصْلِ','Bab 20','sky'],
+['الْمُنَادَى','MUNADA','Yang dipanggil','يَا عَبْدَ اللهِ','Bab 21','blue'],
+['الْمَفْعُولُ مِنْ أَجْلِهِ',"MAF'UL MIN AJLIH",'Karena apa','قُمْتُ إِجْلَالًا لِلْمُعَلِّمِ','Bab 22','violet'],
+['الْمَفْعُولُ مَعَهُ',"MAF'UL MA'AH",'Bersama siapa','سِرْتُ وَالنَّهْرَ','Bab 23','purple'],
+['خَبَرُ كَانَ وَأَخَوَاتِهَا','KHOBAR KANA','Khobar kana dan saudaranya','كَانَ زَيْدٌ قَائِمًا','Bab 8','indigo'],
+['اسْمُ إِنَّ وَأَخَوَاتِهَا','ISIM INNA','Isim inna dan saudaranya','إِنَّ زَيْدًا قَائِمٌ','Bab 8','rose']
+];
+document.getElementById('daftar').innerHTML = daftar.map((d,i)=>`
+<div>
+  <div class="kotak-jenis bg-${d[5]}-50 text-${d[5]}-800" onclick="buka('n${i}',this)">
+    <div class="flex gap-3 items-start"><span class="nomor bg-${d[5]}-500">${i+1}</span>
+    <div><p class="arab text-3xl font-bold">${d[0]}</p>
+    <p class="font-extrabold text-sm">${d[1]}</p>
+    <p class="text-sm text-slate-600">${d[2]}</p></div></div>
+    <p class="arab text-2xl text-center mt-2">${d[3]}</p>
+    <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+  </div>
+  <div id="detail-n${i}" class="detail bg-white border-2 border-${d[5]}-200 rounded-3xl p-4 mt-3 text-sm">
+    <p class="font-bold text-${d[5]}-700">Dibahas di ${d[4]}.</p>
+  </div>
+</div>`).join('');
+
+const isiKata = {
+dars:{warna:'text-amber-600',latar:'bg-amber-50',judul:'كَتَبْتُ الدَّرْسَ — Nomor 1, maf\'ul bih',
+isi:`<p>Saya menulis pelajaran. الدَّرْسَ yang ditulis, maf'ul bih, nashob fathah.</p>`},
+rakib:{warna:'text-orange-600',latar:'bg-orange-50',judul:'جَاءَ زَيْدٌ رَاكِبًا — Nomor 5, hal',
+isi:`<p>Zaid datang berkendara. رَاكِبًا hal, keadaan Zaid waktu datang, nashob fathah.</p>`},
+yauma:{warna:'text-yellow-700',latar:'bg-yellow-50',judul:'سَافَرْتُ يَوْمَ الْجُمُعَةِ — Nomor 3, dzhorof zaman',
+isi:`<p>Saya bepergian hari Jumat. يَوْمَ dzhorof zaman, keterangan waktu, nashob fathah.</p>`},
+ya:{warna:'text-red-600',latar:'bg-red-50',judul:'يَا عَبْدَ اللهِ — Nomor 9, munada',
+isi:`<p>Wahai Abdullah. عَبْدَ munada, yang dipanggil, nashob fathah karena mudhof.</p>`},
+kana:{warna:'text-indigo-600',latar:'bg-indigo-50',judul:'كَانَ زَيْدٌ قَائِمًا — Nomor 12, khobar kana',
+isi:`<p>Zaid dulu berdiri. قَائِمًا khobar kana, nashob fathah. Sudah dibahas di Bab 8.</p>`}
+};
+</script>
+</body>
+</html>
