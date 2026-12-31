@@ -3,120 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Al-Muqaddimah Al-Ajurrumiyyah | Belajar Bahasa Arab</title>
+<title>Ajurrumiyyah | Ilmu Nahwu</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <style>
-/* Sampul kitab, cokelat dan emas */
-.sampul{position:relative;overflow:hidden;border-radius:2rem;color:#fff;text-align:center;
-background:linear-gradient(180deg,#b07a3f 0%,#96622c 35%,#7a4d20 70%,#5c3a15 100%);
-box-shadow:0 25px 50px rgba(92,58,21,.45)}
-.sampul::before{content:"";position:absolute;inset:0;opacity:.14;
-background-image:radial-gradient(circle at 50% 0,transparent 26px,#f6d68a 27px,transparent 28px);
-background-size:56px 42px}
-.bingkai{position:relative;margin:14px;border:2px solid #e9c46a;border-radius:1.4rem;padding:34px 20px 40px}
-.bingkai::before{content:"";position:absolute;inset:6px;border:1px solid rgba(233,196,106,.65);border-radius:1.1rem;pointer-events:none}
-.titik{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#d9a441)}
-.mihrab{position:relative;max-width:520px;margin:18px auto 0;padding:56px 18px 30px;
-border:2px solid #e9c46a;border-bottom:none;border-radius:260px 260px 0 0}
-.mihrab::before{content:"";position:absolute;inset:8px 8px 0;border:1px solid rgba(233,196,106,.6);
-border-bottom:none;border-radius:260px 260px 0 0}
-.emas{color:#f6d68a;text-shadow:0 2px 10px rgba(0,0,0,.45)}
-.garis-emas{display:flex;align-items:center;gap:14px;max-width:420px;margin:0 auto}
-.garis-emas::before,.garis-emas::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#e9c46a,transparent)}
-@keyframes kilau{0%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(240%) skewX(-18deg)}}
-.kilau{position:absolute;top:0;bottom:0;width:45%;pointer-events:none;
-background:linear-gradient(90deg,transparent,rgba(255,240,190,.16),transparent);animation:kilau 5s ease-in-out infinite}
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:40px 16px 30px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#064e3b,#0e7a63 55%,#0a4f5e)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#064e3b;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kartu-bab{display:block;border-radius:1.4rem;padding:18px;background:#fff;transition:.25s;
+box-shadow:0 4px 14px rgba(0,0,0,.07);border-top:6px solid}
+.kartu-bab:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
 </style>
 </head>
-<body data-halaman="menu">
-
+<body data-halaman="index">
 <div id="kepala-web"></div>
 
-<main class="max-w-5xl mx-auto px-4 py-6 space-y-6">
-
-  <!-- SAMPUL KITAB -->
-  <section class="sampul naik">
-    <div class="kilau"></div>
-    <div class="bingkai">
-      <span class="titik" style="top:10px;left:10px"></span>
-      <span class="titik" style="top:10px;right:10px"></span>
-      <span class="titik" style="bottom:10px;left:10px"></span>
-      <span class="titik" style="bottom:10px;right:10px"></span>
-
-      <p class="arab text-3xl sm:text-4xl emas font-bold relative">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
-
-      <div class="mihrab">
-        <p class="arab text-5xl sm:text-6xl emas font-bold leading-relaxed">الْمُقَدِّمَةُ الْآجُرُّومِيَّةُ</p>
-        <p class="mt-3 font-bold tracking-wide text-amber-100">AL-MUQADDIMAH AL-AJURRUMIYYAH</p>
-        <p class="text-sm text-amber-200/90 mt-1">Kitab dasar ilmu nahwu, dijelaskan pelan-pelan<br>dengan bahasa Indonesia</p>
-      </div>
-
-      <div class="relative mt-8">
-        <div class="garis-emas"><span class="arab text-2xl emas">تَأْلِيفُ</span></div>
-        <p class="arab text-2xl sm:text-3xl emas mt-3 leading-relaxed">ابْنِ آجُرُّومَ، مُحَمَّدِ بْنِ مُحَمَّدِ بْنِ دَاوُدَ الصِّنْهَاجِيِّ، أَبِي عَبْدِ اللهِ</p>
-        <p class="text-amber-100 font-semibold mt-2">Ibnu Ajurrum, Muhammad bin Muhammad bin Dawud ash-Shinhaji, Abu Abdillah</p>
-        <p class="arab text-xl emas mt-1">ت ٧٢٣ هـ</p>
-        <p class="text-xs text-amber-200/80">Wafat tahun 723 Hijriah</p>
-      </div>
-
-      <a href="bab1.html" class="relative inline-block mt-8 bg-gradient-to-r from-amber-300 to-yellow-500 hover:from-amber-200 hover:to-yellow-400 text-amber-950 font-extrabold text-lg px-9 py-3.5 rounded-full shadow-2xl kartu">
-        <i class="fa-solid fa-book-open"></i> Mulai Belajar dari Bab 1
-      </a>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-amber-300 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-book-open"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-amber-200" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">الْآجُرُّومِيَّةُ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">AJURRUMIYYAH</h1>
+      <p class="font-semibold text-slate-600">(Ilmu nahwu untuk pemula)</p>
     </div>
-  </section>
-
-  <!-- DAFTAR BAB -->
-  <div class="text-center">
-    <h2 class="font-extrabold text-2xl text-emerald-900">Daftar Bab</h2>
-    <p class="text-sm text-slate-500">Satu bab dulu sampai paham, baru pindah bab berikutnya</p>
-  </div>
-  <div id="menuBab" class="grid sm:grid-cols-2 gap-5"></div>
-
-  <!-- KARTU HAFALAN -->
-  <div class="bg-white rounded-[2rem] shadow-lg p-6">
-    <h2 class="font-bold text-xl mb-1">Kartu Hafalan, Ketuk untuk Melihat Artinya</h2>
-    <p class="text-sm text-slate-500 mb-4">Tebak dulu, baru ketuk kartunya</p>
-    <div id="flashcard" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+    <p class="relative z-10 inline-block bg-teal-600 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">AWAL KITAB SAMPAI BAB 24</p>
   </div>
 
-  <a href="kuis.html" class="block text-center w-full bg-gradient-to-r from-amber-400 to-orange-500 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">
-    <i class="fa-solid fa-star"></i> Kerjakan Latihan Soal
-  </a>
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="border-2 border-dashed border-teal-300 rounded-3xl p-5 bg-teal-50/60 text-center">
+      <p class="arab text-2xl">الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ</p>
+      <p class="text-sm text-slate-600 mt-2">Mulai dari jenis-jenis kalam, lalu i'rab, marfu'at, manshubat, sampai makhfudhat. Klik babnya untuk belajar.</p>
+      <a href="kalam.html" class="inline-block mt-4 bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold px-6 py-3 rounded-full shadow-lg">Mulai dari Awal Kitab</a>
+    </div>
+
+    <div class="grid sm:grid-cols-3 gap-3 text-center text-sm">
+      <div class="bg-rose-50 border-2 border-rose-200 rounded-3xl p-4">
+        <p class="arab text-3xl">الْمَرْفُوعَاتُ سَبْعَةٌ</p>
+        <p class="font-bold text-rose-700 mt-1">Marfu'at 7</p><p class="text-slate-500">Bab 4 sampai 12</p></div>
+      <div class="bg-amber-50 border-2 border-amber-200 rounded-3xl p-4">
+        <p class="arab text-3xl">الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ</p>
+        <p class="font-bold text-amber-700 mt-1">Manshubat 15</p><p class="text-slate-500">Bab 13 sampai 23</p></div>
+      <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-4">
+        <p class="arab text-3xl">الْمَخْفُوضَاتُ ثَلَاثَةٌ</p>
+        <p class="font-bold text-sky-700 mt-1">Makhfudhat 3</p><p class="text-slate-500">Bab 24</p></div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Daftar Bab</p>
+    <div id="daftar-bab" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+    <p class="arab text-4xl text-center font-bold text-emerald-800 pt-2">تَمَّ بِحَمْدِ اللهِ</p>
+    <p class="text-center text-sm text-slate-500 -mt-3">Selesai dengan memuji Allah.</p>
+  </div>
+</div>
 </main>
 
 <div id="kaki-web"></div>
 
 <script src="app.js"></script>
 <script>
-document.getElementById('menuBab').innerHTML = BAB.map((b,i)=>`
-<a href="${b.file}" class="kartu naik block bg-white rounded-[2rem] shadow-lg overflow-hidden" style="animation-delay:${i*0.08}s">
-  <div class="bg-gradient-to-r ${b.grad} text-white p-5 flex justify-between items-start">
-    <i class="fa-solid ${b.ikon} text-4xl"></i>
-    <span class="bg-white/25 text-xs font-bold px-3 py-1 rounded-full">BAB ${b.no}</span>
-  </div>
-  <div class="p-5">
-    <p class="arab text-3xl">${b.arab}</p>
-    <p class="font-bold text-lg mt-2">${b.judul}</p>
-    <p class="text-sm text-slate-500">${b.isi}</p>
-    <p class="font-bold ${b.teks} text-sm mt-3">Buka bab ini</p>
-  </div>
+document.getElementById('daftar-bab').innerHTML = DAFTAR_BAB.map(b => `
+<a href="${b.file}" class="kartu-bab" style="border-top-color:${b.warna}">
+  <span class="text-white text-xs font-bold px-3 py-1 rounded-full" style="background:${b.warna}">${b.bab}</span>
+  <p class="arab text-3xl font-bold mt-3" style="color:${b.warna}">${b.arab}</p>
+  <p class="font-extrabold text-slate-800 mt-1">${b.judul}</p>
+  <p class="text-sm text-slate-500">${b.ket}</p>
 </a>`).join('');
-
-const flash = [
-["كِتَابٌ","Buku, kata benda"],["يَكْتُبُ","Dia menulis, kata kerja"],
-["فِي","Di dalam, huruf pembantu"],["الطَّالِبُ","Siswa itu, kata benda"],
-["كَتَبَ","Sudah menulis, waktu lewat"],["اُكْتُبْ","Tulislah, perintah"],
-["ضَرَبْتُ","Saya memukul"],["جَاءَ الطَّالِبُ","Siswa itu datang"]];
-
-document.getElementById('flashcard').innerHTML = flash.map((f,i)=>`
-<button onclick="this.querySelector('.arti').classList.toggle('hidden');this.querySelector('.tanya').classList.toggle('hidden')"
-class="kartu naik h-32 rounded-3xl shadow-lg bg-gradient-to-br ${BAB[i%BAB.length].grad} text-white p-3 flex flex-col items-center justify-center" style="animation-delay:${i*0.06}s">
-  <span class="arab text-3xl font-bold">${f[0]}</span>
-  <span class="tanya text-xs mt-1 opacity-90">ketuk untuk arti</span>
-  <span class="arti hidden text-sm font-bold bg-white text-slate-800 rounded-full px-3 py-1 mt-2">${f[1]}</span>
-</button>`).join('');
 </script>
 </body>
 </html>
