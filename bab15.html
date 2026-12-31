@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 15 Mashdar | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#500724,#db2777 55%,#e11d48)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#500724;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab15">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-pink-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-seedling"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-pink-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْمَصْدَرِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MASHDAR</h1>
+      <p class="font-semibold text-slate-600">(Maf'ul muthlaq, kata dasarnya)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-pink-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 15</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-pink-300 rounded-3xl p-5 bg-pink-50/60">
+        <span class="bg-pink-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْمَصْدَرُ</span></span>
+        <p class="arab text-2xl text-center mt-3">هُوَ الِاسْمُ الْمَنْصُوبُ، الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الْفِعْلِ</p>
+        <p class="arab text-3xl text-center mt-2">ضَرَبَ، يَضْرِبُ، ضَرْبًا</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Mashdar adalah isim yang nashob, yang datang ketiga dalam tashrif fi'il.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Tashrif itu urutannya madhi, mudhori', lalu mashdar. Mashdar itu nama pekerjaannya, memukul jadi pukulan.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">ضَرَبْتُهُ ضَرْبًا</span><span>Saya memukulnya dengan pukulan, sungguh-sungguh memukul</span></p>
+          <p class="baris"><span class="arab text-2xl">قَتَلْتُهُ قَتْلًا</span><span>Saya membunuhnya dengan pembunuhan</span></p>
+        </div>
+        <p class="text-sm text-slate-600 mt-3">Gunanya menegaskan fi'ilnya. Di kalimat, mashdar ini namanya maf'ul muthlaq.</p>
+      </div>
+    </div>
+
+    <div class="bg-white border-2 border-pink-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-pink-900">TASHRIFNYA, MASHDAR YANG KETIGA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-pink-600 to-rose-600 text-white">
+          <th class="rounded-tl-2xl">1. Madhi</th><th>2. Mudhori'</th><th class="rounded-tr-2xl">3. Mashdar</th></tr>
+        <tr class="border-b"><td class="arab text-2xl">ضَرَبَ</td><td class="arab text-2xl">يَضْرِبُ</td><td class="arab text-2xl font-bold text-pink-700">ضَرْبًا</td></tr>
+        <tr class="border-b bg-pink-50"><td class="arab text-2xl">قَتَلَ</td><td class="arab text-2xl">يَقْتُلُ</td><td class="arab text-2xl font-bold text-pink-700">قَتْلًا</td></tr>
+        <tr class="border-b"><td class="arab text-2xl">كَتَبَ</td><td class="arab text-2xl">يَكْتُبُ</td><td class="arab text-2xl font-bold text-pink-700">كِتَابَةً</td></tr>
+        <tr class="bg-pink-50"><td class="arab text-2xl">جَلَسَ</td><td class="arab text-2xl">يَجْلِسُ</td><td class="arab text-2xl font-bold text-pink-700">جُلُوسًا</td></tr>
+      </table>
+    </div>
+
+    <p class="arab text-3xl text-center font-bold text-slate-700">وَهُوَ قِسْمَانِ: لَفْظِيٌّ، وَمَعْنَوِيٌّ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Mashdar ada dua macam, <span class="text-pink-700">klik kotaknya</span></p>
+
+    <div class="grid md:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-pink-50 text-pink-800" onclick="buka('lafdzi',this)">
+          <p class="arab text-5xl font-bold">لَفْظِيٌّ</p>
+          <p class="font-extrabold">MASHDAR LAFDZI</p>
+          <p class="text-sm text-slate-600 mt-1">Lafadznya sama dengan fi'ilnya.</p>
+          <p class="arab text-3xl text-center mt-2">قَتَلْتُهُ قَتْلًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-lafdzi" class="detail bg-white border-2 border-pink-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-pink-50 rounded-2xl p-2">فَإِنْ وَافَقَ لَفْظُهُ لَفْظَ فِعْلِهِ فَهُوَ لَفْظِيٌّ</p>
+          <p>Kalau lafadznya cocok dengan lafadz fi'ilnya, itu lafdzi. Hurufnya sama.</p>
+          <p class="baris"><span><span class="arab text-2xl">قَتَلْتُهُ قَتْلًا</span>قَتَلَ dan قَتْلًا, hurufnya ق ت ل semua</span></p>
+          <p class="baris"><span><span class="arab text-2xl">ضَرَبْتُهُ ضَرْبًا</span>ضَرَبَ dan ضَرْبًا, hurufnya ض ر ب</span></p>
+          <p class="baris"><span><span class="arab text-2xl">كَتَبْتُ كِتَابَةً</span>كَتَبَ dan كِتَابَةً, hurufnya ك ت ب</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-rose-50 text-rose-800" onclick="buka('manawi',this)">
+          <p class="arab text-5xl font-bold">مَعْنَوِيٌّ</p>
+          <p class="font-extrabold">MASHDAR MA'NAWI</p>
+          <p class="text-sm text-slate-600 mt-1">Maknanya sama, lafadznya beda.</p>
+          <p class="arab text-3xl text-center mt-2">جَلَسْتُ قُعُودًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-manawi" class="detail bg-white border-2 border-rose-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-rose-50 rounded-2xl p-2">وَإِنْ وَافَقَ مَعْنَى فِعْلِهِ دُونَ لَفْظِهِ فَهُوَ مَعْنَوِيٌّ</p>
+          <p>Kalau maknanya cocok dengan fi'ilnya tapi lafadznya tidak, itu ma'nawi.</p>
+          <p class="baris"><span><span class="arab text-2xl">جَلَسْتُ قُعُودًا</span>saya duduk. جَلَسَ dan قُعُودًا artinya sama-sama duduk, hurufnya beda</span></p>
+          <p class="baris"><span><span class="arab text-2xl">قُمْتُ وُقُوفًا</span>saya berdiri. قَامَ dan وُقُوفًا artinya sama-sama berdiri</span></p>
+          <p class="text-slate-500">وَمَا أَشْبَهَ ذَلِكَ, dan yang semisalnya.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-pink-50 border-2 border-pink-300 rounded-3xl p-5">
+        <p class="arab text-3xl">ضَرَبْتُهُ ضَرْبًا</p>
+        <p class="font-bold text-pink-700 mt-2">Lafdzi</p>
+        <p class="text-slate-500">Hurufnya sama, ض ر ب</p></div>
+      <div class="bg-rose-50 border-2 border-rose-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَلَسْتُ قُعُودًا</p>
+        <p class="font-bold text-rose-700 mt-2">Ma'nawi</p>
+        <p class="text-slate-500">Artinya sama, hurufnya beda</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-pink-900 text-white p-6 text-center">
+    <p class="text-sm text-pink-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('qatl',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-pink-100" style="line-height:1.9">قَتَلْتُهُ قَتْلًا</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Lafdzi</span></button>
+      <button onclick="kata('dhorb',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-pink-100" style="line-height:1.9">ضَرَبْتُهُ ضَرْبًا</span>
+        <span class="block bg-rose-500 text-white text-xs font-bold rounded-full px-3 py-1">Lafdzi</span></button>
+      <button onclick="kata('quud',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-pink-100" style="line-height:1.9">جَلَسْتُ قُعُودًا</span>
+        <span class="block bg-fuchsia-500 text-white text-xs font-bold rounded-full px-3 py-1">Ma'nawi</span></button>
+      <button onclick="kata('wuquf',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-pink-100" style="line-height:1.9">قُمْتُ وُقُوفًا</span>
+        <span class="block bg-purple-500 text-white text-xs font-bold rounded-full px-3 py-1">Ma'nawi</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Mashdar itu yang ketiga, lafdzi atau ma'nawi</p>
+  </div>
+</div>
+
+<a href="bab16.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 16: Dzhorof Zaman dan Makan</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+qatl:{warna:'text-pink-600',latar:'bg-pink-50',judul:'قَتَلْتُهُ قَتْلًا — Mashdar lafdzi',
+isi:`<p>Saya membunuhnya. قَتْلًا mashdar, nashob fathah.</p>
+<p class="mt-2">Lafadznya sama dengan fi'ilnya قَتَلَ, hurufnya ق ت ل.</p>`},
+dhorb:{warna:'text-rose-600',latar:'bg-rose-50',judul:'ضَرَبْتُهُ ضَرْبًا — Mashdar lafdzi',
+isi:`<p>Saya memukulnya. ضَرْبًا mashdar, nashob fathah.</p>
+<p class="mt-2">Tashrifnya ضَرَبَ، يَضْرِبُ، ضَرْبًا, yang ketiga.</p>`},
+quud:{warna:'text-fuchsia-600',latar:'bg-fuchsia-50',judul:'جَلَسْتُ قُعُودًا — Mashdar ma\'nawi',
+isi:`<p>Saya duduk. قُعُودًا mashdar, nashob fathah.</p>
+<p class="mt-2">Maknanya sama dengan جَلَسَ, duduk, tapi lafadznya beda.</p>`},
+wuquf:{warna:'text-purple-600',latar:'bg-purple-50',judul:'قُمْتُ وُقُوفًا — Mashdar ma\'nawi',
+isi:`<p>Saya berdiri. وُقُوفًا mashdar, nashob fathah.</p>
+<p class="mt-2">Maknanya sama dengan قَامَ, berdiri, tapi lafadznya beda.</p>`}
+};
+</script>
+</body>
+</html>
