@@ -3,102 +3,200 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bab 1 Macam-Macam Kata | Ajurrumiyyah</title>
+<title>Bab 1 Jenis-Jenis Kalam | Ajurrumiyyah</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#0b5d4e,#0e7a63 55%,#0a4f5e)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#123a5c;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.chip{background:#fff;border-radius:.9rem;padding:8px 4px;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.08)}
+.detail{display:none}
+.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+</style>
 </head>
 <body data-halaman="bab1">
 
 <div id="kepala-web"></div>
-<main class="max-w-5xl mx-auto px-4 py-6 space-y-6" id="isi"></main>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <!-- JUDUL POSTER -->
+  <div class="kepala-poster">
+    <p class="text-amber-300 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-book-open"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-amber-200" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">أَنْوَاعُ الْكَلَامِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">JENIS-JENIS KALAM</h1>
+      <p class="font-semibold text-slate-600">(Susunan Kata dalam Bahasa Arab)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-teal-600 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; DASAR MEMAHAMI BAHASA ARAB</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <!-- PENGERTIAN KALAM -->
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-teal-300 rounded-3xl p-5 bg-teal-50/50">
+        <span class="bg-teal-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْكَلَامُ</span></span>
+        <p class="arab text-3xl text-center mt-3">هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Kalam adalah ucapan yang tersusun dan memberi makna yang bermanfaat menurut bahasa Arab.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Kalam itu seperti kalimat lengkap. Tersusun dari beberapa kata, jelas artinya, dan bisa dipahami.</p>
+        <p class="text-sm mt-2">Contoh: <span class="arab text-2xl">كَتَبَ الطَّالِبُ الدَّرْسَ</span> siswa itu menulis pelajaran. Sudah tersusun dan memberi makna yang sempurna.</p>
+        <p class="text-sm mt-2 text-red-600">Bukan kalam: <span class="arab text-2xl">إِنْ قَامَ زَيْدٌ</span> jika Zaid berdiri... terus apa? Masih menggantung.</p>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">
+      <i class="fa-solid fa-arrow-right text-teal-600"></i> Kalam terbagi menjadi 3 bagian, <span class="text-teal-700">klik kotaknya</span> <i class="fa-solid fa-arrow-left text-teal-600"></i>
+    </p>
+
+    <!-- TIGA KOTAK -->
+    <div class="grid md:grid-cols-3 gap-4 items-start">
+
+      <!-- ISIM -->
+      <div>
+        <div class="kotak-jenis bg-emerald-50 text-emerald-800" onclick="buka('isim',this)">
+          <div class="flex justify-between items-start">
+            <div><p class="arab text-5xl font-bold">اِسْمٌ</p>
+            <p class="font-extrabold">ISIM (Kata Benda)</p></div>
+            <i class="fa-solid fa-tag text-3xl text-emerald-500"></i>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">Menunjukkan nama orang, tempat, benda, sifat, dan lain-lain. Tidak menunjukkan waktu.</p>
+          <div class="grid grid-cols-3 gap-2 mt-3">
+            <div class="chip"><p class="arab text-2xl">كِتَابٌ</p><small>(buku)</small></div>
+            <div class="chip"><p class="arab text-2xl">مَدْرَسَةٌ</p><small>(sekolah)</small></div>
+            <div class="chip"><p class="arab text-2xl">شَجَرَةٌ</p><small>(pohon)</small></div>
+          </div>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk ciri-cirinya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-isim" class="detail bg-white border-2 border-emerald-200 rounded-3xl p-5 mt-3">
+          <p class="font-extrabold text-emerald-700 mb-3">Ciri-cirinya, tandanya ada 5:</p>
+          <div class="space-y-3 text-sm">
+            <p class="flex gap-2"><span class="nomor bg-emerald-500">1</span><span>Bisa berakhir bunyi i, namanya khafdh<br>Contoh: <span class="arab text-xl">فِي الْمَسْجِدِ</span></span></p>
+            <p class="flex gap-2"><span class="nomor bg-emerald-500">2</span><span>Bisa ada bunyi n di akhir, namanya tanwin<br>Contoh: <span class="arab text-xl">كِتَابٌ، قَلَمٌ</span></span></p>
+            <p class="flex gap-2"><span class="nomor bg-emerald-500">3</span><span>Bisa diawali al<br>Contoh: <span class="arab text-xl">الْكِتَابُ، الْمَدْرَسَةُ</span></span></p>
+            <p class="flex gap-2"><span class="nomor bg-emerald-500">4</span><span>Didahului huruf pembantu<br><span class="arab text-xl">مِنْ، إِلَى، عَنْ، عَلَى، فِي، رُبَّ، الْبَاءُ، الْكَافُ، اللَّامُ</span></span></p>
+            <p class="flex gap-2"><span class="nomor bg-emerald-500">5</span><span>Didahului kata sumpah<br><span class="arab text-xl">وَاللهِ، بِاللهِ، تَاللهِ</span></span></p>
+          </div>
+          <p class="bg-emerald-50 rounded-2xl p-3 text-sm mt-4"><strong>Ingat:</strong> satu saja bisa, kata itu pasti isim.</p>
+        </div>
+      </div>
+
+      <!-- FI'IL -->
+      <div>
+        <div class="kotak-jenis bg-orange-50 text-orange-800" onclick="buka('fiil',this)">
+          <div class="flex justify-between items-start">
+            <div><p class="arab text-5xl font-bold">فِعْلٌ</p>
+            <p class="font-extrabold">FI'IL (Kata Kerja)</p></div>
+            <i class="fa-solid fa-person-running text-3xl text-orange-500"></i>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">Menunjukkan perbuatan dan berkaitan dengan waktu, sekarang, dulu, atau akan datang.</p>
+          <div class="grid grid-cols-3 gap-2 mt-3">
+            <div class="chip"><p class="arab text-2xl">كَتَبَ</p><small>(telah menulis)</small></div>
+            <div class="chip"><p class="arab text-2xl">يَكْتُبُ</p><small>(sedang menulis)</small></div>
+            <div class="chip"><p class="arab text-2xl">اُكْتُبْ</p><small>(tulislah)</small></div>
+          </div>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk ciri-cirinya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-fiil" class="detail bg-white border-2 border-orange-200 rounded-3xl p-5 mt-3">
+          <p class="font-extrabold text-orange-600 mb-3">Ciri-cirinya, tandanya ada 4:</p>
+          <div class="space-y-3 text-sm">
+            <p class="flex gap-2"><span class="nomor bg-orange-500">1</span><span>Didahului <span class="arab text-xl">قَدْ</span><br>Contoh: <span class="arab text-xl">قَدْ كَتَبَ</span> sungguh dia telah menulis</span></p>
+            <p class="flex gap-2"><span class="nomor bg-orange-500">2</span><span>Didahului sa, artinya akan<br>Contoh: <span class="arab text-xl">سَيَكْتُبُ</span> dia akan menulis</span></p>
+            <p class="flex gap-2"><span class="nomor bg-orange-500">3</span><span>Didahului <span class="arab text-xl">سَوْفَ</span>, artinya akan, masih lama<br>Contoh: <span class="arab text-xl">سَوْفَ يَكْتُبُ</span></span></p>
+            <p class="flex gap-2"><span class="nomor bg-orange-500">4</span><span>Diakhiri ta mati untuk perempuan<br>Contoh: <span class="arab text-xl">كَتَبَتْ</span> dia perempuan telah menulis</span></p>
+          </div>
+          <p class="bg-amber-50 rounded-2xl p-3 text-sm mt-4"><i class="fa-solid fa-star text-amber-500"></i> <strong>Tips mudah:</strong> kalau bisa diberi keterangan waktu, dulu, sekarang, nanti, itu fi'il.</p>
+        </div>
+      </div>
+
+      <!-- HARF -->
+      <div>
+        <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('harf',this)">
+          <div class="flex justify-between items-start">
+            <div><p class="arab text-5xl font-bold">حَرْفٌ</p>
+            <p class="font-extrabold">HARF (Kata Bantu)</p></div>
+            <i class="fa-solid fa-puzzle-piece text-3xl text-violet-500"></i>
+          </div>
+          <p class="text-sm text-slate-600 mt-2">Kata yang datang untuk memberi makna tambahan, tidak bisa berdiri sendiri.</p>
+          <div class="grid grid-cols-4 gap-2 mt-3">
+            <div class="chip"><p class="arab text-2xl">مِنْ</p><small>(dari)</small></div>
+            <div class="chip"><p class="arab text-2xl">فِي</p><small>(di dalam)</small></div>
+            <div class="chip"><p class="arab text-2xl">إِلَى</p><small>(ke)</small></div>
+            <div class="chip"><p class="arab text-2xl">عَلَى</p><small>(di atas)</small></div>
+          </div>
+          <p class="text-center font-bold text-sm mt-3">Klik untuk ciri-cirinya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-harf" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3">
+          <p class="font-extrabold text-violet-700 mb-3">Ciri-cirinya:</p>
+          <p class="arab text-2xl text-center bg-violet-50 rounded-2xl p-3">وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ</p>
+          <div class="flex justify-center gap-3 mt-4 font-extrabold">
+            <span class="bg-red-50 text-red-600 border-2 border-red-300 rounded-full px-4 py-1.5"><i class="fa-solid fa-xmark"></i> ISIM</span>
+            <span class="bg-red-50 text-red-600 border-2 border-red-300 rounded-full px-4 py-1.5"><i class="fa-solid fa-xmark"></i> FI'IL</span>
+          </div>
+          <p class="text-sm text-slate-600 mt-3">Tidak bisa menerima tanda isim dan tidak bisa menerima tanda fi'il. Jadi kalau bukan isim dan bukan fi'il, maka ia adalah harf.</p>
+          <p class="bg-violet-50 rounded-2xl p-3 text-sm mt-3">Harf tidak menunjukkan benda seperti isim, tidak menunjukkan waktu seperti fi'il, tetapi menghubungkan kata dalam kalimat. Sendirian tidak jelas: <span class="arab text-xl">فِي</span> di dalam apa? Harus ada kata sesudahnya.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- RINGKASAN -->
+    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5">
+      <p class="text-center font-extrabold text-sky-900"><i class="fa-solid fa-magnifying-glass"></i> RINGKASAN CEPAT, CARA MENENTUKANNYA</p>
+      <div class="grid md:grid-cols-3 gap-3 mt-4 text-sm">
+        <div class="bg-white rounded-2xl p-4 flex gap-3"><span class="nomor bg-emerald-500" style="width:32px;height:32px;font-size:16px">1</span>
+        <span><strong>Ada tanda isim? Berarti ISIM</strong><br><span class="text-slate-500">Bisa tanwin, bunyi i, ada al, atau didahului huruf pembantu</span></span></div>
+        <div class="bg-white rounded-2xl p-4 flex gap-3"><span class="nomor bg-orange-500" style="width:32px;height:32px;font-size:16px">2</span>
+        <span><strong>Ada tanda fi'il? Berarti FI'IL</strong><br><span class="text-slate-500">Ada qad, sa, saufa, atau diakhiri ta mati</span></span></div>
+        <div class="bg-white rounded-2xl p-4 flex gap-3"><span class="nomor bg-violet-500" style="width:32px;height:32px;font-size:16px">3</span>
+        <span><strong>Tidak ada keduanya? Berarti HARF</strong><br><span class="text-slate-500">Bukan isim, bukan fi'il, pasti harf</span></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONTOH SATU KALIMAT -->
+  <div class="bg-gradient-to-r from-slate-900 to-teal-900 text-white p-6 text-center">
+    <p class="text-sm text-teal-200">Contoh dalam satu kalimat:</p>
+    <p class="arab text-5xl font-bold text-amber-200 mt-1">كَتَبَ الطَّالِبُ فِي الْمَدْرَسَةِ</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4 text-sm font-bold">
+      <span class="bg-orange-500 rounded-full px-4 py-1.5">Fi'il, telah menulis</span>
+      <span class="bg-emerald-500 rounded-full px-4 py-1.5">Isim, siswa itu</span>
+      <span class="bg-violet-500 rounded-full px-4 py-1.5">Harf, di dalam</span>
+      <span class="bg-emerald-500 rounded-full px-4 py-1.5">Isim, sekolah</span>
+    </div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Kalam = Isim + Fi'il + Harf, tersusun menjadi kalimat yang bermanfaat</p>
+  </div>
+</div>
+
+<a href="bab2.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 2: Akhir Kata Berubah</a>
+</main>
+
 <div id="kaki-web"></div>
 
 <script src="app.js"></script>
 <script>
-const b = B.bab1;
-document.getElementById('isi').innerHTML =
-
-kepala(b, 'Semua kata bahasa Arab masuk ke salah satu dari tiga ini') +
-
-kotak('Pertama, apa itu kalimat?',
-matn('الْكَلَامُ: هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ', b) + `
-<p class="mt-4 leading-relaxed">Kalimat adalah <strong>ucapan yang sudah lengkap</strong>. Kalau kamu bicara dan temanmu langsung paham, tidak menunggu lanjutannya, itu kalimat.</p>
-<div class="grid md:grid-cols-2 gap-4 mt-4 text-center">
-  <div class="bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-5 kartu">
-    <i class="fa-solid fa-circle-check text-4xl text-emerald-600"></i>
-    <p class="arab text-4xl mt-2">زَيْدٌ قَائِمٌ</p>
-    <p class="font-bold text-emerald-700">Ini kalimat</p>
-    <p class="text-sm text-slate-500">Zaid berdiri. Sudah jelas, selesai.</p>
-  </div>
-  <div class="bg-red-50 border-2 border-red-300 rounded-3xl p-5 kartu">
-    <i class="fa-solid fa-hourglass-half text-4xl text-red-500"></i>
-    <p class="arab text-4xl mt-2">إِنْ قَامَ زَيْدٌ</p>
-    <p class="font-bold text-red-600">Ini bukan kalimat</p>
-    <p class="text-sm text-slate-500">Jika Zaid berdiri... Terus apa? Masih menggantung.</p>
-  </div>
-</div>`, b) +
-
-kotak('Kata itu ada 3 macam',
-matn('وَأَقْسَامُهُ ثَلَاثَةٌ: اِسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى', b) + `
-<div class="space-y-4 mt-5">
-  <div class="bg-emerald-50 rounded-3xl p-5 flex gap-4">
-    <i class="fa-solid fa-box text-4xl text-emerald-600"></i>
-    <div>
-      <p class="font-bold text-lg">1. Kata benda <span class="arab text-2xl text-emerald-700">اِسْمٌ</span></p>
-      <p class="text-sm text-slate-600">Nama orang, nama benda, nama tempat. Tidak ada waktunya. Buku kemarin buku, besok tetap buku.</p>
-      <p class="arab text-2xl mt-2">كِتَابٌ buku &middot; زَيْدٌ Zaid &middot; مَسْجِدٌ masjid</p>
-    </div>
-  </div>
-  <div class="bg-amber-50 rounded-3xl p-5 flex gap-4">
-    <i class="fa-solid fa-person-running text-4xl text-amber-600"></i>
-    <div>
-      <p class="font-bold text-lg">2. Kata kerja <span class="arab text-2xl text-amber-700">فِعْلٌ</span></p>
-      <p class="text-sm text-slate-600">Ada pekerjaannya, dan ada waktunya. Sudah, sedang, atau perintah.</p>
-      <p class="arab text-2xl mt-2">كَتَبَ sudah menulis &middot; يَكْتُبُ sedang menulis &middot; اُكْتُبْ tulislah</p>
-    </div>
-  </div>
-  <div class="bg-sky-50 rounded-3xl p-5 flex gap-4">
-    <i class="fa-solid fa-puzzle-piece text-4xl text-sky-600"></i>
-    <div>
-      <p class="font-bold text-lg">3. Huruf pembantu <span class="arab text-2xl text-sky-700">حَرْفٌ</span></p>
-      <p class="text-sm text-slate-600">Kata kecil yang membantu kata lain. Sendirian tidak jelas. فِي artinya di dalam, di dalam apa? Harus ada kata sesudahnya: فِي الْمَسْجِدِ di dalam masjid, baru jelas.</p>
-      <p class="arab text-2xl mt-2">مِنْ dari &middot; فِي di dalam &middot; إِلَى ke &middot; هَلْ apakah</p>
-    </div>
-  </div>
-</div>`, b) +
-
-kotak('Cara mengenali kata benda, tandanya ada 5',
-'<p class="text-sm text-slate-600 mb-4">Kalau satu saja bisa, kata itu pasti kata benda.</p>' +
-daftar([
-["الْخَفْضُ","Akhirnya bisa berbunyi i","Contoh sesudah kata di dalam","فِي الْمَسْجِدِ"],
-["التَّنْوِينُ","Akhirnya ada bunyi n","Bunyinya un, an, atau in","كِتَابٌ"],
-["الْأَلِفُ وَاللَّامُ","Depannya bisa ditambah al","Seperti kata the dalam bahasa Inggris","الْكِتَابُ"],
-["حُرُوفُ الْخَفْضِ","Sesudah huruf pembantu","Dari, ke, di, atas, dengan, untuk","مِنَ الْمَدْرَسَةِ"],
-["حُرُوفُ الْقَسَمِ","Sesudah kata sumpah","Artinya demi","وَاللهِ"]
-], b), b) +
-
-kotak('Cara mengenali kata kerja, tandanya ada 4',
-daftar([
-["قَدْ","Didahului qad","Artinya sungguh, atau kadang","قَدْ كَتَبَ"],
-["السِّينُ","Didahului sa","Artinya akan, sebentar lagi","سَيَكْتُبُ"],
-["سَوْفَ","Didahului saufa","Artinya akan, masih lama","سَوْفَ يَكْتُبُ"],
-["تَاءُ التَّأْنِيثِ السَّاكِنَةُ","Belakangnya ta mati","Untuk perempuan","كَتَبَتْ"]
-], b), b) +
-
-kotak('Huruf pembantu itu yang mana?',
-matn('وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ', b) + `
-<p class="mt-4 leading-relaxed">Huruf pembantu adalah kata yang <strong>tidak bisa</strong> pakai tanda kata benda, dan <strong>tidak bisa</strong> pakai tanda kata kerja. Kalau dua-duanya tidak bisa, berarti dia huruf pembantu.</p>
-<p class="arab text-3xl text-center bg-slate-50 rounded-3xl p-4 mt-4">كَتَبَ الطَّالِبُ فِي الْمَدْرَسَةِ</p>
-<p class="text-center text-sm text-slate-500">Siswa itu menulis di sekolah</p>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-4 text-center text-sm">
-  <div class="bg-amber-50 rounded-2xl p-3"><p class="arab text-2xl">كَتَبَ</p>Kata kerja</div>
-  <div class="bg-emerald-50 rounded-2xl p-3"><p class="arab text-2xl">الطَّالِبُ</p>Kata benda</div>
-  <div class="bg-sky-50 rounded-2xl p-3"><p class="arab text-2xl">فِي</p>Huruf pembantu</div>
-  <div class="bg-emerald-50 rounded-2xl p-3"><p class="arab text-2xl">الْمَدْرَسَةِ</p>Kata benda</div>
-</div>`, b) +
-
-lanjut('bab2.html', 'Lanjut Bab 2: Akhir Kata Berubah');
+function buka(nama, kotak){
+  const d = document.getElementById('detail-' + nama);
+  const sudah = d.classList.contains('muncul');
+  document.querySelectorAll('.detail').forEach(x => x.classList.remove('muncul'));
+  document.querySelectorAll('.kotak-jenis').forEach(x => x.classList.remove('terbuka'));
+  if(!sudah){ d.classList.add('muncul'); kotak.classList.add('terbuka'); }
+}
 </script>
 </body>
 </html>
