@@ -6,7 +6,7 @@
 <title>Bab 2 I'rab | Ajurrumiyyah</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=3">
 <style>
 .poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
 .kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
@@ -19,12 +19,11 @@ padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
 .kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
 .kotak-jenis.terbuka{border-color:currentColor}
-.chip{background:#fff;border-radius:.9rem;padding:8px 4px;text-align:center;box-shadow:0 3px 8px rgba(0,0,0,.08)}
 .detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
 .nomor{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;
 display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
 .putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
-.baris{display:flex;gap:10px;align-items:center;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
 </style>
 </head>
 <body data-halaman="bab2">
@@ -62,7 +61,8 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
       </div>
     </div>
 
-    <p class="text-center font-extrabold text-lg text-slate-700">
+    <p class="arab text-3xl text-center font-bold text-slate-700">وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">
       Perubahan itu ada 4 macam, <span class="text-amber-700">klik kotaknya</span> untuk melihat tandanya
     </p>
 
@@ -79,10 +79,11 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
           <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
         <div id="detail-rafa" class="detail bg-white border-2 border-emerald-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="baris"><span class="nomor bg-emerald-500">1</span><span><strong>Dhammah</strong>, bunyi u, yang paling sering<br><span class="arab text-2xl">الطَّالِبُ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">2</span><span><strong>Huruf wawu</strong>, untuk jamak laki-laki<br><span class="arab text-2xl">الْمُسْلِمُونَ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">3</span><span><strong>Huruf alif</strong>, untuk berdua<br><span class="arab text-2xl">الطَّالِبَانِ</span></span></p>
-          <p class="baris"><span class="nomor bg-emerald-500">4</span><span><strong>Huruf nun tetap</strong>, untuk kata kerja khusus<br><span class="arab text-2xl">يَكْتُبُونَ</span></span></p>
+          <p class="arab text-2xl text-center bg-emerald-50 rounded-2xl p-2">وَلِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ</p>
+          <p class="baris"><span class="nomor bg-emerald-500">1</span><span><span class="arab text-2xl">الضَّمَّةُ</span><strong>Dhammah</strong>, bunyi u, yang paling sering<span class="arab text-2xl">الطَّالِبُ</span></span></p>
+          <p class="baris"><span class="nomor bg-emerald-500">2</span><span><span class="arab text-2xl">الْوَاوُ</span><strong>Wawu</strong>, untuk jamak laki-laki<span class="arab text-2xl">الْمُسْلِمُونَ</span></span></p>
+          <p class="baris"><span class="nomor bg-emerald-500">3</span><span><span class="arab text-2xl">الْأَلِفُ</span><strong>Alif</strong>, untuk berdua<span class="arab text-2xl">الطَّالِبَانِ</span></span></p>
+          <p class="baris"><span class="nomor bg-emerald-500">4</span><span><span class="arab text-2xl">النُّونُ</span><strong>Nun tetap</strong>, untuk kata kerja khusus<span class="arab text-2xl">يَكْتُبُونَ</span></span></p>
         </div>
       </div>
 
@@ -97,11 +98,12 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
           <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
         <div id="detail-nashab" class="detail bg-white border-2 border-amber-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="baris"><span class="nomor bg-amber-500">1</span><span><strong>Fathah</strong>, bunyi a, yang paling sering<br><span class="arab text-2xl">الطَّالِبَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">2</span><span><strong>Huruf alif</strong>, untuk lima kata khusus<br><span class="arab text-2xl">رَأَيْتُ أَبَاكَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">3</span><span><strong>Kasrah</strong>, bunyi i, untuk jamak perempuan<br><span class="arab text-2xl">رَأَيْتُ الطَّالِبَاتِ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">4</span><span><strong>Huruf ya</strong>, untuk berdua dan jamak laki-laki<br><span class="arab text-2xl">الْمُسْلِمِينَ</span></span></p>
-          <p class="baris"><span class="nomor bg-amber-500">5</span><span><strong>Nun dibuang</strong>, untuk kata kerja khusus<br><span class="arab text-2xl">لَنْ يَكْتُبُوا</span></span></p>
+          <p class="arab text-2xl text-center bg-amber-50 rounded-2xl p-2">وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الْفَتْحَةُ، وَالْأَلِفُ، وَالْكَسْرَةُ، وَالْيَاءُ، وَحَذْفُ النُّونِ</p>
+          <p class="baris"><span class="nomor bg-amber-500">1</span><span><span class="arab text-2xl">الْفَتْحَةُ</span><strong>Fathah</strong>, bunyi a, yang paling sering<span class="arab text-2xl">الطَّالِبَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">2</span><span><span class="arab text-2xl">الْأَلِفُ</span><strong>Alif</strong>, untuk lima kata khusus<span class="arab text-2xl">رَأَيْتُ أَبَاكَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">3</span><span><span class="arab text-2xl">الْكَسْرَةُ</span><strong>Kasrah</strong>, bunyi i, untuk jamak perempuan<span class="arab text-2xl">رَأَيْتُ الطَّالِبَاتِ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">4</span><span><span class="arab text-2xl">الْيَاءُ</span><strong>Ya</strong>, untuk berdua dan jamak laki-laki<span class="arab text-2xl">الْمُسْلِمِينَ</span></span></p>
+          <p class="baris"><span class="nomor bg-amber-500">5</span><span><span class="arab text-2xl">حَذْفُ النُّونِ</span><strong>Nunnya dibuang</strong>, untuk kata kerja khusus<span class="arab text-2xl">لَنْ يَكْتُبُوا</span></span></p>
         </div>
       </div>
 
@@ -116,9 +118,10 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
           <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
         <div id="detail-khafdh" class="detail bg-white border-2 border-sky-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="baris"><span class="nomor bg-sky-500">1</span><span><strong>Kasrah</strong>, bunyi i, yang paling sering<br><span class="arab text-2xl">بِالطَّالِبِ</span></span></p>
-          <p class="baris"><span class="nomor bg-sky-500">2</span><span><strong>Huruf ya</strong>, untuk berdua dan jamak laki-laki<br><span class="arab text-2xl">بِالْمُسْلِمِينَ</span></span></p>
-          <p class="baris"><span class="nomor bg-sky-500">3</span><span><strong>Fathah</strong>, bunyi a, untuk kata khusus seperti Ahmad<br><span class="arab text-2xl">بِأَحْمَدَ</span></span></p>
+          <p class="arab text-2xl text-center bg-sky-50 rounded-2xl p-2">وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ، وَالْيَاءُ، وَالْفَتْحَةُ</p>
+          <p class="baris"><span class="nomor bg-sky-500">1</span><span><span class="arab text-2xl">الْكَسْرَةُ</span><strong>Kasrah</strong>, bunyi i, yang paling sering<span class="arab text-2xl">بِالطَّالِبِ</span></span></p>
+          <p class="baris"><span class="nomor bg-sky-500">2</span><span><span class="arab text-2xl">الْيَاءُ</span><strong>Ya</strong>, untuk berdua dan jamak laki-laki<span class="arab text-2xl">بِالْمُسْلِمِينَ</span></span></p>
+          <p class="baris"><span class="nomor bg-sky-500">3</span><span><span class="arab text-2xl">الْفَتْحَةُ</span><strong>Fathah</strong>, bunyi a, untuk kata khusus seperti Ahmad<span class="arab text-2xl">بِأَحْمَدَ</span></span></p>
         </div>
       </div>
 
@@ -133,11 +136,14 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
           <p class="text-center font-bold text-sm mt-3">Klik untuk tandanya <i class="fa-solid fa-chevron-down putar"></i></p>
         </div>
         <div id="detail-jazm" class="detail bg-white border-2 border-red-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
-          <p class="baris"><span class="nomor bg-red-500">1</span><span><strong>Sukun</strong>, mati<br><span class="arab text-2xl">لَمْ يَكْتُبْ</span> dia belum menulis</span></p>
-          <p class="baris"><span class="nomor bg-red-500">2</span><span><strong>Dibuang</strong>, huruf akhir atau nunnya<br><span class="arab text-2xl">لَمْ يَدْعُ</span> dan <span class="arab text-2xl">لَمْ يَكْتُبُوا</span></span></p>
+          <p class="arab text-2xl text-center bg-red-50 rounded-2xl p-2">وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ، وَالْحَذْفُ</p>
+          <p class="baris"><span class="nomor bg-red-500">1</span><span><span class="arab text-2xl">السُّكُونُ</span><strong>Sukun</strong>, mati<span class="arab text-2xl">لَمْ يَكْتُبْ</span>dia belum menulis</span></p>
+          <p class="baris"><span class="nomor bg-red-500">2</span><span><span class="arab text-2xl">الْحَذْفُ</span><strong>Dibuang</strong>, huruf akhir atau nunnya<span class="arab text-2xl">لَمْ يَدْعُ</span>huruf wawunya dibuang<span class="arab text-2xl">لَمْ يَكْتُبُوا</span>nunnya dibuang, حَذْفُ النُّونِ</span></p>
         </div>
       </div>
     </div>
+
+    <p class="arab text-2xl text-center bg-slate-100 rounded-3xl p-4">فَلِلْأَسْمَاءِ مِنْ ذَلِكَ: الرَّفْعُ، وَالنَّصْبُ، وَالْخَفْضُ، وَلَا جَزْمَ فِيهَا. وَلِلْأَفْعَالِ مِنْ ذَلِكَ: الرَّفْعُ، وَالنَّصْبُ، وَالْجَزْمُ، وَلَا خَفْضَ فِيهَا</p>
 
     <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5">
       <p class="text-center font-extrabold text-sky-900"><i class="fa-solid fa-magnifying-glass"></i> RINGKASAN CEPAT</p>
@@ -197,15 +203,15 @@ const isiKata = {
 u:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'جَاءَ الطَّالِبُ — Rafa\' bunyi u',
 isi:`<p>Artinya <strong>siswa itu datang</strong>.</p>
 <p class="mt-2">Siapa yang datang? Siswa. Dia yang melakukan, jadi dia pelaku, fa'il.</p>
-<p class="mt-2">Pelaku akhirannya bunyi <strong>u</strong>, tandanya dhammah. Itu yang disebut rafa'.</p>`},
+<p class="mt-2">Pelaku akhirannya bunyi <strong>u</strong>, tandanya الضَّمَّةُ dhammah. Itu yang disebut rafa'.</p>`},
 a:{warna:'text-amber-600',latar:'bg-amber-50',judul:'رَأَيْتُ الطَّالِبَ — Nashab bunyi a',
 isi:`<p>Artinya <strong>saya melihat siswa itu</strong>.</p>
 <p class="mt-2">Siapa yang dilihat? Siswa. Dia yang dikenai pekerjaan, jadi dia objek. Di kitab namanya maf'ul bih.</p>
-<p class="mt-2">Objek akhirannya bunyi <strong>a</strong>, tandanya fathah. Itu yang disebut nashab.</p>`},
+<p class="mt-2">Objek akhirannya bunyi <strong>a</strong>, tandanya الْفَتْحَةُ fathah. Itu yang disebut nashab.</p>`},
 i:{warna:'text-sky-600',latar:'bg-sky-50',judul:'مَرَرْتُ بِالطَّالِبِ — Khafdh bunyi i',
 isi:`<p>Artinya <strong>saya lewat dekat siswa itu</strong>.</p>
 <p class="mt-2">Kata الطَّالِب di sini sesudah huruf bantu بِ yang artinya dengan atau dekat.</p>
-<p class="mt-2">Sesudah huruf bantu, akhirannya bunyi <strong>i</strong>, tandanya kasrah. Itu yang disebut khafdh.</p>`}
+<p class="mt-2">Sesudah huruf bantu, akhirannya bunyi <strong>i</strong>, tandanya الْكَسْرَةُ kasrah. Itu yang disebut khafdh.</p>`}
 };
 
 function kata(nama, tombol){
