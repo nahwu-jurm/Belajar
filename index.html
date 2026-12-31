@@ -8,35 +8,26 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="style.css?v=3">
 <style>
-.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
-.kepala-poster{position:relative;text-align:center;color:#fff;padding:40px 16px 32px;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),linear-gradient(135deg,#7c2d12,#ea580c 55%,#b45309)}
-.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
-.judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kartu{border-radius:1.8rem;padding:20px;color:#fff;box-shadow:0 14px 28px rgba(0,0,0,.18);display:block;transition:.2s}
+.kartu:hover{transform:translateY(-4px)}
+.lencana{display:inline-block;background:rgba(255,255,255,.25);font-size:11px;font-weight:800;letter-spacing:.05em;padding:4px 12px;border-radius:999px}
+.tombol{display:inline-block;background:#fff;font-weight:800;font-size:13px;padding:8px 18px;border-radius:999px;margin-top:14px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
 </style>
 </head>
 <body data-halaman="beranda">
 
 <div id="kepala-web"></div>
 
-<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
-<div class="poster naik">
-  <div class="kepala-poster">
-    <p class="text-amber-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-book-open"></i> <i class="fa-solid fa-star"></i></p>
-    <p class="arab text-6xl sm:text-7xl font-bold text-amber-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">الْآجُرُّومِيَّةُ</p>
-    <div class="judul-putih mt-2">
-      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">AJURRUMIYYAH</h1>
-      <p class="font-semibold text-slate-600">Belajar ilmu nahwu, awal kitab sampai Bab 24</p>
-    </div>
-    <p class="relative z-10 mt-4">
-      <a href="awal.html" class="inline-block bg-white text-orange-700 text-sm font-extrabold px-6 py-2.5 rounded-full shadow">MULAI BELAJAR</a>
-      <a href="latihan.html" class="inline-block bg-orange-700 text-white text-sm font-extrabold px-6 py-2.5 rounded-full shadow ml-2">LATIHAN SOAL</a>
-    </p>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6">
+  <div class="text-center mb-6">
+    <p class="arab text-6xl sm:text-7xl font-bold text-emerald-800">الْآجُرُّومِيَّةُ</p>
+    <h1 class="font-extrabold text-2xl sm:text-4xl text-slate-800 mt-2">AJURRUMIYYAH</h1>
+    <p class="font-semibold text-slate-500">Belajar ilmu nahwu, awal kitab sampai Bab 24</p>
   </div>
 
-  <div class="p-4 sm:p-6">
-    <div id="daftar-bab" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4"></div>
-  </div>
-</div>
+  <div id="daftar-bab" class="grid grid-cols-2 lg:grid-cols-3 gap-4"></div>
+
+  <p class="arab text-center text-3xl font-bold text-slate-700 mt-10">تَمَّ بِحَمْدِ اللهِ</p>
 </main>
 
 <div id="kaki-web"></div>
@@ -44,41 +35,41 @@
 <script src="app.js"></script>
 <script>
 const BAB = [
-["awal","Awal Kitab","Kalam dan pembagiannya","الْكَلَامُ"],
-["bab1","Bab 1","I'rab","الْإِعْرَابُ"],
-["bab2","Bab 2","Tanda-tanda i'rab","عَلَامَاتُ الْإِعْرَابِ"],
-["bab3","Bab 3","Af'al","الْأَفْعَالُ"],
-["bab4","Bab 4","Marfu'atul asma'","مَرْفُوعَاتُ الْأَسْمَاءِ"],
-["bab5","Bab 5","Fa'il","الْفَاعِلُ"],
-["bab6","Bab 6","Na'ibul fa'il","نَائِبُ الْفَاعِلِ"],
-["bab7","Bab 7","Mubtada' dan khobar","الْمُبْتَدَأُ وَالْخَبَرُ"],
-["bab8","Bab 8","Amil yang masuk mubtada' khobar","الْعَوَامِلُ"],
-["bab9","Bab 9","Na'at","النَّعْتُ"],
-["bab10","Bab 10","Athof","الْعَطْفُ"],
-["bab11","Bab 11","Taukid","التَّوْكِيدُ"],
-["bab12","Bab 12","Badal","الْبَدَلُ"],
-["bab13","Bab 13","Manshubatul asma'","مَنْصُوبَاتُ الْأَسْمَاءِ"],
-["bab14","Bab 14","Maf'ul bih","الْمَفْعُولُ بِهِ"],
-["bab15","Bab 15","Masdar","الْمَصْدَرُ"],
-["bab16","Bab 16","Zhorof zaman dan makan","الظَّرْفُ"],
-["bab17","Bab 17","Hal","الْحَالُ"],
-["bab18","Bab 18","Tamyiz","التَّمْيِيزُ"],
-["bab19","Bab 19","Istitsna","الِاسْتِثْنَاءُ"],
-["bab20","Bab 20","Laa","لَا"],
-["bab21","Bab 21","Munada","الْمُنَادَى"],
-["bab22","Bab 22","Maf'ul min ajlih","الْمَفْعُولُ مِنْ أَجْلِهِ"],
-["bab23","Bab 23","Maf'ul ma'ah","الْمَفْعُولُ مَعَهُ"],
-["bab24","Bab 24","Makhfudhatul asma'","مَخْفُوضَاتُ الْأَسْمَاءِ"],
-["latihan","Latihan Soal","75 soal, awal kitab sampai Bab 24","التَّدْرِيبَاتُ"]
+["awal","AWAL KITAB","Awal Kitab","Kalam dan pembagiannya","الْكَلَامُ","#059669,#0d9488","Mulai Belajar"],
+["bab1","BAB 1","Bab 1: I'rab","Pengertian i'rab dan pembagiannya","الْإِعْرَابُ","#0284c7,#2563eb","Mulai Belajar"],
+["bab2","BAB 2","Bab 2: Tanda I'rab","Tanda rofa', nashob, khofadh, jazm","عَلَامَاتُ الْإِعْرَابِ","#7c3aed,#9333ea","Mulai Belajar"],
+["bab3","BAB 3","Bab 3: Af'al","Madhi, mudhori', dan amr","الْأَفْعَالُ","#db2777,#e11d48","Mulai Belajar"],
+["bab4","BAB 4","Bab 4: Marfu'at","Isim yang rofa' ada tujuh","مَرْفُوعَاتُ الْأَسْمَاءِ","#ea580c,#d97706","Mulai Belajar"],
+["bab5","BAB 5","Bab 5: Fa'il","Isim rofa' sesudah fi'ilnya","الْفَاعِلُ","#16a34a,#059669","Mulai Belajar"],
+["bab6","BAB 6","Bab 6: Na'ibul Fa'il","Pengganti fa'il yang dibuang","نَائِبُ الْفَاعِلِ","#0891b2,#0284c7","Mulai Belajar"],
+["bab7","BAB 7","Bab 7: Mubtada' Khobar","Mubtada' dan khobar","الْمُبْتَدَأُ وَالْخَبَرُ","#4f46e5,#7c3aed","Mulai Belajar"],
+["bab8","BAB 8","Bab 8: Amil Nawasikh","Kana, inna, dan dzanna","الْعَوَامِلُ","#be185d,#db2777","Mulai Belajar"],
+["bab9","BAB 9","Bab 9: Na'at","Sifat yang mengikuti man'utnya","النَّعْتُ","#65a30d,#16a34a","Mulai Belajar"],
+["bab10","BAB 10","Bab 10: Athof","Huruf athof ada sepuluh","الْعَطْفُ","#0d9488,#0891b2","Mulai Belajar"],
+["bab11","BAB 11","Bab 11: Taukid","Lafadz taukid ada tujuh","التَّوْكِيدُ","#9333ea,#c026d3","Mulai Belajar"],
+["bab12","BAB 12","Bab 12: Badal","Badal ada empat macam","الْبَدَلُ","#dc2626,#ea580c","Mulai Belajar"],
+["bab13","BAB 13","Bab 13: Manshubat","Isim yang nashob ada lima belas","مَنْصُوبَاتُ الْأَسْمَاءِ","#b45309,#ca8a04","Mulai Belajar"],
+["bab14","BAB 14","Bab 14: Maf'ul Bih","Isim nashob yang dikenai pekerjaan","الْمَفْعُولُ بِهِ","#2563eb,#4f46e5","Mulai Belajar"],
+["bab15","BAB 15","Bab 15: Masdar","Maf'ul muthlaq","الْمَصْدَرُ","#059669,#65a30d","Mulai Belajar"],
+["bab16","BAB 16","Bab 16: Zhorof","Zhorof zaman dan makan","الظَّرْفُ","#0284c7,#0891b2","Mulai Belajar"],
+["bab17","BAB 17","Bab 17: Hal","Menjelaskan keadaan","الْحَالُ","#e11d48,#db2777","Mulai Belajar"],
+["bab18","BAB 18","Bab 18: Tamyiz","Menjelaskan kesamaran","التَّمْيِيزُ","#7c2d12,#b45309","Mulai Belajar"],
+["bab19","BAB 19","Bab 19: Istitsna","Pengecualian dengan illa","الِاسْتِثْنَاءُ","#0f766e,#059669","Mulai Belajar"],
+["bab20","BAB 20","Bab 20: Laa","Laa nafiyah lil jinsi","لَا","#1d4ed8,#0284c7","Mulai Belajar"],
+["bab21","BAB 21","Bab 21: Munada","Isim yang dipanggil","الْمُنَادَى","#a21caf,#9333ea","Mulai Belajar"],
+["bab22","BAB 22","Bab 22: Maf'ul Min Ajlih","Menjelaskan sebab","الْمَفْعُولُ مِنْ أَجْلِهِ","#6d28d9,#7c3aed","Mulai Belajar"],
+["bab23","BAB 23","Bab 23: Maf'ul Ma'ah","Sesudah wawu ma'iyyah","الْمَفْعُولُ مَعَهُ","#0d9488,#14b8a6","Mulai Belajar"],
+["bab24","BAB 24","Bab 24: Makhfudhat","Isim yang khofadh ada tiga","مَخْفُوضَاتُ الْأَسْمَاءِ","#0369a1,#2563eb","Mulai Belajar"],
+["latihan","LATIHAN","Latihan Soal","75 soal, awal kitab sampai Bab 24","التَّدْرِيبَاتُ","#ea580c,#dc2626","Mulai Latihan"]
 ];
 
 document.getElementById("daftar-bab").innerHTML = BAB.map(function (b) {
-  const latihan = b[0] === "latihan";
-  return `<a href="${b[0]}.html" class="block ${latihan ? "bg-orange-50" : "bg-white"} rounded-3xl p-5 shadow border-t-4 border-orange-500 hover:-translate-y-1 transition">
-    <span class="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">${b[1].toUpperCase()}</span>
-    <p class="arab text-3xl text-center my-3 text-orange-700">${b[3]}</p>
-    <h3 class="font-extrabold text-center text-slate-800">${b[1]}</h3>
-    <p class="text-sm text-center text-slate-500">${b[2]}</p>
+  return `<a href="${b[0]}.html" class="kartu" style="background:linear-gradient(135deg,${b[5]})">
+    <span class="lencana">${b[1]}</span>
+    <p class="arab text-4xl sm:text-5xl font-bold text-center my-4" style="text-shadow:0 2px 0 rgba(0,0,0,.2)">${b[4]}</p>
+    <h3 class="font-extrabold text-base sm:text-xl leading-tight">${b[2]}</h3>
+    <p class="text-sm text-white/85">${b[3]}</p>
+    <span class="tombol" style="color:#334155">${b[6]} <i class="fa-solid fa-arrow-right"></i></span>
   </a>`;
 }).join("");
 </script>
