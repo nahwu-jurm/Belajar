@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 11 Taukid | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#701a2e,#be123c 55%,#9f1239)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#701a2e;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab11">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-rose-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-circle-check"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-rose-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ التَّوْكِيدِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">TAUKID</h1>
+      <p class="font-semibold text-slate-600">(Penegasan, dirinya sendiri, semuanya)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-rose-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 11</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-rose-300 rounded-3xl p-5 bg-rose-50/60">
+        <span class="bg-rose-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">التَّوْكِيدُ</span></span>
+        <p class="arab text-2xl text-center mt-3">تَابِعٌ لِلْمُؤَكَّدِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Taukid adalah yang mengikuti muakkadnya dalam rofa', nashob, khofadh, dan ma'rifatnya.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Taukid itu penegasan, biar tidak salah paham. Muakkad itu yang ditegaskan. I'rabnya ikut yang ditegaskan.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ زَيْدٌ نَفْسُهُ</span><span>Zaid sendiri berdiri, bukan wakilnya. Dua-duanya rofa' dhommah</span></p>
+          <p class="baris"><span class="arab text-2xl">رَأَيْتُ الْقَوْمَ كُلَّهُمْ</span><span>Saya melihat kaum itu semuanya. Dua-duanya nashob fathah</span></p>
+          <p class="baris"><span class="arab text-2xl">مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ</span><span>Saya lewat dekat kaum itu semuanya. Dua-duanya khofadh</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="arab text-2xl text-center bg-slate-100 rounded-3xl p-4">وَيَكُونُ بِأَلْفَاظٍ مَعْلُومَةٍ، وَهِيَ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَأَجْمَعُ، وَتَوَابِعُ أَجْمَعَ، وَهِيَ: أَكْتَعُ، وَأَبْتَعُ، وَأَبْصَعُ</p>
+    <p class="text-center text-sm text-slate-600 -mt-3">Taukid itu dengan lafadz tertentu.</p>
+
+    <div>
+      <div class="kotak-jenis bg-rose-50 text-rose-800" onclick="buka('lafadz',this)">
+        <p class="arab text-5xl font-bold">أَلْفَاظُ التَّوْكِيدِ</p>
+        <p class="font-extrabold">LAFADZ TAUKID</p>
+        <p class="arab text-3xl text-center mt-2">النَّفْسُ، الْعَيْنُ، كُلٌّ، أَجْمَعُ</p>
+        <p class="text-center font-bold text-sm mt-2">Klik untuk daftarnya <i class="fa-solid fa-chevron-down putar"></i></p>
+      </div>
+      <div id="detail-lafadz" class="detail bg-white border-2 border-rose-200 rounded-3xl p-4 mt-3">
+        <table class="text-sm text-center">
+          <tr class="bg-gradient-to-r from-rose-600 to-pink-600 text-white">
+            <th class="text-left rounded-tl-2xl">Lafadz</th><th>Artinya</th><th class="rounded-tr-2xl">Contoh</th></tr>
+          <tr class="border-b"><td class="arab text-xl">النَّفْسُ</td><td class="text-left">Dirinya sendiri</td><td class="arab text-xl">قَامَ زَيْدٌ نَفْسُهُ</td></tr>
+          <tr class="border-b bg-rose-50"><td class="arab text-xl">الْعَيْنُ</td><td class="text-left">Dirinya sendiri</td><td class="arab text-xl">قَامَ زَيْدٌ عَيْنُهُ</td></tr>
+          <tr class="border-b"><td class="arab text-xl">كُلٌّ</td><td class="text-left">Semuanya</td><td class="arab text-xl">رَأَيْتُ الْقَوْمَ كُلَّهُمْ</td></tr>
+          <tr class="border-b bg-rose-50"><td class="arab text-xl">أَجْمَعُ</td><td class="text-left">Semuanya</td><td class="arab text-xl">مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ</td></tr>
+          <tr class="border-b"><td class="arab text-xl">أَكْتَعُ</td><td class="text-left">Pengikut ajma'</td><td class="arab text-xl">أَجْمَعِينَ أَكْتَعِينَ</td></tr>
+          <tr class="border-b bg-rose-50"><td class="arab text-xl">أَبْتَعُ</td><td class="text-left">Pengikut ajma'</td><td class="arab text-xl">أَكْتَعِينَ أَبْتَعِينَ</td></tr>
+          <tr class="bg-rose-50"><td class="arab text-xl">أَبْصَعُ</td><td class="text-left">Pengikut ajma'</td><td class="arab text-xl">أَبْتَعِينَ أَبْصَعِينَ</td></tr>
+        </table>
+        <p class="bg-amber-50 border-2 border-dashed border-amber-300 rounded-2xl p-3 text-sm mt-3">
+          <strong class="text-amber-700">Perhatikan:</strong> أَكْتَعُ, أَبْتَعُ, أَبْصَعُ itu pengikutnya أَجْمَعُ, tidak dipakai sendirian. Urutannya أَجْمَعِينَ أَكْتَعِينَ أَبْتَعِينَ أَبْصَعِينَ, semuanya sekali lagi biar makin tegas.</p>
+        <p class="bg-rose-50 rounded-2xl p-3 text-sm mt-2">نَفْسُهُ dan عَيْنُهُ ada dhomirnya yang kembali ke muakkadnya. كُلَّهُمْ juga ada dhomirnya. أَجْمَعِينَ tidak pakai dhomir.</p>
+      </div>
+    </div>
+
+    <div class="bg-white border-2 border-rose-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-rose-900">CONTOH KITABNYA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-rose-600 to-pink-600 text-white">
+          <th class="text-left rounded-tl-2xl">I'rab</th><th>Muakkad</th><th>Taukid</th><th class="rounded-tr-2xl">Kalimatnya</th></tr>
+        <tr class="border-b"><td class="text-left font-bold text-emerald-700">Rofa'</td>
+          <td class="arab text-xl">زَيْدٌ</td><td class="arab text-xl">نَفْسُهُ</td><td class="arab text-xl">قَامَ زَيْدٌ نَفْسُهُ</td></tr>
+        <tr class="border-b bg-rose-50"><td class="text-left font-bold text-amber-700">Nashob</td>
+          <td class="arab text-xl">الْقَوْمَ</td><td class="arab text-xl">كُلَّهُمْ</td><td class="arab text-xl">رَأَيْتُ الْقَوْمَ كُلَّهُمْ</td></tr>
+        <tr class="bg-rose-50"><td class="text-left font-bold text-sky-700">Khofadh</td>
+          <td class="arab text-xl">الْقَوْمِ</td><td class="arab text-xl">أَجْمَعِينَ</td><td class="arab text-xl">مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ</td></tr>
+      </table>
+      <p class="text-sm text-slate-500 text-center mt-3">أَجْمَعِينَ khofadhnya ya', karena bentuknya seperti jamak mudzakkar salim.</p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-rose-50 border-2 border-rose-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ الْمُعَلِّمُ نَفْسُهُ</p>
+        <p class="font-bold text-rose-700 mt-2">Dirinya sendiri</p>
+        <p class="text-slate-500">Guru itu sendiri datang, bukan utusannya</p></div>
+      <div class="bg-pink-50 border-2 border-pink-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ الطُّلَّابُ كُلُّهُمْ</p>
+        <p class="font-bold text-pink-700 mt-2">Semuanya</p>
+        <p class="text-slate-500">Siswa-siswa itu datang semuanya, tidak ada yang ketinggalan</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-rose-900 text-white p-6 text-center">
+    <p class="text-sm text-rose-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('nafsuh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-rose-100" style="line-height:1.9">قَامَ زَيْدٌ نَفْسُهُ</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Rofa'</span></button>
+      <button onclick="kata('kulluhum',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-rose-100" style="line-height:1.9">رَأَيْتُ الْقَوْمَ كُلَّهُمْ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Nashob</span></button>
+      <button onclick="kata('ajmain',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-rose-100" style="line-height:1.9">مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ</span>
+        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Khofadh</span></button>
+      <button onclick="kata('ainuh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-rose-100" style="line-height:1.9">قَامَ زَيْدٌ عَيْنُهُ</span>
+        <span class="block bg-rose-500 text-white text-xs font-bold rounded-full px-3 py-1">'Ainuhu</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Taukid ikut muakkadnya</p>
+  </div>
+</div>
+
+<a href="bab12.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 12: Badal</a>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+nafsuh:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'قَامَ زَيْدٌ نَفْسُهُ — Rofa\'',
+isi:`<p>Zaid sendiri berdiri. زَيْدٌ muakkad, fa'il rofa' dhommah.</p>
+<p class="mt-2">نَفْسُهُ taukid, ikut rofa' dhommah. Dhomir هُ kembali ke Zaid.</p>`},
+kulluhum:{warna:'text-amber-600',latar:'bg-amber-50',judul:'رَأَيْتُ الْقَوْمَ كُلَّهُمْ — Nashob',
+isi:`<p>Saya melihat kaum itu semuanya. الْقَوْمَ muakkad, maf'ul bih nashob fathah.</p>
+<p class="mt-2">كُلَّهُمْ taukid, ikut nashob fathah.</p>`},
+ajmain:{warna:'text-sky-700',latar:'bg-sky-50',judul:'مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ — Khofadh',
+isi:`<p>Saya lewat dekat kaum itu semuanya. الْقَوْمِ muakkad, sesudah huruf jar khofadh kasroh.</p>
+<p class="mt-2">أَجْمَعِينَ taukid, ikut khofadh, tandanya ya'.</p>`},
+ainuh:{warna:'text-rose-600',latar:'bg-rose-50',judul:'قَامَ زَيْدٌ عَيْنُهُ — \'Ainuhu',
+isi:`<p>Zaid sendiri berdiri. عَيْنُهُ sama artinya dengan نَفْسُهُ.</p>
+<p class="mt-2">Taukid, ikut rofa' dhommah.</p>`}
+};
+</script>
+</body>
+</html>
