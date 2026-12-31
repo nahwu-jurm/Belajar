@@ -169,16 +169,31 @@ display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
     </div>
   </div>
 
-  <!-- CONTOH SATU KALIMAT -->
+  <!-- CONTOH SATU KALIMAT, TIAP KATA BISA DIKLIK -->
   <div class="bg-gradient-to-r from-slate-900 to-teal-900 text-white p-6 text-center">
-    <p class="text-sm text-teal-200">Contoh dalam satu kalimat:</p>
-    <p class="arab text-5xl font-bold text-amber-200 mt-1">كَتَبَ الطَّالِبُ فِي الْمَدْرَسَةِ</p>
-    <div class="flex flex-wrap justify-center gap-2 mt-4 text-sm font-bold">
-      <span class="bg-orange-500 rounded-full px-4 py-1.5">Fi'il, telah menulis</span>
-      <span class="bg-emerald-500 rounded-full px-4 py-1.5">Isim, siswa itu</span>
-      <span class="bg-violet-500 rounded-full px-4 py-1.5">Harf, di dalam</span>
-      <span class="bg-emerald-500 rounded-full px-4 py-1.5">Isim, sekolah</span>
+    <p class="text-sm text-teal-200">Contoh dalam satu kalimat, <strong class="text-amber-200">klik tiap katanya</strong>:</p>
+
+    <div class="flex flex-wrap justify-center items-start gap-2 mt-4" dir="rtl">
+      <button onclick="kata('kataba',this)" class="kata-btn rounded-3xl px-4 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-amber-200" style="line-height:1.9">كَتَبَ</span>
+        <span class="block bg-orange-500 text-white text-xs font-bold rounded-full px-3 py-1">Fi'il</span>
+      </button>
+      <button onclick="kata('thalib',this)" class="kata-btn rounded-3xl px-4 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-amber-200" style="line-height:1.9">الطَّالِبُ</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Isim</span>
+      </button>
+      <button onclick="kata('fi',this)" class="kata-btn rounded-3xl px-4 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-amber-200" style="line-height:1.9">فِي</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Harf</span>
+      </button>
+      <button onclick="kata('madrasah',this)" class="kata-btn rounded-3xl px-4 py-2 transition hover:bg-white/10">
+        <span class="arab block text-5xl font-bold text-amber-200" style="line-height:1.9">الْمَدْرَسَةِ</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Isim</span>
+      </button>
     </div>
+
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+
     <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Kalam = Isim + Fi'il + Harf, tersusun menjadi kalimat yang bermanfaat</p>
   </div>
 </div>
@@ -196,6 +211,44 @@ function buka(nama, kotak){
   document.querySelectorAll('.detail').forEach(x => x.classList.remove('muncul'));
   document.querySelectorAll('.kotak-jenis').forEach(x => x.classList.remove('terbuka'));
   if(!sudah){ d.classList.add('muncul'); kotak.classList.add('terbuka'); }
+}
+
+const isiKata = {
+kataba:{warna:'text-orange-600',latar:'bg-orange-50',judul:'كَتَبَ — Fi\'il (kata kerja)',
+isi:`<p>Artinya <strong>telah menulis</strong>. Ini kata kerja waktu sudah lewat, di kitab namanya fi'il madhi.</p>
+<p class="mt-2"><strong>Kenapa fi'il?</strong> Karena menunjukkan perbuatan, yaitu menulis, dan ada waktunya, sudah lewat.</p>
+<p class="mt-2"><strong>Buktinya:</strong> bisa didahului qad, <span class="arab text-xl">قَدْ كَتَبَ</span>, dan bisa diakhiri ta mati, <span class="arab text-xl">كَتَبَتْ</span>.</p>
+<p class="mt-2">Akhirnya bunyi a dan tidak berubah-ubah.</p>`},
+
+thalib:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'الطَّالِبُ — Isim (kata benda)',
+isi:`<p>Artinya <strong>siswa itu</strong>. Ini nama orang, jadi isim.</p>
+<p class="mt-2"><strong>Kenapa isim?</strong> Karena bisa diawali al, dan memang sudah ada al-nya di depan.</p>
+<p class="mt-2"><strong>Tugasnya di kalimat ini:</strong> dia yang melakukan pekerjaan menulis, jadi dia pelaku. Di kitab namanya fa'il.</p>
+<p class="mt-2">Karena pelaku, akhirannya bunyi <strong>u</strong>: الطَّالِبُ.</p>`},
+
+fi:{warna:'text-violet-600',latar:'bg-violet-50',judul:'فِي — Harf (kata bantu)',
+isi:`<p>Artinya <strong>di dalam</strong>. Ini kata bantu.</p>
+<p class="mt-2"><strong>Kenapa harf?</strong> Karena tidak bisa pakai tanda isim dan tidak bisa pakai tanda fi'il. Tidak bisa ditambah al, tidak bisa ada tanwin, tidak bisa didahului qad.</p>
+<p class="mt-2">Sendirian tidak jelas: di dalam apa? Makanya harus ada kata sesudahnya.</p>
+<p class="mt-2"><strong>Tugasnya:</strong> membuat kata sesudahnya berakhir bunyi i.</p>`},
+
+madrasah:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'الْمَدْرَسَةِ — Isim (kata benda)',
+isi:`<p>Artinya <strong>sekolah</strong>. Ini nama tempat, jadi isim.</p>
+<p class="mt-2"><strong>Kenapa isim?</strong> Karena ada al di depannya, dan diawali huruf bantu فِي.</p>
+<p class="mt-2">Karena sesudah فِي, akhirannya bunyi <strong>i</strong>: الْمَدْرَسَةِ. Di kitab namanya majrur.</p>`}
+};
+
+function kata(nama, tombol){
+  const kotak = document.getElementById('penjelasan-kata');
+  const sudah = tombol.classList.contains('bg-white/20');
+  document.querySelectorAll('.kata-btn').forEach(x => x.classList.remove('bg-white/20','ring-2','ring-amber-300'));
+  if(sudah){ kotak.classList.add('hidden'); return; }
+  tombol.classList.add('bg-white/20','ring-2','ring-amber-300');
+  const k = isiKata[nama];
+  kotak.innerHTML = `<p class="arab text-3xl font-bold ${k.warna}">${k.judul}</p>
+  <div class="text-sm leading-relaxed mt-2 ${k.latar} rounded-2xl p-4">${k.isi}</div>`;
+  kotak.classList.remove('hidden');
+  kotak.classList.add('naik');
 }
 </script>
 </body>
