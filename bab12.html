@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 12 Badal | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#3b0764,#7c3aed 55%,#6d28d9)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#3b0764;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+</style>
+</head>
+<body data-halaman="bab12">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-violet-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-arrows-rotate"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-violet-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْبَدَلِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">BADAL</h1>
+      <p class="font-semibold text-slate-600">(Pengganti, ada empat macam)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-violet-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 12</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-violet-300 rounded-3xl p-5 bg-violet-50/60">
+        <span class="bg-violet-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْبَدَلُ</span></span>
+        <p class="arab text-2xl text-center mt-3">إِذَا أُبْدِلَ اسْمٌ مِنْ اسْمٍ أَوْ فِعْلٌ مِنْ فِعْلٍ تَبِعَهُ فِي جَمِيعِ إِعْرَابِهِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Apabila isim diganti dari isim, atau fi'il dari fi'il, ia mengikutinya dalam semua i'rabnya.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Badal itu pengganti. Yang diganti namanya mubdal minhu, penggantinya namanya badal. Yang dimaksud sebenarnya badalnya, i'rabnya ikut yang diganti.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ زَيْدٌ أَخُوكَ</span><span>Saudaramu, Zaid, berdiri. Dua-duanya rofa'</span></p>
+          <p class="baris"><span class="arab text-2xl">أَكَلْتُ الرَّغِيفَ ثُلُثَهُ</span><span>Saya makan roti itu, sepertiganya. Dua-duanya nashob</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="arab text-3xl text-center font-bold text-slate-700">وَهُوَ أَرْبَعَةُ أَقْسَامٍ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Badal ada empat macam, <span class="text-violet-700">klik kotaknya</span></p>
+
+    <div class="grid sm:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('syai',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-violet-500">1</span>
+          <div><p class="arab text-3xl font-bold">بَدَلُ الشَّيْءِ مِنَ الشَّيْءِ</p>
+          <p class="font-extrabold">BADAL SYAI' MINAS SYAI'</p>
+          <p class="text-sm text-slate-600">Sesuatu dari sesuatu, sama persis</p></div></div>
+          <p class="arab text-3xl text-center mt-2">قَامَ زَيْدٌ أَخُوكَ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-syai" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Zaid itu saudaramu, saudaramu itu Zaid. Orangnya sama, cuma disebut dua kali dengan nama lain.</p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ زَيْدٌ أَخُوكَ</span>زَيْدٌ mubdal minhu rofa' dhommah, أَخُوكَ badal rofa' wawu</span></p>
+          <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ زَيْدًا أَخَاكَ</span>dua-duanya nashob</span></p>
+          <p class="baris"><span><span class="arab text-2xl">مَرَرْتُ بِزَيْدٍ أَخِيكَ</span>dua-duanya khofadh</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-purple-50 text-purple-800" onclick="buka('badl',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-purple-500">2</span>
+          <div><p class="arab text-3xl font-bold">بَدَلُ الْبَعْضِ مِنَ الْكُلِّ</p>
+          <p class="font-extrabold">BADAL BA'DH MINAL KULL</p>
+          <p class="text-sm text-slate-600">Sebagian dari keseluruhan</p></div></div>
+          <p class="arab text-3xl text-center mt-2">أَكَلْتُ الرَّغِيفَ ثُلُثَهُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-badl" class="detail bg-white border-2 border-purple-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Saya makan roti itu, sepertiganya. Yang dimakan bukan semuanya, cuma sebagian.</p>
+          <p class="baris"><span><span class="arab text-2xl">أَكَلْتُ الرَّغِيفَ ثُلُثَهُ</span>الرَّغِيفَ mubdal minhu nashob fathah, ثُلُثَهُ badal nashob fathah</span></p>
+          <p class="bg-purple-50 rounded-2xl p-3">Ada dhomir هُ yang kembali ke mubdal minhunya.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-fuchsia-50 text-fuchsia-800" onclick="buka('isy',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-fuchsia-500">3</span>
+          <div><p class="arab text-3xl font-bold">بَدَلُ الِاشْتِمَالِ</p>
+          <p class="font-extrabold">BADAL ISYTIMAL</p>
+          <p class="text-sm text-slate-600">Yang terkandung di dalamnya</p></div></div>
+          <p class="arab text-3xl text-center mt-2">نَفَعَنِي زَيْدٌ عِلْمُهُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-isy" class="detail bg-white border-2 border-fuchsia-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Zaid bermanfaat bagiku, ilmunya. Yang bermanfaat bukan badannya, tapi ilmunya yang ada pada dia.</p>
+          <p class="baris"><span><span class="arab text-2xl">نَفَعَنِي زَيْدٌ عِلْمُهُ</span>زَيْدٌ mubdal minhu rofa' dhommah, عِلْمُهُ badal rofa' dhommah</span></p>
+          <p class="bg-fuchsia-50 rounded-2xl p-3">Ada dhomir هُ yang kembali ke mubdal minhunya, sama seperti badal ba'dh.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-pink-50 text-pink-800" onclick="buka('ghalath',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-pink-500">4</span>
+          <div><p class="arab text-3xl font-bold">بَدَلُ الْغَلَطِ</p>
+          <p class="font-extrabold">BADAL GHOLATH</p>
+          <p class="text-sm text-slate-600">Karena salah sebut</p></div></div>
+          <p class="arab text-3xl text-center mt-2">رَأَيْتُ زَيْدًا الْفَرَسَ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-ghalath" class="detail bg-white border-2 border-pink-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-pink-50 rounded-2xl p-2">أَرَدْتَ أَنْ تَقُولَ: الْفَرَسَ، فَغَلِطْتَ فَأَبْدَلْتَ زَيْدًا مِنْهُ</p>
+          <p>Kamu mau bilang kuda, tapi salah sebut jadi Zaid, lalu kamu betulkan dengan menyebut kuda.</p>
+          <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ زَيْدًا الْفَرَسَ</span>saya melihat Zaid, eh kuda. Dua-duanya nashob fathah</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5 text-sm">
+      <p class="text-center font-extrabold text-sky-900"><i class="fa-solid fa-magnifying-glass"></i> TABI' ADA EMPAT, SUDAH LENGKAP</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3 mt-4 text-center">
+        <div class="bg-white rounded-2xl p-4"><p class="arab text-3xl">النَّعْتُ</p>
+        <p class="font-bold">Na'at, Bab 9</p><p class="text-slate-500">Sifat</p>
+        <p class="arab text-xl mt-1">زَيْدٌ الْعَاقِلُ</p></div>
+        <div class="bg-white rounded-2xl p-4"><p class="arab text-3xl">الْعَطْفُ</p>
+        <p class="font-bold">'Athof, Bab 10</p><p class="text-slate-500">Disambung huruf</p>
+        <p class="arab text-xl mt-1">زَيْدٌ وَعَمْرٌو</p></div>
+        <div class="bg-white rounded-2xl p-4"><p class="arab text-3xl">التَّوْكِيدُ</p>
+        <p class="font-bold">Taukid, Bab 11</p><p class="text-slate-500">Penegasan</p>
+        <p class="arab text-xl mt-1">زَيْدٌ نَفْسُهُ</p></div>
+        <div class="bg-white rounded-2xl p-4"><p class="arab text-3xl">الْبَدَلُ</p>
+        <p class="font-bold">Badal, Bab 12</p><p class="text-slate-500">Pengganti</p>
+        <p class="arab text-xl mt-1">زَيْدٌ أَخُوكَ</p></div>
+      </div>
+      <p class="text-center text-slate-500 mt-3">Empat-empatnya ikut kata sebelumnya dalam i'rabnya.</p>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-violet-900 text-white p-6 text-center">
+    <p class="text-sm text-violet-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('akhuk',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">قَامَ زَيْدٌ أَخُوكَ</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Syai' minas syai'</span></button>
+      <button onclick="kata('tsuluts',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">أَكَلْتُ الرَّغِيفَ ثُلُثَهُ</span>
+        <span class="block bg-purple-500 text-white text-xs font-bold rounded-full px-3 py-1">Ba'dh minal kull</span></button>
+      <button onclick="kata('ilmuh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">نَفَعَنِي زَيْدٌ عِلْمُهُ</span>
+        <span class="block bg-fuchsia-500 text-white text-xs font-bold rounded-full px-3 py-1">Isytimal</span></button>
+      <button onclick="kata('faras',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">رَأَيْتُ زَيْدًا الْفَرَسَ</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Gholath</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Badal ada empat, ikut mubdal minhunya</p>
+  </div>
+</div>
+
+<a href="bab13.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 13: Manshubatul Asma'</a>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+akhuk:{warna:'text-violet-600',latar:'bg-violet-50',judul:'قَامَ زَيْدٌ أَخُوكَ — Badal syai\' minas syai\'',
+isi:`<p>Saudaramu, Zaid, berdiri. Orangnya sama.</p>
+<p class="mt-2">زَيْدٌ mubdal minhu rofa' dhommah, أَخُوكَ badal rofa' wawu, asma'ul khomsah.</p>`},
+tsuluts:{warna:'text-purple-600',latar:'bg-purple-50',judul:'أَكَلْتُ الرَّغِيفَ ثُلُثَهُ — Badal ba\'dh minal kull',
+isi:`<p>Saya makan roti itu, sepertiganya. Sebagian dari keseluruhan.</p>
+<p class="mt-2">الرَّغِيفَ mubdal minhu nashob fathah, ثُلُثَهُ badal nashob fathah.</p>`},
+ilmuh:{warna:'text-fuchsia-600',latar:'bg-fuchsia-50',judul:'نَفَعَنِي زَيْدٌ عِلْمُهُ — Badal isytimal',
+isi:`<p>Zaid bermanfaat bagiku, ilmunya.</p>
+<p class="mt-2">زَيْدٌ mubdal minhu rofa' dhommah, عِلْمُهُ badal rofa' dhommah.</p>`},
+faras:{warna:'text-pink-600',latar:'bg-pink-50',judul:'رَأَيْتُ زَيْدًا الْفَرَسَ — Badal gholath',
+isi:`<p>Saya melihat Zaid, eh kuda. Salah sebut, lalu dibetulkan.</p>
+<p class="mt-2">زَيْدًا mubdal minhu nashob fathah, الْفَرَسَ badal nashob fathah.</p>`}
+};
+</script>
+</body>
+</html>
