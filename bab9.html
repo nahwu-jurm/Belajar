@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 9 Na'at | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#134e4a,#0f766e 55%,#15803d)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#134e4a;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:24px;height:24px;border-radius:50%;color:#fff;font-weight:700;font-size:13px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab9">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-teal-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-tags"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-teal-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ النَّعْتِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">NA'AT</h1>
+      <p class="font-semibold text-slate-600">(Sifat yang mengikuti man'utnya)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-teal-900 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 9</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-teal-300 rounded-3xl p-5 bg-teal-50/60">
+        <span class="bg-teal-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">النَّعْتُ</span></span>
+        <p class="arab text-2xl text-center mt-3">تَابِعٌ لِلْمَنْعُوتِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ، وَتَنْكِيرِهِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Na'at adalah yang mengikuti man'utnya dalam rofa', nashob, khofadh, ma'rifat, dan nakirohnya.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Na'at itu sifat, man'ut itu yang disifati. Sifatnya ikut yang disifati, tidak bisa jalan sendiri.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ زَيْدٌ الْعَاقِلُ</span><span>Zaid yang berakal berdiri. Dua-duanya rofa' dhommah</span></p>
+          <p class="baris"><span class="arab text-2xl">رَأَيْتُ زَيْدًا الْعَاقِلَ</span><span>Saya melihat Zaid yang berakal. Dua-duanya nashob fathah</span></p>
+          <p class="baris"><span class="arab text-2xl">مَرَرْتُ بِزَيْدٍ الْعَاقِلِ</span><span>Saya lewat dekat Zaid yang berakal. Dua-duanya khofadh kasroh</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white border-2 border-teal-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-teal-900">NA'AT IKUT MAN'UTNYA DALAM LIMA HAL</p>
+      <div class="flex flex-wrap justify-center gap-2 mt-3 font-extrabold text-sm">
+        <span class="bg-emerald-500 text-white rounded-full px-4 py-1.5">Rofa'</span>
+        <span class="bg-amber-500 text-white rounded-full px-4 py-1.5">Nashob</span>
+        <span class="bg-sky-500 text-white rounded-full px-4 py-1.5">Khofadh</span>
+        <span class="bg-violet-500 text-white rounded-full px-4 py-1.5">Ma'rifat</span>
+        <span class="bg-pink-500 text-white rounded-full px-4 py-1.5">Nakiroh</span>
+      </div>
+      <table class="text-sm text-center mt-4">
+        <tr class="bg-gradient-to-r from-teal-600 to-emerald-600 text-white">
+          <th class="text-left rounded-tl-2xl">I'rab</th><th>Man'ut</th><th class="rounded-tr-2xl">Na'at</th></tr>
+        <tr class="border-b"><td class="text-left font-bold text-emerald-700">Rofa' dhommah</td>
+          <td class="arab text-xl">زَيْدٌ</td><td class="arab text-xl">الْعَاقِلُ</td></tr>
+        <tr class="border-b bg-teal-50"><td class="text-left font-bold text-amber-700">Nashob fathah</td>
+          <td class="arab text-xl">زَيْدًا</td><td class="arab text-xl">الْعَاقِلَ</td></tr>
+        <tr class="bg-teal-50"><td class="text-left font-bold text-sky-700">Khofadh kasroh</td>
+          <td class="arab text-xl">زَيْدٍ</td><td class="arab text-xl">الْعَاقِلِ</td></tr>
+      </table>
+      <p class="text-sm text-slate-500 text-center mt-3">زَيْدٌ itu ma'rifat karena nama orang, jadi na'atnya juga ma'rifat, pakai al: الْعَاقِلُ.</p>
+    </div>
+
+    <p class="arab text-3xl text-center font-bold text-slate-700">وَالْمَعْرِفَةُ خَمْسَةُ أَشْيَاءَ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Ma'rifat ada lima, <span class="text-teal-700">klik kotaknya</span></p>
+
+    <div>
+      <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('makrifat',this)">
+        <p class="arab text-5xl font-bold">الْمَعْرِفَةُ</p>
+        <p class="font-extrabold">MA'RIFAT, ada 5</p>
+        <p class="text-sm text-slate-600 mt-1">Sudah tertentu, sudah jelas yang mana.</p>
+        <p class="arab text-3xl text-center mt-2">أَنَا، زَيْدٌ، هَذَا، الرَّجُلُ</p>
+        <p class="text-center font-bold text-sm mt-2">Klik untuk limanya <i class="fa-solid fa-chevron-down putar"></i></p>
+      </div>
+      <div id="detail-makrifat" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+        <p class="arab text-xl text-center bg-violet-50 rounded-2xl p-2">الِاسْمُ الْمُضْمَرُ، وَالِاسْمُ الْعَلَمُ، وَالِاسْمُ الْمُبْهَمُ، وَالِاسْمُ الَّذِي فِيهِ الْأَلِفُ وَاللَّامُ، وَمَا أُضِيفَ إِلَى وَاحِدٍ مِنْ هَذِهِ الْأَرْبَعَةِ</p>
+        <p class="baris"><span class="nomor bg-violet-500">1</span><span><span class="arab text-2xl">الِاسْمُ الْمُضْمَرُ</span><strong>Dhomir</strong><span class="arab text-2xl">أَنَا، أَنْتَ</span>saya, kamu</span></p>
+        <p class="baris"><span class="nomor bg-violet-500">2</span><span><span class="arab text-2xl">الِاسْمُ الْعَلَمُ</span><strong>Nama</strong><span class="arab text-2xl">زَيْدٌ، مَكَّةُ</span>Zaid, Makkah</span></p>
+        <p class="baris"><span class="nomor bg-violet-500">3</span><span><span class="arab text-2xl">الِاسْمُ الْمُبْهَمُ</span><strong>Isim isyaroh</strong><span class="arab text-2xl">هَذَا، هَذِهِ، هَؤُلَاءِ</span>ini, ini perempuan, mereka ini</span></p>
+        <p class="baris"><span class="nomor bg-violet-500">4</span><span><span class="arab text-2xl">الِاسْمُ الَّذِي فِيهِ الْأَلِفُ وَاللَّامُ</span><strong>Yang ada alnya</strong><span class="arab text-2xl">الرَّجُلُ، الْغُلَامُ</span>laki-laki itu, budak itu</span></p>
+        <p class="baris"><span class="nomor bg-violet-500">5</span><span><span class="arab text-2xl">مَا أُضِيفَ إِلَى وَاحِدٍ مِنْ هَذِهِ الْأَرْبَعَةِ</span><strong>Yang diidhafahkan ke salah satu dari empat itu</strong><span class="arab text-2xl">غُلَامُ زَيْدٍ، كِتَابِي</span>budaknya Zaid, bukuku</span></p>
+      </div>
+    </div>
+
+    <div>
+      <div class="kotak-jenis bg-pink-50 text-pink-800" onclick="buka('nakiroh',this)">
+        <p class="arab text-5xl font-bold">النَّكِرَةُ</p>
+        <p class="font-extrabold">NAKIROH</p>
+        <p class="text-sm text-slate-600 mt-1">Belum tertentu, masih umum.</p>
+        <p class="arab text-3xl text-center mt-2">رَجُلٌ، فَرَسٌ</p>
+        <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+      </div>
+      <div id="detail-nakiroh" class="detail bg-white border-2 border-pink-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+        <p class="arab text-xl text-center bg-pink-50 rounded-2xl p-2">كُلُّ اسْمٍ شَائِعٍ فِي جِنْسِهِ لَا يَخْتَصُّ بِهِ وَاحِدٌ دُونَ آخَرَ</p>
+        <p>Setiap isim yang umum pada jenisnya, tidak khusus untuk satu saja.</p>
+        <p class="arab text-xl text-center bg-pink-50 rounded-2xl p-2">وَتَقْرِيبُهُ كُلُّ مَا صَلُحَ دُخُولُ الْأَلِفِ وَاللَّامِ عَلَيْهِ، نَحْوُ: الرَّجُلُ وَالْفَرَسُ</p>
+        <p>Cara mudahnya: yang bisa dimasuki al. رَجُلٌ bisa jadi الرَّجُلُ, فَرَسٌ bisa jadi الْفَرَسُ. Berarti asalnya nakiroh.</p>
+        <p class="baris"><span><span class="arab text-2xl">رَجُلٌ عَاقِلٌ</span>laki-laki yang berakal. Dua-duanya nakiroh, tanwin semua</span></p>
+        <p class="baris"><span><span class="arab text-2xl">الرَّجُلُ الْعَاقِلُ</span>laki-laki itu yang berakal. Dua-duanya ma'rifat, al semua</span></p>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-violet-50 border-2 border-violet-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ الطَّالِبُ الْمُجْتَهِدُ</p>
+        <p class="font-bold text-violet-700 mt-2">Ma'rifat</p>
+        <p class="text-slate-500">Siswa itu yang rajin datang. Al semua, rofa' semua</p></div>
+      <div class="bg-pink-50 border-2 border-pink-300 rounded-3xl p-5">
+        <p class="arab text-3xl">جَاءَ طَالِبٌ مُجْتَهِدٌ</p>
+        <p class="font-bold text-pink-700 mt-2">Nakiroh</p>
+        <p class="text-slate-500">Seorang siswa yang rajin datang. Tanwin semua, rofa' semua</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-teal-900 text-white p-6 text-center">
+    <p class="text-sm text-teal-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('rofa',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">قَامَ زَيْدٌ الْعَاقِلُ</span>
+        <span class="block bg-emerald-500 text-white text-xs font-bold rounded-full px-3 py-1">Rofa'</span></button>
+      <button onclick="kata('nashob',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">رَأَيْتُ زَيْدًا الْعَاقِلَ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Nashob</span></button>
+      <button onclick="kata('khofadh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">مَرَرْتُ بِزَيْدٍ الْعَاقِلِ</span>
+        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Khofadh</span></button>
+      <button onclick="kata('makrifat',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">الطَّالِبُ الْمُجْتَهِدُ</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Ma'rifat</span></button>
+      <button onclick="kata('nakiroh',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-teal-100" style="line-height:1.9">طَالِبٌ مُجْتَهِدٌ</span>
+        <span class="block bg-pink-500 text-white text-xs font-bold rounded-full px-3 py-1">Nakiroh</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Na'at ikut man'utnya, ma'rifat ada lima</p>
+  </div>
+</div>
+
+<a href="bab10.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 10: 'Athof</a>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+rofa:{warna:'text-emerald-600',latar:'bg-emerald-50',judul:'قَامَ زَيْدٌ الْعَاقِلُ — Rofa\'',
+isi:`<p>Zaid yang berakal berdiri. زَيْدٌ man'ut, fa'il rofa' dhommah.</p>
+<p class="mt-2">الْعَاقِلُ na'at, ikut rofa' dhommah.</p>`},
+nashob:{warna:'text-amber-600',latar:'bg-amber-50',judul:'رَأَيْتُ زَيْدًا الْعَاقِلَ — Nashob',
+isi:`<p>Saya melihat Zaid yang berakal. زَيْدًا man'ut, maf'ul bih nashob fathah.</p>
+<p class="mt-2">الْعَاقِلَ na'at, ikut nashob fathah.</p>`},
+khofadh:{warna:'text-sky-700',latar:'bg-sky-50',judul:'مَرَرْتُ بِزَيْدٍ الْعَاقِلِ — Khofadh',
+isi:`<p>Saya lewat dekat Zaid yang berakal. زَيْدٍ man'ut, sesudah huruf jar khofadh kasroh.</p>
+<p class="mt-2">الْعَاقِلِ na'at, ikut khofadh kasroh.</p>`},
+makrifat:{warna:'text-violet-600',latar:'bg-violet-50',judul:'الطَّالِبُ الْمُجْتَهِدُ — Ma\'rifat',
+isi:`<p>Siswa itu yang rajin. الطَّالِبُ ma'rifat karena ada alnya.</p>
+<p class="mt-2">Na'atnya juga ma'rifat, الْمُجْتَهِدُ pakai al.</p>`},
+nakiroh:{warna:'text-pink-600',latar:'bg-pink-50',judul:'طَالِبٌ مُجْتَهِدٌ — Nakiroh',
+isi:`<p>Seorang siswa yang rajin. طَالِبٌ nakiroh, masih umum, tanwin.</p>
+<p class="mt-2">Na'atnya juga nakiroh, مُجْتَهِدٌ tanwin juga.</p>`}
+};
+</script>
+</body>
+</html>
