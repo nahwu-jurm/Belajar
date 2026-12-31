@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belajar Nahwu Seru | Ajurrumiyyah Anak</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<script>tailwind.config={theme:{extend:{fontFamily:{sans:['Fredoka','sans-serif'],arab:['Amiri','serif']}}}}</script>
+<style>
+.arab{font-family:'Amiri',serif;direction:rtl;line-height:2.1}
+@keyframes melayang{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
+@keyframes muncul{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes goyang{0%,100%{transform:rotate(0)}25%{transform:rotate(-6deg)}75%{transform:rotate(6deg)}}
+.melayang{animation:melayang 3.5s ease-in-out infinite}
+.muncul{animation:muncul .55s ease both}
+.kartu{transition:.25s}.kartu:hover{transform:translateY(-6px) rotate(-.5deg);box-shadow:0 20px 35px rgba(0,0,0,.15)}
+.ikon:hover{animation:goyang .5s ease}
+.flip{perspective:900px;cursor:pointer}
+.flip-inner{transition:transform .6s;transform-style:preserve-3d;position:relative}
+.flip.balik .flip-inner{transform:rotateY(180deg)}
+.flip-muka,.flip-belakang{backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.flip-belakang{transform:rotateY(180deg);position:absolute;inset:0}
+.pola{background-image:radial-gradient(rgba(255,255,255,.18) 2px,transparent 2px);background-size:22px 22px}
+</style>
+</head>
+<body class="bg-[#fff8e7] text-slate-800 font-sans min-h-screen overflow-x-hidden">
+
+<header class="bg-gradient-to-r from-emerald-900 via-emerald-800 to-teal-700 text-white sticky top-0 z-40 shadow-xl">
+<div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center gap-3 justify-between">
+<button onclick="tampil('menu')" class="flex items-center gap-3 text-left">
+<div class="w-12 h-12 rounded-2xl bg-amber-400 text-emerald-900 flex items-center justify-center text-2xl melayang shadow-lg">📖</div>
+<div><h1 class="font-bold text-lg leading-none tracking-wide">NAHWU SERU</h1><p class="text-xs text-yellow-300">Ajurrumiyyah untuk Anak Hebat</p></div></button>
+<div class="flex-1 max-w-sm relative">
+<input id="search" oninput="cari()" placeholder="🔍 Cari: isim, fiil, rafa, qad..." class="w-full pl-4 pr-3 py-2.5 rounded-full text-slate-800 text-sm focus:outline-none focus:ring-4 ring-amber-300 shadow-inner">
+</div>
+<div class="flex items-center gap-2">
+<div class="bg-white/15 backdrop-blur px-3 py-1.5 rounded-full font-bold text-sm">⭐ <span id="bintang">0</span></div>
+<div class="bg-amber-400 text-emerald-900 px-3 py-1.5 rounded-full font-bold text-sm">🏆 Level <span id="level">1</span></div>
+</div></div>
+<nav class="max-w-6xl mx-auto px-4 pb-3 flex gap-2 overflow-x-auto text-sm font-semibold">
+<button onclick="tampil('menu')" class="tab-btn bg-amber-400 text-emerald-900 px-4 py-2 rounded-full whitespace-nowrap shadow" data-tab="menu">🏠 Menu</button>
+<button onclick="tampil('kalam')" class="tab-btn bg-white/15 px-4 py-2 rounded-full whitespace-nowrap" data-tab="kalam">🗣️ 1. Kalam</button>
+<button onclick="tampil('irab')" class="tab-btn bg-white/15 px-4 py-2 rounded-full whitespace-nowrap" data-tab="irab">🎭 2. I'rab</button>
+<button onclick="tampil('murabat')" class="tab-btn bg-white/15 px-4 py-2 rounded-full whitespace-nowrap" data-tab="murabat">🔤 3. Mu'rabat</button>
+<button onclick="tampil('afal')" class="tab-btn bg-white/15 px-4 py-2 rounded-full whitespace-nowrap" data-tab="afal">🏃 4. Af'al</button>
+<button onclick="tampil('kuis')" class="tab-btn bg-white/15 px-4 py-2 rounded-full whitespace-nowrap" data-tab="kuis">⭐ Kuis</button>
+</nav>
+<div class="h-2 bg-emerald-950/40"><div id="progress" class="h-full bg-gradient-to-r from-amber-300 to-orange-500 rounded-r-full transition-all duration-700" style="width:0%"></div></div>
+</header>
+
+<main class="max-w-6xl mx-auto px-4 py-6">
+
+<!-- MENU -->
+<section id="tab-menu" class="tab-content space-y-6">
+<div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-emerald-800 via-teal-700 to-sky-600 text-white shadow-2xl">
+<div class="absolute inset-0 pola"></div>
+<div class="absolute -right-6 -top-8 text-[10rem] opacity-20 melayang select-none">🕌</div>
+<div class="absolute right-24 bottom-2 text-6xl opacity-30 melayang select-none" style="animation-delay:1s">🌙</div>
+<div class="relative p-8 sm:p-12 text-center">
+<p class="arab text-3xl sm:text-4xl font-bold text-yellow-200">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+<p class="arab text-6xl sm:text-7xl font-bold mt-2 drop-shadow-lg">مَتْنُ الْآجُرُّومِيَّةِ</p>
+<p class="mt-4 text-emerald-100 max-w-xl mx-auto">Belajar bahasa Arab itu seperti bermain puzzle. Satu kata, satu tanda, lama-lama jadi kalimat yang indah!</p>
+<button onclick="tampil('kalam')" class="mt-6 bg-amber-400 hover:bg-amber-300 text-emerald-900 font-bold text-lg px-8 py-3 rounded-full shadow-xl kartu">▶️ Mulai Belajar</button>
+<div class="flex justify-center gap-3 mt-6 text-sm flex-wrap">
+<span class="bg-white/15 backdrop-blur rounded-full px-4 py-1.5">📚 4 Bab</span>
+<span class="bg-white/15 backdrop-blur rounded-full px-4 py-1.5">🃏 Flashcard</span>
+<span class="bg-white/15 backdrop-blur rounded-full px-4 py-1.5">⭐ Kuis 10 Soal</span></div>
+</div></div>
+
+<div>
+<h2 class="font-bold text-2xl mb-1">🗺️ Peta Petualanganmu</h2>
+<p class="text-sm text-slate-500 mb-4">Selesaikan babnya satu-satu, jangan loncat ya!</p>
+<div id="menuBab" class="grid sm:grid-cols-2 gap-5"></div></div>
+
+<div class="bg-white rounded-[2rem] shadow-lg p-6">
+<h2 class="font-bold text-xl mb-1">🃏 Flashcard, Ketuk untuk Membalik</h2>
+<p class="text-sm text-slate-500 mb-4">Tebak dulu artinya, baru ketuk kartunya</p>
+<div id="flashcard" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div></div>
+</section>
+
+<!-- BAB 1 -->
+<section id="tab-kalam" class="tab-content hidden space-y-6"></section>
+<!-- BAB 2 -->
+<section id="tab-irab" class="tab-content hidden space-y-6"></section>
+<!-- BAB 3 -->
+<section id="tab-murabat" class="tab-content hidden space-y-6"></section>
+<!-- BAB 4 -->
+<section id="tab-afal" class="tab-content hidden space-y-6"></section>
+
+<!-- KUIS -->
+<section id="tab-kuis" class="tab-content hidden">
+<div class="bg-white rounded-[2rem] shadow-xl overflow-hidden">
+<div class="bg-gradient-to-r from-amber-400 to-orange-500 text-white p-6 text-center">
+<p class="text-5xl melayang inline-block">⭐</p>
+<h2 class="font-bold text-3xl mt-1">Kuis Seru</h2>
+<p class="text-amber-100 text-sm">Jawab yang benar dapat bintang</p>
+<div class="max-w-md mx-auto bg-white/25 rounded-full h-4 mt-4 overflow-hidden"><div id="progressKuis" class="h-full bg-white rounded-full transition-all duration-500" style="width:0%"></div></div>
+<p class="font-bold mt-2">Skor <span id="skor">0</span> / <span id="totalSoal"></span></p></div>
+<div class="p-6"><div id="daftarKuis" class="space-y-5"></div>
+<div id="hasil" class="hidden text-center bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-6 mt-6"></div>
+<button onclick="resetKuis()" class="mt-5 bg-slate-200 font-bold px-5 py-2.5 rounded-full kartu">🔄 Main Lagi</button></div></div>
+</section>
+</main>
+
+<footer class="bg-emerald-900 text-emerald-200 text-sm text-center py-8 mt-8">
+<p class="text-3xl mb-2">🕌 📚 ⭐</p>
+<p class="font-bold text-white">Nahwu Seru, Ajurrumiyyah untuk Anak Hebat</p>
+<p class="arab text-xl mt-1">أَنْوَاعُ الْكَلَامِ، الْإِعْرَابُ، الْمُعْرَبَاتُ، الْأَفْعَالُ</p></footer>
+
+<script>
+const warna={emerald:['from-emerald-500 to-teal-600','bg-emerald-100','text-emerald-700','border-emerald-400'],
+amber:['from-amber-400 to-orange-500','bg-amber-100','text-amber-700','border-amber-400'],
+violet:['from-violet-500 to-purple-600','bg-violet-100','text-violet-700','border-violet-400'],
+orange:['from-orange-400 to-red-500','bg-orange-100','text-orange-700','border-orange-400'],
+sky:['from-sky-400 to-blue-600','bg-sky-100','text-sky-700','border-sky-400'],
+red:['from-red-400 to-rose-600','bg-red-100','text-red-700','border-red-400']};
+
+const bab=[
+{id:'kalam',no:1,ikon:'🗣️',arab:'أَنْوَاعُ الْكَلَامِ',judul:"Anwa'ul Kalam",isi:'Kata itu ada 3 macam: nama benda, kata kerja, kata bantu',w:'emerald'},
+{id:'irab',no:2,ikon:'🎭',arab:'بَابُ الْإِعْرَابِ',judul:"Al-I'rab",isi:'Akhir kata bisa ganti-ganti baju: dhammah, fathah, kasrah',w:'amber'},
+{id:'murabat',no:3,ikon:'🔤',arab:'الْمُعْرَبَاتُ',judul:"Al-Mu'rabat",isi:'Ada yang ganti harakat, ada yang ganti huruf',w:'violet'},
+{id:'afal',no:4,ikon:'🏃',arab:'بَابُ الْأَفْعَالِ',judul:"Al-Af'al",isi:'Kata kerja punya 3 waktu: dulu, sekarang, perintah',w:'orange'}];
+document.getElementById('menuBab').innerHTML=bab.map((b,i)=>`
+<button onclick="tampil('${b.id}')" class="kartu muncul text-left bg-white rounded-[2rem] shadow-lg overflow-hidden" style="animation-delay:${i*0.1}s">
+<div class="bg-gradient-to-r ${warna[b.w][0]} text-white p-5 flex justify-between items-start">
+<span class="text-5xl ikon">${b.ikon}</span><span class="bg-white/25 backdrop-blur text-xs font-bold px-3 py-1 rounded-full">BAB ${b.no}</span></div>
+<div class="p-5"><p class="arab text-4xl">${b.arab}</p><p class="font-bold text-lg mt-2">${b.judul}</p>
+<p class="text-sm text-slate-500">${b.isi}</p>
+<p class="font-bold ${warna[b.w][2]} text-sm mt-3">Buka Bab Ini ➜</p></div></button>`).join('');
+
+const flash=[["كِتَابٌ","Buku 📦 Isim"],["يَكْتُبُ","Dia menulis 🏃 Fi'il"],["فِي","Di dalam 🧩 Harf"],["الطَّالِبُ","Siswa itu 📦 Isim"],
+["كَتَبَ","Telah menulis ⏪ Madhi"],["اُكْتُبْ","Tulislah! 📢 Amr"],["مَسْجِدٌ","Masjid 🕌 Isim"],["لَمْ","Belum ✂️ Harf jazm"]];
+document.getElementById('flashcard').innerHTML=flash.map((f,i)=>`
+<div class="flip h-36 muncul" style="animation-delay:${i*0.07}s" onclick="this.classList.toggle('balik')">
+<div class="flip-inner w-full h-full">
+<div class="flip-muka w-full h-full bg-gradient-to-br ${Object.values(warna)[i%6][0]} text-white rounded-3xl shadow-lg flex flex-col items-center justify-center p-3">
+<p class="arab text-4xl font-bold">${f[0]}</p><p class="text-xs mt-1 opacity-90">👆 ketuk aku</p></div>
+<div class="flip-belakang w-full h-full bg-white border-4 ${Object.values(warna)[i%6][3]} rounded-3xl shadow-lg flex items-center justify-center p-3 text-center">
+<p class="font-bold">${f[1]}</p></div></div></div>`).join('');
+
+function kepala(no,ikon,arab,judul,sub,w){return `
+<div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br ${warna[w][0]} text-white shadow-xl text-center p-8">
+<div class="absolute inset-0 pola"></div><div class="relative">
+<span class="bg-white/25 backdrop-blur text-xs font-bold px-3 py-1 rounded-full">BAB ${no}</span>
+<p class="text-6xl mt-3 melayang inline-block">${ikon}</p>
+<p class="arab text-5xl sm:text-6xl font-bold drop-shadow">${arab}</p>
+<p class="font-bold text-xl mt-1">${judul}</p><p class="text-white/85 text-sm">${sub}</p></div></div>`}
+function kotak(judul,isi,w='emerald',cari=''){return `
+<div class="bg-white rounded-[2rem] shadow-lg border-b-8 ${warna[w][3]} p-6 materi muncul" data-cari="${cari}">
+<h2 class="font-bold text-xl mb-3">${judul}</h2>${isi}</div>`}
+function matn(teks,w='amber'){return `<p class="arab text-2xl sm:text-3xl text-center ${warna[w][1]} rounded-3xl p-5 leading-loose">${teks}</p>`}
+function baris(data,w){return data.map((i,n)=>`
+<div class="grid md:grid-cols-4 gap-3 items-center bg-slate-50 hover:bg-white hover:shadow-md transition rounded-3xl p-4 border-2 border-transparent hover:${warna[w][3]}">
+<div class="flex items-center gap-3"><span class="w-10 h-10 shrink-0 rounded-2xl bg-gradient-to-br ${warna[w][0]} text-white font-bold flex items-center justify-center shadow">${n+1}</span>
+<div><p class="arab text-2xl leading-tight">${i[0]}</p><p class="text-sm font-bold">${i[1]}</p></div></div>
+<p class="text-sm text-slate-600 md:col-span-2">${i[2]}</p>
+<p class="arab text-xl bg-white rounded-2xl px-3 py-2 text-center shadow-sm">${i[3]}</p></div>`).join('')}
+function lanjut(id,teks){return `<button onclick="tampil('${id}')" class="w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">${teks} ➜</button>`}
+
+/* BAB 1 */
+document.getElementById('tab-kalam').innerHTML=
+kepala(1,'🗣️','أَنْوَاعُ الْكَلَامِ',"Anwa'ul Kalam",'Kata dalam bahasa Arab itu cuma ada 3 macam','emerald')+
+kotak('🤔 Apa itu Kalam?',matn('الْكَلَامُ: هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ')+`
+<p class="mt-4">Bayangkan kamu ngomong ke teman. Kalau kalimatmu <strong>sudah selesai</strong>, temanmu langsung paham. Itu namanya kalam.</p>
+<div class="grid md:grid-cols-2 gap-4 mt-4 text-center">
+<div class="bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-5 kartu"><p class="text-4xl">✅😊</p><p class="arab text-4xl mt-1">زَيْدٌ قَائِمٌ</p><p class="font-bold text-emerald-700">Ini kalam</p><p class="text-sm text-slate-500">Zaid berdiri. Jelas, selesai!</p></div>
+<div class="bg-red-50 border-2 border-red-300 rounded-3xl p-5 kartu"><p class="text-4xl">⏳🤨</p><p class="arab text-4xl mt-1">إِنْ قَامَ زَيْدٌ</p><p class="font-bold text-red-600">Ini bukan kalam</p><p class="text-sm text-slate-500">Jika Zaid berdiri... Terus apa? Temanmu masih menunggu</p></div></div>
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mt-5 text-center text-sm">
+${[['اللَّفْظُ','Ucapan','🗣️'],['الْمُرَكَّبُ','Tersusun, minimal 2 kata','🧱'],['الْمُفِيدُ','Sudah lengkap','✅'],['بِالْوَضْعِ','Bahasa Arab','🌙']].map(x=>`
+<div class="bg-slate-50 rounded-3xl p-3 kartu"><p class="text-2xl">${x[2]}</p><p class="arab text-2xl">${x[0]}</p><p class="font-medium">${x[1]}</p></div>`).join('')}</div>`,'emerald','kalam lafzh murakkab mufid')+
+kotak('🎨 Kata Itu Ada 3 Macam',matn('وَأَقْسَامُهُ ثَلَاثَةٌ: اِسْمٌ، وَفِعْلٌ، وَحَرْفٌ جَاءَ لِمَعْنًى','emerald')+`
+<div class="grid md:grid-cols-3 gap-4 mt-5 text-center">
+<div class="kartu bg-gradient-to-b from-emerald-100 to-emerald-50 rounded-3xl p-5"><p class="text-5xl ikon">📦</p><p class="arab text-5xl text-emerald-700">اِسْمٌ</p><p class="font-bold">Isim = Nama</p><p class="text-sm text-slate-600">Nama orang, benda, tempat. Tidak ada waktunya</p><p class="arab text-2xl mt-2 bg-white rounded-full py-1">كِتَابٌ، زَيْدٌ، مَسْجِدٌ</p></div>
+<div class="kartu bg-gradient-to-b from-amber-100 to-amber-50 rounded-3xl p-5"><p class="text-5xl ikon">🏃</p><p class="arab text-5xl text-amber-700">فِعْلٌ</p><p class="font-bold">Fi'il = Kerja</p><p class="text-sm text-slate-600">Ada gerakannya, ada waktunya</p><p class="arab text-2xl mt-2 bg-white rounded-full py-1">كَتَبَ، يَكْتُبُ، اُكْتُبْ</p></div>
+<div class="kartu bg-gradient-to-b from-sky-100 to-sky-50 rounded-3xl p-5"><p class="text-5xl ikon">🧩</p><p class="arab text-5xl text-sky-700">حَرْفٌ</p><p class="font-bold">Harf = Pembantu</p><p class="text-sm text-slate-600">Kecil, membantu kata lain</p><p class="arab text-2xl mt-2 bg-white rounded-full py-1">مِنْ، فِي، إِلَى</p></div></div>`,'emerald','isim fiil harf')+
+kotak('📦 Stiker Pengenal Isim, Ada 5','<p class="text-sm text-slate-600 mb-4">Kalau satu stiker saja nempel, kata itu pasti isim!</p><div class="space-y-3">'+baris([
+["الْخَفْضُ","Bisa kasrah","Akhirnya berbunyi i","فِي الْمَسْجِدِ"],
+["التَّنْوِينُ","Bisa tanwin","Akhirnya ada bunyi n: un, an, in","كِتَابٌ"],
+["الْأَلِفُ وَاللَّامُ","Bisa dimasuki ال","Depannya bisa ditambah al","الْكِتَابُ"],
+["حُرُوفُ الْخَفْضِ","Sesudah huruf jar","Min, ila, 'an, 'ala, fi, rubba, ba, kaf, lam","مِنَ الْمَدْرَسَةِ"],
+["حُرُوفُ الْقَسَمِ","Sesudah huruf sumpah","Wa, ba, ta artinya demi","وَاللهِ"]],'emerald')+'</div>','emerald','tanda isim tanwin jar qasam')+
+kotak('🏃 Stiker Pengenal Fi\'il, Ada 4','<div class="space-y-3">'+baris([
+["قَدْ","Qad","Artinya sungguh, atau kadang","قَدْ كَتَبَ"],
+["السِّينُ","Sin","Akan, sebentar lagi","سَيَكْتُبُ"],
+["سَوْفَ","Saufa","Akan, masih lama","سَوْفَ يَكْتُبُ"],
+["تَاءُ التَّأْنِيثِ السَّاكِنَةُ","Ta' mati","Di belakang, untuk perempuan","كَتَبَتْ"]],'amber')+'</div>','amber','tanda fiil qad sin saufa')+
+`<div class="bg-gradient-to-br from-sky-500 to-blue-700 text-white rounded-[2rem] shadow-xl p-6 materi" data-cari="harf">
+<h2 class="font-bold text-xl mb-3">🧩 Harf, Si Kecil Pembantu</h2>
+<p class="arab text-2xl text-center bg-white/15 rounded-3xl p-4">وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ</p>
+<p class="mt-4 text-sm">Harf tidak bisa pakai stiker isim, tidak bisa pakai stiker fi'il. Dia kecil, tapi penting. Seperti kata <em>di, dari, ke</em>.</p>
+<p class="arab text-3xl text-center bg-white text-slate-800 rounded-3xl p-4 mt-4 shadow">كَتَبَ الطَّالِبُ فِي الْمَدْرَسَةِ</p>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-2 mt-3 text-center text-sm">
+<div class="bg-white/15 rounded-2xl p-2"><p class="arab text-2xl">كَتَبَ</p>🏃 Fi'il</div>
+<div class="bg-white/15 rounded-2xl p-2"><p class="arab text-2xl">الطَّالِبُ</p>📦 Isim</div>
+<div class="bg-white/15 rounded-2xl p-2"><p class="arab text-2xl">فِي</p>🧩 Harf</div>
+<div class="bg-white/15 rounded-2xl p-2"><p class="arab text-2xl">الْمَدْرَسَةِ</p>📦 Isim</div></div></div>`+
+lanjut('irab','Lanjut Bab 2: I\'rab');
+
+/* BAB 2 */
+const tanda=[
+{judul:"Rafa' ⬆️ Naik ke Atas",arab:"عَلَامَاتُ الرَّفْعِ",jumlah:"4 tanda",w:"emerald",cari:"rafa dhammah wawu alif nun",isi:[
+["الضَّمَّةُ","Dhammah ُ","Yang paling sering dipakai","الطَّالِبُ، يَكْتُبُ"],
+["الْوَاوُ","Wawu و","Jamak laki-laki, asma' khamsah","الْمُسْلِمُونَ، أَبُوكَ"],
+["الْأَلِفُ","Alif ا","Khusus berdua","الطَّالِبَانِ"],
+["النُّونُ","Nun tetap ن","Af'al khamsah","يَكْتُبُونَ"]]},
+{judul:"Nashab ➡️ Tegak",arab:"عَلَامَاتُ النَّصْبِ",jumlah:"5 tanda",w:"amber",cari:"nashab fathah alif kasrah ya nun",isi:[
+["الْفَتْحَةُ","Fathah َ","Yang paling sering dipakai","الطَّالِبَ، لَنْ يَكْتُبَ"],
+["الْأَلِفُ","Alif ا","Khusus asma' khamsah","رَأَيْتُ أَبَاكَ"],
+["الْكَسْرَةُ","Kasrah ِ","Khusus jamak perempuan","رَأَيْتُ الطَّالِبَاتِ"],
+["الْيَاءُ","Ya' ي","Berdua, jamak laki-laki","الْمُسْلِمِينَ"],
+["حَذْفُ النُّونِ","Nun dibuang ✂️","Af'al khamsah","لَنْ يَكْتُبُوا"]]},
+{judul:"Khafdh ⬇️ Turun ke Bawah",arab:"عَلَامَاتُ الْخَفْضِ",jumlah:"3 tanda",w:"sky",cari:"khafdh kasrah ya fathah",isi:[
+["الْكَسْرَةُ","Kasrah ِ","Yang paling sering dipakai","بِالطَّالِبِ"],
+["الْيَاءُ","Ya' ي","Asma' khamsah, berdua, jamak laki-laki","بِأَبِيكَ، بِالْمُسْلِمِينَ"],
+["الْفَتْحَةُ","Fathah َ","Khusus ghairu munsharif","بِأَحْمَدَ"]]},
+{judul:"Jazm ✂️ Dipotong",arab:"عَلَامَاتُ الْجَزْمِ",jumlah:"2 tanda",w:"red",cari:"jazm sukun hadzf",isi:[
+["السُّكُونُ","Sukun ْ","Akhirnya mati, berhenti","لَمْ يَكْتُبْ"],
+["الْحَذْفُ","Dibuang ✂️","Huruf akhir atau nun dibuang","لَمْ يَدْعُ، لَمْ يَكْتُبُوا"]]}];
+document.getElementById('tab-irab').innerHTML=
+kepala(2,'🎭','بَابُ الْإِعْرَابِ',"Al-I'rab",'Akhir kata suka ganti baju','amber')+
+kotak('🎭 Apa itu I\'rab?',matn('الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ، لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا')+`
+<p class="mt-4">Kata الطَّالِب itu seperti anak yang ganti baju. Tugasnya beda, bajunya beda!</p>
+<div class="grid md:grid-cols-3 gap-4 mt-4 text-center">
+<div class="bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-5 kartu"><p class="text-4xl">⬆️👦</p><p class="arab text-3xl mt-1">جَاءَ الطَّالِبُ</p><p class="font-bold text-emerald-700">Rafa' &middot; Dhammah ُ</p><p class="text-sm text-slate-500">Dia yang datang, jadi pelaku</p></div>
+<div class="bg-amber-50 border-2 border-amber-300 rounded-3xl p-5 kartu"><p class="text-4xl">➡️👀</p><p class="arab text-3xl mt-1">رَأَيْتُ الطَّالِبَ</p><p class="font-bold text-amber-700">Nashab &middot; Fathah َ</p><p class="text-sm text-slate-500">Dia yang dilihat</p></div>
+<div class="bg-sky-50 border-2 border-sky-300 rounded-3xl p-5 kartu"><p class="text-4xl">⬇️🚶</p><p class="arab text-3xl mt-1">مَرَرْتُ بِالطَّالِبِ</p><p class="font-bold text-sky-700">Khafdh &middot; Kasrah ِ</p><p class="text-sm text-slate-500">Sesudah huruf jar بِ</p></div></div>
+<div class="grid sm:grid-cols-2 gap-3 mt-5 text-sm">
+<p class="bg-emerald-50 rounded-2xl p-4">📦 <strong>Isim</strong> bajunya 3: rafa', nashab, khafdh. Tidak punya jazm.</p>
+<p class="bg-amber-50 rounded-2xl p-4">🏃 <strong>Fi'il</strong> bajunya 3: rafa', nashab, jazm. Tidak punya khafdh.</p></div>`,'amber','irab berubah akhir amil')+
+`<div class="text-center"><p class="arab text-4xl font-bold text-emerald-900">بَابُ مَعْرِفَةِ عَلَامَاتِ الْإِعْرَابِ</p>
+<p class="text-sm text-slate-500">Bajunya apa saja? Ini daftarnya</p></div>`+
+tanda.map(t=>`<div class="bg-white rounded-[2rem] shadow-lg overflow-hidden materi" data-cari="${t.cari}">
+<div class="bg-gradient-to-r ${warna[t.w][0]} text-white px-6 py-4 flex flex-wrap justify-between items-center gap-2">
+<h2 class="font-bold text-lg">${t.judul} <span class="text-sm opacity-90">(${t.jumlah})</span></h2>
+<p class="arab text-2xl">${t.arab}</p></div>
+<div class="p-5 space-y-3">${baris(t.isi,t.w)}</div></div>`).join('')+
+lanjut('murabat','Lanjut Bab 3: Mu\'rabat');
+
+/* BAB 3 */
+document.getElementById('tab-murabat').innerHTML=
+kepala(3,'🔤','فَصْلٌ: الْمُعْرَبَاتُ',"Al-Mu'rabat",'Ada yang ganti harakat, ada yang ganti huruf','violet')+
+kotak('👕 Dua Cara Ganti Baju',matn('الْمُعْرَبَاتُ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ','violet')+`
+<div class="grid md:grid-cols-2 gap-5 mt-5">
+<div class="bg-violet-50 rounded-3xl p-5"><p class="text-5xl text-center">🔤</p><h3 class="font-bold text-lg text-center mt-1">Ganti Harakat, ada 4</h3>
+<p class="text-sm text-center text-slate-500">Bajunya kecil, cuma harakat di akhir</p>
+<ul class="text-sm mt-4 space-y-2.5">
+<li>📦 Isim mufrad: <span class="arab text-xl">الطَّالِبُ</span></li>
+<li>👥 Jamak taksir: <span class="arab text-xl">الرِّجَالُ</span></li>
+<li>👧 Jamak muannats salim: <span class="arab text-xl">الطَّالِبَاتُ</span></li>
+<li>🏃 Fi'il mudhari': <span class="arab text-xl">يَكْتُبُ</span></li></ul>
+<p class="text-sm bg-white rounded-2xl p-3 mt-4 shadow-sm">⬆️ dhammah &middot; ➡️ fathah &middot; ⬇️ kasrah &middot; ✂️ sukun</p></div>
+<div class="bg-pink-50 rounded-3xl p-5"><p class="text-5xl text-center">🅰️</p><h3 class="font-bold text-lg text-center mt-1">Ganti Huruf, ada 4</h3>
+<p class="text-sm text-center text-slate-500">Bajunya besar, huruf di belakang ikut ganti</p>
+<ul class="text-sm mt-4 space-y-2.5">
+<li>👬 Tatsniyah, berdua: <span class="arab text-xl">الطَّالِبَانِ</span></li>
+<li>👨‍👨‍👦 Jamak mudzakkar salim: <span class="arab text-xl">الْمُسْلِمُونَ</span></li>
+<li>👨 Asma' khamsah: <span class="arab text-xl">أَبُوكَ</span></li>
+<li>🏃 Af'al khamsah: <span class="arab text-xl">يَكْتُبُونَ</span></li></ul>
+<p class="text-sm bg-white rounded-2xl p-3 mt-4 shadow-sm">Lihat belakangnya, ada انِ، ونَ، وكَ</p></div></div>`,'violet','murabat harakat huruf')+
+kotak('⚠️ Hati-hati, Ada 3 yang Beda Sendiri',`
+<div class="grid md:grid-cols-3 gap-4 text-center">
+<div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5 kartu"><p class="text-3xl">👧</p><p class="arab text-3xl mt-1">رَأَيْتُ الطَّالِبَاتِ</p><p class="font-bold text-sm mt-2">Jamak perempuan</p><p class="text-sm text-slate-500">Nashabnya kasrah, bukan fathah</p></div>
+<div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5 kartu"><p class="text-3xl">🧑</p><p class="arab text-3xl mt-1">مَرَرْتُ بِأَحْمَدَ</p><p class="font-bold text-sm mt-2">Ghairu munsharif</p><p class="text-sm text-slate-500">Khafdhnya fathah, bukan kasrah</p></div>
+<div class="bg-red-50 border-2 border-dashed border-red-300 rounded-3xl p-5 kartu"><p class="text-3xl">✂️</p><p class="arab text-3xl mt-1">لَمْ يَدْعُ</p><p class="font-bold text-sm mt-2">Mu'tal akhir</p><p class="text-sm text-slate-500">Jazmnya huruf akhir dibuang</p></div></div>`,'red','pengecualian muannats ahmad mutal')+
+kotak('📋 Tabel Ganti Huruf',`
+<div class="overflow-x-auto"><table class="w-full text-sm text-center min-w-[540px]">
+<tr class="bg-gradient-to-r from-violet-500 to-purple-600 text-white"><th class="p-3 text-left rounded-tl-3xl">Bentuk</th><th>⬆️ Rafa'</th><th>➡️ Nashab</th><th>⬇️ Khafdh</th><th class="rounded-tr-3xl">✂️ Jazm</th></tr>
+${[['Tatsniyah 👬','Alif','الطَّالِبَانِ','Ya\'','الطَّالِبَيْنِ','Ya\'','بِالطَّالِبَيْنِ','-',''],
+['Jamak laki-laki 👨‍👨‍👦','Wawu','الْمُسْلِمُونَ','Ya\'','الْمُسْلِمِينَ','Ya\'','بِالْمُسْلِمِينَ','-',''],
+['Asma\' khamsah 👨','Wawu','أَبُوكَ','Alif','أَبَاكَ','Ya\'','أَبِيكَ','-',''],
+['Af\'al khamsah 🏃','Nun tetap','يَكْتُبُونَ','Nun hilang','لَنْ يَكْتُبُوا','-','','Nun hilang','لَمْ يَكْتُبُوا']]
+.map((r,i)=>`<tr class="${i%2?'bg-violet-50':''} border-b"><td class="p-3 text-left font-bold">${r[0]}</td>
+${[1,3,5,7].map(k=>`<td class="p-3">${r[k]}${r[k+1]?`<br><span class="arab text-xl">${r[k+1]}</span>`:''}</td>`).join('')}</tr>`).join('')}
+</table></div>`,'violet','tabel tatsniyah muslimun abuka')+
+lanjut('afal','Lanjut Bab 4: Af\'al');
+
+/* BAB 4 */
+document.getElementById('tab-afal').innerHTML=
+kepala(4,'🏃','بَابُ الْأَفْعَالِ',"Al-Af'al",'Kata kerja punya tiga waktu','orange')+
+kotak('⏰ Fi\'il Ada 3 Waktu',matn('الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ','orange')+`
+<div class="grid md:grid-cols-3 gap-4 mt-5 text-center">
+<div class="kartu bg-gradient-to-b from-slate-200 to-slate-50 rounded-3xl p-5"><p class="text-5xl">⏪</p><p class="arab text-5xl mt-1">ضَرَبَ</p><p class="font-bold">Madhi</p><p class="text-sm text-slate-500">Sudah lewat, kemarin. Akhirnya selalu fathah</p></div>
+<div class="kartu bg-gradient-to-b from-emerald-200 to-emerald-50 rounded-3xl p-5"><p class="text-5xl">▶️</p><p class="arab text-5xl mt-1">يَضْرِبُ</p><p class="font-bold">Mudhari'</p><p class="text-sm text-slate-500">Sekarang atau nanti. Asalnya rafa'</p></div>
+<div class="kartu bg-gradient-to-b from-red-200 to-red-50 rounded-3xl p-5"><p class="text-5xl">📢</p><p class="arab text-5xl mt-1">اِضْرِبْ</p><p class="font-bold">Amr</p><p class="text-sm text-slate-500">Perintah! Selalu majzum, akhirnya mati</p></div></div>
+<div class="bg-amber-50 border-2 border-dashed border-amber-400 rounded-3xl p-5 mt-5 text-center">
+<p class="font-bold text-lg">🔑 Kunci Rahasia Mudhari'</p>
+<p class="text-sm text-slate-600">Huruf pertamanya salah satu dari kata <span class="arab text-2xl font-bold">أَنَيْتُ</span></p>
+<div class="flex justify-center gap-2 mt-3 flex-wrap">
+${[['أَضْرِبُ','saya 🙋'],['نَضْرِبُ','kami 👥'],['يَضْرِبُ','dia laki-laki 👦'],['تَضْرِبُ','kamu / dia perempuan 👧']].map(x=>`
+<span class="bg-white rounded-2xl px-4 py-2 shadow-sm kartu"><span class="arab text-3xl">${x[0]}</span><br><small class="font-medium">${x[1]}</small></span>`).join('')}
+</div></div>`,'orange','afal madhi mudhari amr anait')+
+`<div class="grid lg:grid-cols-2 gap-6">
+<div class="bg-white rounded-[2rem] shadow-lg border-b-8 border-amber-400 p-6 materi" data-cari="nawashib an lan kay hatta">
+<h2 class="font-bold text-xl">➡️ Nawashib, Ada 10</h2>
+<p class="text-sm text-slate-500 mb-4">Datang membawa fathah untuk mudhari'</p>
+<div class="space-y-3">${baris([
+["أَنْ","An","Saya ingin pergi","أُرِيدُ أَنْ أَذْهَبَ"],
+["لَنْ","Lan","Tidak akan, selamanya tidak","لَنْ أَذْهَبَ"],
+["إِذَنْ","Idzan","Kalau begitu","إِذَنْ أُكْرِمَكَ"],
+["كَيْ","Kay","Supaya","كَيْ أَتَعَلَّمَ"],
+["لَامُ كَيْ","Lam kay","Supaya juga","لِأَتَعَلَّمَ"],
+["لَامُ الْجُحُودِ","Lam juhud","Sesudah ma kana","مَا كَانَ لِيَظْلِمَ"],
+["حَتَّى","Hatta","Sampai","حَتَّى يَرْجِعَ"],
+["الْفَاءُ","Fa' jawab","Jawaban perintah dan sejenisnya","اِجْتَهِدْ فَتَنْجَحَ"],
+["الْوَاوُ","Wawu jawab","Wawu bersama","وَتَكْذِبَ"],
+["أَوْ","Aw","Sampai, atau kecuali","أَوْ تَقْضِيَنِي"]],'amber')}</div></div>
+<div class="bg-white rounded-[2rem] shadow-lg border-b-8 border-red-400 p-6 materi" data-cari="jawazim lam lamma in syarat">
+<h2 class="font-bold text-xl">✂️ Jawazim, Ada 18</h2>
+<p class="text-sm text-slate-500 mb-4">Datang membawa sukun, memotong akhir mudhari'</p>
+<p class="font-bold text-sm mb-2">✂️ Memotong 1 fi'il, ada 6:</p>
+<div class="space-y-3">${baris([
+["لَمْ","Lam","Belum","لَمْ يَذْهَبْ"],
+["لَمَّا","Lamma","Belum sampai sekarang","لَمَّا يَذْهَبْ"],
+["أَلَمْ","Alam","Bukankah belum","أَلَمْ يَذْهَبْ"],
+["أَلَمَّا","Alamma","Bukankah belum","أَلَمَّا يَذْهَبْ"],
+["لَامُ الْأَمْرِ","Lam amr","Hendaklah","لِيَذْهَبْ"],
+["لَا النَّهْيِ","La nahi","Jangan!","لَا تَذْهَبْ"]],'red')}</div>
+<p class="font-bold text-sm mt-5 mb-2">✂️✂️ Memotong 2 fi'il, syarat dan jawab, ada 12:</p>
+<p class="arab text-2xl bg-red-50 rounded-3xl p-4 text-center leading-loose">إِنْ، مَا، مَنْ، مَهْمَا، إِذْمَا، أَيٌّ، مَتَى، أَيَّانَ، أَيْنَ، أَنَّى، حَيْثُمَا، كَيْفَمَا</p>
+<div class="bg-emerald-50 rounded-3xl p-4 text-center mt-4">
+<p class="arab text-3xl">إِنْ تَجْتَهِدْ تَنْجَحْ</p>
+<p class="text-sm text-slate-600 mt-1">Jika kamu rajin belajar, kamu berhasil 🎉<br>Dua fi'ilnya sama-sama dipotong jadi sukun</p></div></div></div>`+
+lanjut('kuis','⭐ Kerjakan Kuis');
+
+/* KUIS */
+const kuis=[
+{q:"كِتَابٌ — ini apa?",opsi:["📦 Isim, karena tanwin","🏃 Fi'il","🧩 Harf"],benar:0},
+{q:"سَيَكْتُبُ — tanda fi'ilnya?",opsi:["Qad","Sin","Ta' mati"],benar:1},
+{q:"فِي — ini apa?",opsi:["📦 Isim","🏃 Fi'il","🧩 Harf"],benar:2},
+{q:"جَاءَ الطَّالِبُ — الطَّالِبُ i'rabnya?",opsi:["⬆️ Rafa' dhammah","➡️ Nashab fathah","⬇️ Khafdh kasrah"],benar:0},
+{q:"رَأَيْتُ الطَّالِبَاتِ — tanda nashabnya?",opsi:["Fathah","Kasrah","Ya'"],benar:1},
+{q:"جَاءَ الطَّالِبَانِ — tanda rafa'nya?",opsi:["Wawu","Alif","Nun"],benar:1},
+{q:"لَمْ يَكْتُبْ — tanda jazmnya?",opsi:["Sukun","Dibuang","Fathah"],benar:0},
+{q:"ضَرَبَ — fi'il apa?",opsi:["⏪ Madhi","▶️ Mudhari'","📢 Amr"],benar:0},
+{q:"لَنْ يَذْهَبَ — kenapa fathah?",opsi:["Sesudah lam","Sesudah lan, amil nashab","Sesudah qad"],benar:1},
+{q:"إِنْ تَجْتَهِدْ تَنْجَحْ — dua fi'ilnya?",opsi:["Rafa' semua","Jazm semua","Nashab semua"],benar:1}];
+let skor=0,dijawab=new Set();
+function renderKuis(){document.getElementById('totalSoal').innerText=kuis.length;
+document.getElementById('daftarKuis').innerHTML=kuis.map((s,i)=>`
+<div class="bg-slate-50 rounded-3xl p-5 muncul" style="animation-delay:${i*0.05}s">
+<p class="font-semibold mb-3"><span class="bg-amber-400 text-white w-7 h-7 inline-flex items-center justify-center rounded-full text-sm mr-1">${i+1}</span>
+<span class="arab text-2xl">${s.q.split(' — ')[0]}</span> — ${s.q.split(' — ')[1]}</p>
+<div class="flex flex-wrap gap-2">${s.opsi.map((o,j)=>`<button id="opsi-${i}-${j}" onclick="jawab(${i},${j})" class="border-2 bg-white rounded-full px-4 py-2 font-medium hover:border-emerald-500 hover:scale-105 transition">${o}</button>`).join('')}</div>
+<p id="pesan-${i}" class="text-sm font-bold mt-2"></p></div>`).join('')}
+function jawab(i,j){if(dijawab.has(i))return;dijawab.add(i);const ok=kuis[i].benar===j;if(ok)skor++;
+document.getElementById('skor').innerText=skor;document.getElementById('bintang').innerText=skor;
+document.getElementById('level').innerText=skor>=8?3:skor>=5?2:1;
+document.getElementById('progressKuis').style.width=(dijawab.size/kuis.length*100)+'%';
+document.getElementById('progress').style.width=(dijawab.size/kuis.length*100)+'%';
+const p=document.getElementById('pesan-'+i);
+p.innerText=ok?'🎉 Benar! Hebat!':'💪 Belum tepat, yang hijau itu jawabannya';
+p.className='text-sm font-bold mt-2 '+(ok?'text-emerald-600':'text-red-500');
+kuis[i].opsi.forEach((_,k)=>{const b=document.getElementById(`opsi-${i}-${k}`);
+if(k===kuis[i].benar)b.className='rounded-full px-4 py-2 font-bold bg-emerald-500 text-white shadow';
+else if(k===j)b.className='rounded-full px-4 py-2 font-bold bg-red-500 text-white shadow';
+else b.classList.add('opacity-40')});
+if(dijawab.size===kuis.length){const h=document.getElementById('hasil');h.classList.remove('hidden');
+h.innerHTML=`<p class="text-6xl melayang inline-block">${skor>=8?'🏆':skor>=5?'⭐':'💪'}</p>
+<p class="font-bold text-2xl mt-2">${skor>=8?'Luar biasa, kamu juara Nahwu!':skor>=5?'Bagus, sedikit lagi sempurna!':'Tidak apa-apa, ayo belajar lagi!'}</p>
+<p class="text-sm text-slate-600">Skor kamu ${skor} dari ${kuis.length} &middot; Level ${document.getElementById('level').innerText}</p>`}}
+function resetKuis(){skor=0;dijawab.clear();['skor','bintang'].forEach(id=>document.getElementById(id).innerText=0);
+document.getElementById('level').innerText=1;
+document.getElementById('progressKuis').style.width='0%';document.getElementById('progress').style.width='0%';
+document.getElementById('hasil').classList.add('hidden');renderKuis()}
+renderKuis();
+
+function tampil(id){document.querySelectorAll('.tab-content').forEach(s=>s.classList.add('hidden'));
+const el=document.getElementById('tab-'+id);el.classList.remove('hidden');
+el.querySelectorAll('.materi').forEach((m,i)=>{m.classList.remove('muncul');void m.offsetWidth;m.style.animationDelay=(i*0.08)+'s';m.classList.add('muncul')});
+document.querySelectorAll('.tab-btn').forEach(b=>{const a=b.dataset.tab===id;
+b.className='tab-btn px-4 py-2 rounded-full whitespace-nowrap '+(a?'bg-amber-400 text-emerald-900 shadow':'bg-white/15')});
+window.scrollTo({top:0,behavior:'smooth'})}
+function cari(){const q=document.getElementById('search').value.toLowerCase().trim();
+if(!q){document.querySelectorAll('.materi').forEach(m=>m.style.display='');tampil('menu');return}
+document.querySelectorAll('.tab-content').forEach(s=>s.classList.remove('hidden'));
+document.getElementById('tab-menu').classList.add('hidden');
+document.getElementById('tab-kuis').classList.add('hidden');
+document.querySelectorAll('.materi').forEach(m=>{
+m.style.display=(m.innerText+' '+(m.dataset.cari||'')).toLowerCase().includes(q)?'':'none'})}
+</script>
+</body>
+</html>
