@@ -3,28 +3,78 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Belajar Bahasa Arab | Ajurrumiyyah</title>
+<title>Al-Muqaddimah Al-Ajurrumiyyah | Belajar Bahasa Arab</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Sampul kitab, cokelat dan emas */
+.sampul{position:relative;overflow:hidden;border-radius:2rem;color:#fff;text-align:center;
+background:linear-gradient(180deg,#b07a3f 0%,#96622c 35%,#7a4d20 70%,#5c3a15 100%);
+box-shadow:0 25px 50px rgba(92,58,21,.45)}
+.sampul::before{content:"";position:absolute;inset:0;opacity:.14;
+background-image:radial-gradient(circle at 50% 0,transparent 26px,#f6d68a 27px,transparent 28px);
+background-size:56px 42px}
+.bingkai{position:relative;margin:14px;border:2px solid #e9c46a;border-radius:1.4rem;padding:34px 20px 40px}
+.bingkai::before{content:"";position:absolute;inset:6px;border:1px solid rgba(233,196,106,.65);border-radius:1.1rem;pointer-events:none}
+.titik{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#d9a441)}
+.mihrab{position:relative;max-width:520px;margin:18px auto 0;padding:56px 18px 30px;
+border:2px solid #e9c46a;border-bottom:none;border-radius:260px 260px 0 0}
+.mihrab::before{content:"";position:absolute;inset:8px 8px 0;border:1px solid rgba(233,196,106,.6);
+border-bottom:none;border-radius:260px 260px 0 0}
+.emas{color:#f6d68a;text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.garis-emas{display:flex;align-items:center;gap:14px;max-width:420px;margin:0 auto}
+.garis-emas::before,.garis-emas::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#e9c46a,transparent)}
+@keyframes kilau{0%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(240%) skewX(-18deg)}}
+.kilau{position:absolute;top:0;bottom:0;width:45%;pointer-events:none;
+background:linear-gradient(90deg,transparent,rgba(255,240,190,.16),transparent);animation:kilau 5s ease-in-out infinite}
+</style>
 </head>
 <body data-halaman="menu">
 
 <div id="kepala-web"></div>
 
 <main class="max-w-5xl mx-auto px-4 py-6 space-y-6">
-  <div class="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-emerald-800 via-teal-700 to-sky-600 text-white shadow-2xl text-center p-8 sm:p-12">
-    <div class="absolute inset-0 pola"></div>
-    <div class="relative">
-      <p class="arab text-3xl text-yellow-200 font-bold">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
-      <h1 class="text-3xl sm:text-4xl font-extrabold mt-4">Belajar Bahasa Arab dari Nol</h1>
-      <p class="text-emerald-100 mt-3 max-w-lg mx-auto">Kita belajar satu bab saja dulu sampai paham, baru pindah bab berikutnya. Tidak usah buru-buru.</p>
-      <a href="bab1.html" class="inline-block mt-6 bg-amber-400 hover:bg-amber-300 text-emerald-900 font-bold text-lg px-8 py-3 rounded-full shadow-xl kartu">Mulai dari Bab 1</a>
-    </div>
-  </div>
 
+  <!-- SAMPUL KITAB -->
+  <section class="sampul naik">
+    <div class="kilau"></div>
+    <div class="bingkai">
+      <span class="titik" style="top:10px;left:10px"></span>
+      <span class="titik" style="top:10px;right:10px"></span>
+      <span class="titik" style="bottom:10px;left:10px"></span>
+      <span class="titik" style="bottom:10px;right:10px"></span>
+
+      <p class="arab text-3xl sm:text-4xl emas font-bold relative">بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+
+      <div class="mihrab">
+        <p class="arab text-5xl sm:text-6xl emas font-bold leading-relaxed">الْمُقَدِّمَةُ الْآجُرُّومِيَّةُ</p>
+        <p class="mt-3 font-bold tracking-wide text-amber-100">AL-MUQADDIMAH AL-AJURRUMIYYAH</p>
+        <p class="text-sm text-amber-200/90 mt-1">Kitab dasar ilmu nahwu, dijelaskan pelan-pelan<br>dengan bahasa Indonesia</p>
+      </div>
+
+      <div class="relative mt-8">
+        <div class="garis-emas"><span class="arab text-2xl emas">تَأْلِيفُ</span></div>
+        <p class="arab text-2xl sm:text-3xl emas mt-3 leading-relaxed">ابْنِ آجُرُّومَ، مُحَمَّدِ بْنِ مُحَمَّدِ بْنِ دَاوُدَ الصِّنْهَاجِيِّ، أَبِي عَبْدِ اللهِ</p>
+        <p class="text-amber-100 font-semibold mt-2">Ibnu Ajurrum, Muhammad bin Muhammad bin Dawud ash-Shinhaji, Abu Abdillah</p>
+        <p class="arab text-xl emas mt-1">ت ٧٢٣ هـ</p>
+        <p class="text-xs text-amber-200/80">Wafat tahun 723 Hijriah</p>
+      </div>
+
+      <a href="bab1.html" class="relative inline-block mt-8 bg-gradient-to-r from-amber-300 to-yellow-500 hover:from-amber-200 hover:to-yellow-400 text-amber-950 font-extrabold text-lg px-9 py-3.5 rounded-full shadow-2xl kartu">
+        <i class="fa-solid fa-book-open"></i> Mulai Belajar dari Bab 1
+      </a>
+    </div>
+  </section>
+
+  <!-- DAFTAR BAB -->
+  <div class="text-center">
+    <h2 class="font-extrabold text-2xl text-emerald-900">Daftar Bab</h2>
+    <p class="text-sm text-slate-500">Satu bab dulu sampai paham, baru pindah bab berikutnya</p>
+  </div>
   <div id="menuBab" class="grid sm:grid-cols-2 gap-5"></div>
 
+  <!-- KARTU HAFALAN -->
   <div class="bg-white rounded-[2rem] shadow-lg p-6">
     <h2 class="font-bold text-xl mb-1">Kartu Hafalan, Ketuk untuk Melihat Artinya</h2>
     <p class="text-sm text-slate-500 mb-4">Tebak dulu, baru ketuk kartunya</p>
@@ -40,7 +90,6 @@
 
 <script src="app.js"></script>
 <script>
-// Kartu bab dibuat otomatis dari daftar BAB di app.js
 document.getElementById('menuBab').innerHTML = BAB.map((b,i)=>`
 <a href="${b.file}" class="kartu naik block bg-white rounded-[2rem] shadow-lg overflow-hidden" style="animation-delay:${i*0.08}s">
   <div class="bg-gradient-to-r ${b.grad} text-white p-5 flex justify-between items-start">
