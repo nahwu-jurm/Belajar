@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 22 Maf'ul Min Ajlih | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#3b0764,#6d28d9 55%,#4f46e5)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#3b0764;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+</style>
+</head>
+<body data-halaman="bab22">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-violet-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-circle-question"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-5xl sm:text-6xl font-bold text-violet-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْمَفْعُولِ مِنْ أَجْلِهِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MAF'UL MIN AJLIH</h1>
+      <p class="font-semibold text-slate-600">(Karena apa, sebabnya)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-violet-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 22</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-violet-300 rounded-3xl p-5 bg-violet-50/60">
+        <span class="bg-violet-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْمَفْعُولُ مِنْ أَجْلِهِ</span></span>
+        <p class="arab text-2xl text-center mt-3">هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الْفِعْلِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Maf'ul min ajlih adalah isim yang nashob, yang disebutkan untuk menjelaskan sebab terjadinya pekerjaan.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Keterangan <strong>kenapa</strong> atau <strong>karena apa</strong>. Tanya saja kenapa, jawabannya maf'ul min ajlih.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو</span><span>Zaid berdiri karena menghormati Amr. Kenapa berdiri? Karena hormat</span></p>
+          <p class="baris"><span class="arab text-2xl">قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ</span><span>Saya mendatangimu karena mengharap kebaikanmu</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Contoh kitabnya, <span class="text-violet-700">klik kotaknya</span></p>
+
+    <div class="grid md:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-violet-50 text-violet-800" onclick="buka('ijlalan',this)">
+          <p class="arab text-4xl font-bold">إِجْلَالًا</p>
+          <p class="font-extrabold">KARENA MENGHORMATI</p>
+          <p class="arab text-3xl text-center mt-2">قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-ijlalan" class="detail bg-white border-2 border-violet-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Zaid berdiri karena menghormati Amr.</p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ</span>fi'il madhi</span></p>
+          <p class="baris"><span><span class="arab text-2xl">زَيْدٌ</span>fa'il, rofa' dhommah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">إِجْلَالًا</span>maf'ul min ajlih, nashob fathah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لِعَمْرٍو</span>jar majrur</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-indigo-50 text-indigo-800" onclick="buka('ibtigha',this)">
+          <p class="arab text-4xl font-bold">ابْتِغَاءَ</p>
+          <p class="font-extrabold">KARENA MENGHARAP</p>
+          <p class="arab text-3xl text-center mt-2">قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-ibtigha" class="detail bg-white border-2 border-indigo-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p>Saya mendatangimu karena mengharap kebaikanmu.</p>
+          <p class="baris"><span><span class="arab text-2xl">قَصَدْتُكَ</span>fi'il, fa'il, maf'ul bih</span></p>
+          <p class="baris"><span><span class="arab text-2xl">ابْتِغَاءَ</span>maf'ul min ajlih, nashob fathah, mudhof</span></p>
+          <p class="baris"><span><span class="arab text-2xl">مَعْرُوفِكَ</span>mudhof ilaih, khofadh kasroh</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-sky-50 border-2 border-sky-200 rounded-3xl p-5 text-sm">
+      <p class="text-center font-extrabold text-sky-900"><i class="fa-solid fa-magnifying-glass"></i> MAF'UL ADA LIMA, CARA MENCARINYA</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4">
+        <div class="bg-white rounded-2xl p-4"><strong>Maf'ul bih, Bab 14</strong><br>
+        <span class="text-slate-500">Apa atau siapa yang di...</span>
+        <p class="arab text-xl mt-1">كَتَبْتُ الدَّرْسَ</p></div>
+        <div class="bg-white rounded-2xl p-4"><strong>Maf'ul muthlaq, Bab 15</strong><br>
+        <span class="text-slate-500">Mashdarnya, menegaskan</span>
+        <p class="arab text-xl mt-1">ضَرَبْتُهُ ضَرْبًا</p></div>
+        <div class="bg-white rounded-2xl p-4"><strong>Maf'ul fih, Bab 16</strong><br>
+        <span class="text-slate-500">Kapan, di mana. Dzhorof</span>
+        <p class="arab text-xl mt-1">سَافَرْتُ الْيَوْمَ</p></div>
+        <div class="bg-white rounded-2xl p-4 border-2 border-violet-400"><strong>Maf'ul min ajlih, Bab 22</strong><br>
+        <span class="text-slate-500">Kenapa, karena apa</span>
+        <p class="arab text-xl mt-1">قَامَ إِجْلَالًا</p></div>
+        <div class="bg-white rounded-2xl p-4"><strong>Maf'ul ma'ah, Bab 23</strong><br>
+        <span class="text-slate-500">Bersama siapa</span>
+        <p class="arab text-xl mt-1">سِرْتُ وَالنَّهْرَ</p></div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-violet-50 border-2 border-violet-300 rounded-3xl p-5">
+        <p class="arab text-3xl">ذَهَبْتُ إِلَى الْمَدْرَسَةِ طَلَبًا لِلْعِلْمِ</p>
+        <p class="font-bold text-violet-700 mt-2">Karena menuntut ilmu</p>
+        <p class="text-slate-500">Saya pergi ke sekolah karena menuntut ilmu. طَلَبًا maf'ul min ajlih</p></div>
+      <div class="bg-indigo-50 border-2 border-indigo-300 rounded-3xl p-5">
+        <p class="arab text-3xl">صَلَّيْتُ خَوْفًا مِنَ اللهِ</p>
+        <p class="font-bold text-indigo-700 mt-2">Karena takut</p>
+        <p class="text-slate-500">Saya sholat karena takut kepada Allah. خَوْفًا maf'ul min ajlih</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-violet-900 text-white p-6 text-center">
+    <p class="text-sm text-violet-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('ijlalan',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو</span>
+        <span class="block bg-violet-500 text-white text-xs font-bold rounded-full px-3 py-1">Karena hormat</span></button>
+      <button onclick="kata('ibtigha',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ</span>
+        <span class="block bg-indigo-500 text-white text-xs font-bold rounded-full px-3 py-1">Karena mengharap</span></button>
+      <button onclick="kata('thalab',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">طَلَبًا لِلْعِلْمِ</span>
+        <span class="block bg-purple-500 text-white text-xs font-bold rounded-full px-3 py-1">Karena menuntut</span></button>
+      <button onclick="kata('khauf',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-violet-100" style="line-height:1.9">خَوْفًا مِنَ اللهِ</span>
+        <span class="block bg-fuchsia-500 text-white text-xs font-bold rounded-full px-3 py-1">Karena takut</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Maf'ul min ajlih itu sebabnya</p>
+  </div>
+</div>
+
+<a href="bab23.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 23: Maf'ul Ma'ah</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+ijlalan:{warna:'text-violet-600',latar:'bg-violet-50',judul:'قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو — Maf\'ul min ajlih',
+isi:`<p>Zaid berdiri karena menghormati Amr. Kenapa berdiri? Karena hormat.</p>
+<p class="mt-2">إِجْلَالًا maf'ul min ajlih, nashob fathah.</p>`},
+ibtigha:{warna:'text-indigo-600',latar:'bg-indigo-50',judul:'قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ — Maf\'ul min ajlih',
+isi:`<p>Saya mendatangimu karena mengharap kebaikanmu.</p>
+<p class="mt-2">ابْتِغَاءَ maf'ul min ajlih, nashob fathah, mudhof.</p>`},
+thalab:{warna:'text-purple-600',latar:'bg-purple-50',judul:'ذَهَبْتُ إِلَى الْمَدْرَسَةِ طَلَبًا لِلْعِلْمِ — Maf\'ul min ajlih',
+isi:`<p>Saya pergi ke sekolah karena menuntut ilmu.</p>
+<p class="mt-2">طَلَبًا maf'ul min ajlih, nashob fathah.</p>`},
+khauf:{warna:'text-fuchsia-600',latar:'bg-fuchsia-50',judul:'صَلَّيْتُ خَوْفًا مِنَ اللهِ — Maf\'ul min ajlih',
+isi:`<p>Saya sholat karena takut kepada Allah.</p>
+<p class="mt-2">خَوْفًا maf'ul min ajlih, nashob fathah.</p>`}
+};
+</script>
+</body>
+</html>
