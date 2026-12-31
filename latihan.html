@@ -9,8 +9,8 @@
 <link rel="stylesheet" href="style.css?v=3">
 <style>
 .poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
-.kepala-poster{position:relative;text-align:center;color:#fff;padding:36px 16px 28px;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),linear-gradient(135deg,#7c2d12,#ea580c 55%,#b45309)}
-.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.kepala{position:relative;text-align:center;color:#fff;padding:36px 16px 30px;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),linear-gradient(135deg,#7c2d12,#ea580c 55%,#b45309)}
+.kepala::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
 .judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
 .pilihan{display:block;width:100%;text-align:left;background:#fff;border:2px solid #fed7aa;border-radius:1rem;padding:12px 16px;font-weight:600;transition:.2s}
 .pilihan:hover{border-color:#ea580c;background:#fff7ed}
@@ -21,141 +21,156 @@
 </head>
 <body data-halaman="latihan">
 <div id="kepala-web"></div>
-<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6">
 <div class="poster naik">
-<div class="kepala-poster">
-<p class="text-amber-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-pen-to-square"></i> <i class="fa-solid fa-star"></i></p>
-<p class="arab text-6xl sm:text-7xl font-bold text-amber-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">التَّدْرِيبَاتُ</p>
-<div class="judul-putih mt-2">
-<h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">LATIHAN SOAL</h1>
-<p class="font-semibold text-slate-600">(<span id="jumlah">75</span> soal, awal kitab sampai Bab 24)</p>
-</div>
-<p class="relative z-10 inline-block bg-orange-700 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">KLIK JAWABANNYA</p>
-</div>
-<div class="p-4 sm:p-6 space-y-5">
-<div class="sticky top-20 z-40 bg-white/95 backdrop-blur border-2 border-orange-200 rounded-full px-5 py-3 flex items-center gap-3 shadow">
-<span class="font-extrabold text-orange-700">Skor: <span id="skor">0</span>/<span id="total">75</span></span>
-<div class="flex-1 h-3 bg-orange-100 rounded-full overflow-hidden"><div id="bar" class="h-full bg-gradient-to-r from-orange-500 to-amber-400 rounded-full" style="width:0%"></div></div>
-<span id="terjawab" class="text-sm font-semibold text-slate-500">0 terjawab</span>
-</div>
-<div id="daftar-soal" class="space-y-5"></div>
-<div id="hasil" class="hidden text-center border-2 border-dashed border-orange-300 rounded-3xl p-6 bg-orange-50">
-<p class="arab text-4xl font-bold text-orange-700">بَارَكَ اللهُ فِيكَ</p>
-<p id="hasil-teks" class="font-bold text-slate-700 mt-2"></p>
-<button onclick="location.reload()" class="mt-4 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold px-6 py-3 rounded-full shadow-lg">Ulangi Latihan</button>
-</div>
-</div>
+  <div class="kepala">
+    <p class="text-amber-200 text-sm">✦ <i class="fa-solid fa-pen-to-square"></i> ✦</p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-amber-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">التَّدْرِيبَاتُ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">LATIHAN SOAL</h1>
+      <p class="font-semibold text-slate-600">(<span id="jumlah">75</span> soal, awal kitab sampai Bab 24)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-orange-700 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">KLIK JAWABANNYA</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="sticky top-24 z-40 bg-white/95 backdrop-blur border-2 border-orange-200 rounded-full px-5 py-3 flex items-center gap-3 shadow">
+      <span class="font-extrabold text-orange-700">Skor: <span id="skor">0</span>/<span id="total">75</span></span>
+      <div class="flex-1 h-3 bg-orange-100 rounded-full overflow-hidden"><div id="bar" class="h-full bg-gradient-to-r from-orange-500 to-amber-400" style="width:0%"></div></div>
+      <span id="terjawab" class="text-sm font-semibold text-slate-500">0 terjawab</span>
+    </div>
+    <div id="daftar-soal" class="space-y-5"></div>
+    <div id="hasil" class="hidden text-center border-2 border-dashed border-orange-300 rounded-3xl p-6 bg-orange-50">
+      <p class="arab text-4xl font-bold text-orange-700">بَارَكَ اللهُ فِيكَ</p>
+      <p id="hasil-teks" class="font-bold text-slate-700 mt-2"></p>
+      <button onclick="location.reload()" class="mt-4 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold px-6 py-3 rounded-full shadow-lg">Ulangi Latihan</button>
+    </div>
+  </div>
 </div>
 </main>
+
 <div id="kaki-web"></div>
 <script src="app.js"></script>
 <script>
 const SOAL=[
-{bab:"Awal Kitab",soal:"Kalam harus memenuhi syarat apa saja?",arab:"الْكَلَامُ",pilihan:["Lafadz, murokkab, mufid, wadho'","Isim dan fi'il saja","Rofa' dan nashob","Madhi dan mudhori'"],benar:0,jelas:"Kalam ialah lafadz yang murokkab, mufid, dan bil wadho'."},
-{bab:"Awal Kitab",soal:"Mana yang termasuk tanda isim?",arab:"الْكِتَابُ",pilihan:["Qod","Sin","Alif lam","Lam jazm"],benar:2,jelas:"Isim ditandai khofadh, tanwin, alif lam, dan harf khofadh."},
-{bab:"Awal Kitab",soal:"Kata قَدْ adalah tanda apa?",arab:"قَدْ كَتَبَ",pilihan:["Isim","Fi'il","Harf jar","Na'at"],benar:1,jelas:"Fi'il ditandai qod, sin, saufa, dan ta' ta'nits sakinah."},
-{bab:"Bab 1",soal:"I'rab ialah berubahnya apa?",arab:"الْإِعْرَابُ",pilihan:["Awal kalimat","Tengah kalimat","Akhir kalimat","Arti kalimat"],benar:2,jelas:"I'rab ialah berubahnya akhir kalimat karena masuknya amil."},
-{bab:"Bab 1",soal:"I'rab yang khusus untuk isim apa?",arab:"الْخَفْضُ",pilihan:["Jazm","Khofadh","Rofa'","Nashob"],benar:1,jelas:"Khofadh khusus isim, jazm khusus fi'il."},
-{bab:"Bab 1",soal:"I'rab yang khusus untuk fi'il apa?",arab:"الْجَزْمُ",pilihan:["Khofadh","Rofa'","Jazm","Nashob"],benar:2,jelas:"Jazm hanya masuk pada fi'il mudhori'."},
-{bab:"Bab 2",soal:"Isim mufrod rofa'nya dengan apa?",arab:"زَيْدٌ",pilihan:["Dhommah","Alif","Wawu","Nun"],benar:0,jelas:"Isim mufrod rofa' dhommah, nashob fathah, khofadh kasroh."},
-{bab:"Bab 2",soal:"Isim tatsniyah nashobnya dengan apa?",arab:"رَأَيْتُ الرَّجُلَيْنِ",pilihan:["Alif","Ya'","Fathah","Kasroh"],benar:1,jelas:"Tatsniyah rofa' alif, nashob dan khofadh ya'."},
-{bab:"Bab 2",soal:"Jama' muannats salim nashobnya dengan apa?",arab:"رَأَيْتُ الْمُسْلِمَاتِ",pilihan:["Fathah","Dhommah","Kasroh","Ya'"],benar:2,jelas:"Jama' muannats salim rofa' dhommah, nashob dan khofadh kasroh."},
-{bab:"Bab 3",soal:"Fi'il madhi mabni atas apa?",arab:"كَتَبَ",pilihan:["Sukun","Fathah","Dhommah","Kasroh"],benar:1,jelas:"Fi'il madhi mabni atas fathah."},
-{bab:"Bab 3",soal:"Fi'il amr mabni atas apa?",arab:"اُكْتُبْ",pilihan:["Fathah","Dhommah","Sukun","Kasroh"],benar:2,jelas:"Fi'il amr mabni atas sukun."},
-{bab:"Bab 3",soal:"Af'alul khomsah rofa'nya dengan apa?",arab:"يَكْتُبُونَ",pilihan:["Dhommah","Wawu","Tetapnya nun","Alif"],benar:2,jelas:"Af'alul khomsah rofa' dengan tetapnya nun, nashob dan jazm dengan membuang nun."},
-{bab:"Bab 4",soal:"Marfu'atul asma' ada berapa?",arab:"مَرْفُوعَاتُ الْأَسْمَاءِ",pilihan:["Tiga","Empat","Tujuh","Lima belas"],benar:2,jelas:"Ada tujuh: fa'il, na'ibul fa'il, mubtada', khobar, isim kana, khobar inna, tabi'."},
-{bab:"Bab 4",soal:"Mana yang termasuk marfu'atul asma'?",arab:"الْفَاعِلُ",pilihan:["Fa'il","Maf'ul bih","Hal","Tamyiz"],benar:0,jelas:"Fa'il termasuk isim yang rofa'."},
-{bab:"Bab 4",soal:"Tabi' yang rofa' mengikuti apa?",arab:"التَّابِعُ",pilihan:["Yang diikutinya","Fi'ilnya","Harfnya","Khobarnya"],benar:0,jelas:"Tabi' mengikuti matbu'nya dalam i'rab."},
-{bab:"Bab 5",soal:"Mana fa'ilnya?",arab:"كَتَبَ زَيْدٌ الدَّرْسَ",pilihan:["كَتَبَ","زَيْدٌ","الدَّرْسَ","Tidak ada"],benar:1,jelas:"زَيْدٌ fa'il, الدَّرْسَ maf'ul bih."},
-{bab:"Bab 5",soal:"Fa'il itu hukumnya apa?",arab:"الْفَاعِلُ",pilihan:["Nashob","Khofadh","Rofa'","Jazm"],benar:2,jelas:"Fa'il ialah isim rofa' yang disebut sesudah fi'ilnya."},
-{bab:"Bab 5",soal:"Fa'il pada kalimat ini apa?",arab:"كَتَبْتُ الدَّرْسَ",pilihan:["Dhomir ta'","الدَّرْسَ","كَتَبَ","Tidak ada"],benar:0,jelas:"Ta' pada كَتَبْتُ dhomir fa'il, artinya saya."},
-{bab:"Bab 6",soal:"Mana na'ibul fa'ilnya?",arab:"كُتِبَ الدَّرْسُ",pilihan:["كُتِبَ","الدَّرْسُ","Dhomir","Tidak ada"],benar:1,jelas:"الدَّرْسُ asalnya maf'ul bih, menjadi na'ibul fa'il sesudah fa'il dibuang."},
-{bab:"Bab 6",soal:"Fi'il madhi majhul harakat awalnya apa?",arab:"كُتِبَ",pilihan:["Fathah","Dhommah","Kasroh","Sukun"],benar:1,jelas:"Awalnya didhommahkan dan huruf sebelum akhir dikasrohkan."},
-{bab:"Bab 6",soal:"Fi'il mudhori' majhul huruf sebelum akhirnya apa?",arab:"يُكْتَبُ",pilihan:["Kasroh","Dhommah","Fathah","Sukun"],benar:2,jelas:"Awalnya didhommahkan dan huruf sebelum akhir difathahkan."},
-{bab:"Bab 7",soal:"Mana mubtada'nya?",arab:"زَيْدٌ قَائِمٌ",pilihan:["زَيْدٌ","قَائِمٌ","Dua-duanya","Tidak ada"],benar:0,jelas:"زَيْدٌ mubtada', قَائِمٌ khobar."},
-{bab:"Bab 7",soal:"Khobar itu ada berapa macam?",arab:"الْخَبَرُ",pilihan:["Dua","Tiga","Empat","Tujuh"],benar:0,jelas:"Khobar ada dua: mufrod dan ghoiru mufrod."},
-{bab:"Bab 7",soal:"Khobar pada kalimat ini termasuk apa?",arab:"زَيْدٌ فِي الدَّارِ",pilihan:["Mufrod","Jar majrur","Fi'il","Dhomir"],benar:1,jelas:"فِي الدَّارِ jar majrur, termasuk khobar ghoiru mufrod."},
-{bab:"Bab 8",soal:"Kana menashobkan apa?",arab:"كَانَ زَيْدٌ قَائِمًا",pilihan:["Isimnya","Khobarnya","Dua-duanya","Tidak ada"],benar:1,jelas:"Kana merofa'kan isim dan menashobkan khobar."},
-{bab:"Bab 8",soal:"Inna menashobkan apa?",arab:"إِنَّ زَيْدًا قَائِمٌ",pilihan:["Isimnya","Khobarnya","Dua-duanya","Tidak ada"],benar:0,jelas:"Inna menashobkan isim dan merofa'kan khobar."},
-{bab:"Bab 8",soal:"Saudara inna yang artinya semoga apa?",arab:"لَعَلَّ",pilihan:["لَيْتَ","لَعَلَّ","كَأَنَّ","لَكِنَّ"],benar:1,jelas:"لَعَلَّ artinya semoga, لَيْتَ artinya andai."},
-{bab:"Bab 9",soal:"Mana na'atnya?",arab:"جَاءَ زَيْدٌ الْعَالِمُ",pilihan:["جَاءَ","زَيْدٌ","الْعَالِمُ","Tidak ada"],benar:2,jelas:"الْعَالِمُ na'at mengikuti زَيْدٌ."},
-{bab:"Bab 9",soal:"Na'at mengikuti man'ut dalam berapa hal?",arab:"النَّعْتُ",pilihan:["Dua dari sepuluh","Empat dari sepuluh","Sepuluh semua","Satu saja"],benar:1,jelas:"Na'at mengikuti empat dari sepuluh hal."},
-{bab:"Bab 9",soal:"Ma'rifat ada berapa?",arab:"الْمَعْرِفَةُ",pilihan:["Tiga","Empat","Lima","Tujuh"],benar:2,jelas:"Ma'rifat ada lima: dhomir, alam, isim isyaroh, isim maushul, dan yang kemasukan alif lam."},
-{bab:"Bab 10",soal:"Huruf athof ada berapa?",arab:"حُرُوفُ الْعَطْفِ",pilihan:["Tiga","Empat","Sepuluh","Lima belas"],benar:2,jelas:"Huruf athof ada sepuluh."},
-{bab:"Bab 10",soal:"Mana ma'thufnya?",arab:"جَاءَ زَيْدٌ وَعَمْرٌو",pilihan:["جَاءَ","زَيْدٌ","وَ","عَمْرٌو"],benar:3,jelas:"عَمْرٌو ma'thuf mengikuti زَيْدٌ, wawu huruf athofnya."},
-{bab:"Bab 10",soal:"Huruf athof yang artinya kemudian dengan jeda apa?",arab:"ثُمَّ",pilihan:["فَ","ثُمَّ","أَوْ","بَلْ"],benar:1,jelas:"ثُمَّ artinya kemudian dengan jeda, فَ kemudian langsung."},
-{bab:"Bab 11",soal:"Lafadz taukid ada berapa?",arab:"التَّوْكِيدُ",pilihan:["Empat","Tujuh","Sepuluh","Dua"],benar:1,jelas:"Lafadz taukid ada tujuh: nafsu, ain, kullu, ajma', dan ikutannya."},
-{bab:"Bab 11",soal:"Mana taukidnya?",arab:"جَاءَ زَيْدٌ نَفْسُهُ",pilihan:["جَاءَ","زَيْدٌ","نَفْسُهُ","Tidak ada"],benar:2,jelas:"نَفْسُهُ taukid mengikuti زَيْدٌ."},
-{bab:"Bab 11",soal:"Ikutan ajma' yang pertama apa?",arab:"أَجْمَعُ",pilihan:["أَكْتَعُ","أَبْتَعُ","أَبْصَعُ","كُلُّ"],benar:0,jelas:"Urutannya ajma', akta', abta', absho'."},
-{bab:"Bab 12",soal:"Badal ada berapa macam?",arab:"الْبَدَلُ",pilihan:["Dua","Tiga","Empat","Tujuh"],benar:2,jelas:"Badal ada empat: kullu min kulli, ba'dhu min kulli, isytimal, dan gholath."},
-{bab:"Bab 12",soal:"Mana badalnya?",arab:"جَاءَ زَيْدٌ أَخُوكَ",pilihan:["جَاءَ","زَيْدٌ","أَخُوكَ","Tidak ada"],benar:2,jelas:"أَخُوكَ badal dari زَيْدٌ, badal kullu min kulli."},
-{bab:"Bab 12",soal:"Badal ba'dhu min kulli contohnya yang mana?",arab:"أَكَلْتُ الرَّغِيفَ ثُلُثَهُ",pilihan:["ثُلُثَهُ","الرَّغِيفَ","أَكَلْتُ","Tidak ada"],benar:0,jelas:"ثُلُثَهُ sebagian dari roti, jadi badal ba'dhu min kulli."},
-{bab:"Bab 13",soal:"Manshubatul asma' ada berapa?",arab:"مَنْصُوبَاتُ الْأَسْمَاءِ",pilihan:["Tiga","Tujuh","Lima belas","Sepuluh"],benar:2,jelas:"Manshubatul asma' ada lima belas."},
-{bab:"Bab 13",soal:"Mana yang termasuk manshubat?",arab:"الْحَالُ",pilihan:["Fa'il","Hal","Mubtada'","Khobar"],benar:1,jelas:"Hal termasuk isim yang nashob."},
-{bab:"Bab 13",soal:"Khobar kana hukumnya apa?",arab:"خَبَرُ كَانَ",pilihan:["Rofa'","Nashob","Khofadh","Jazm"],benar:1,jelas:"Khobar kana nashob, isim inna juga nashob."},
-{bab:"Bab 14",soal:"Mana maf'ul bihnya?",arab:"ضَرَبْتُ زَيْدًا",pilihan:["ضَرَبْتُ","Ta'","زَيْدًا","Tidak ada"],benar:2,jelas:"زَيْدًا maf'ul bih nashob fathah."},
-{bab:"Bab 14",soal:"Maf'ul bih itu ada berapa macam?",arab:"الْمَفْعُولُ بِهِ",pilihan:["Dua","Tiga","Empat","Tujuh"],benar:0,jelas:"Maf'ul bih ada dua: zhohir dan dhomir."},
-{bab:"Bab 14",soal:"Dhomir pada إِيَّاكَ kedudukannya apa?",arab:"إِيَّاكَ نَعْبُدُ",pilihan:["Fa'il","Maf'ul bih","Mubtada'","Hal"],benar:1,jelas:"إِيَّاكَ dhomir nashob munfashil, maf'ul bih."},
-{bab:"Bab 15",soal:"Mana masdarnya?",arab:"ضَرَبْتُ ضَرْبًا",pilihan:["ضَرَبْتُ","ضَرْبًا","Ta'","Tidak ada"],benar:1,jelas:"ضَرْبًا masdar, maf'ul muthlaq."},
-{bab:"Bab 15",soal:"Masdar ada berapa macam?",arab:"الْمَصْدَرُ",pilihan:["Dua","Tiga","Empat","Lima"],benar:0,jelas:"Masdar ada dua: lafdzi dan ma'nawi."},
-{bab:"Bab 15",soal:"Masdar ma'nawi contohnya yang mana?",arab:"جَلَسْتُ قُعُودًا",pilihan:["جَلَسْتُ","قُعُودًا","Dua-duanya","Tidak ada"],benar:1,jelas:"قُعُودًا semakna dengan جَلَسْتُ tapi lafadznya beda."},
-{bab:"Bab 16",soal:"Mana zhorof zamannya?",arab:"سَافَرْتُ يَوْمَ الْجُمُعَةِ",pilihan:["سَافَرْتُ","يَوْمَ","الْجُمُعَةِ","Tidak ada"],benar:1,jelas:"يَوْمَ zhorof zaman, nashob."},
-{bab:"Bab 16",soal:"Mana zhorof makannya?",arab:"جَلَسْتُ أَمَامَ الشَّيْخِ",pilihan:["جَلَسْتُ","أَمَامَ","الشَّيْخِ","Tidak ada"],benar:1,jelas:"أَمَامَ zhorof makan, artinya di depan."},
-{bab:"Bab 16",soal:"Zhorof juga disebut apa?",arab:"الظَّرْفُ",pilihan:["Maf'ul fih","Maf'ul bih","Maf'ul ma'ah","Maf'ul muthlaq"],benar:0,jelas:"Zhorof disebut maf'ul fih."},
-{bab:"Bab 17",soal:"Mana halnya?",arab:"جَاءَ زَيْدٌ رَاكِبًا",pilihan:["جَاءَ","زَيْدٌ","رَاكِبًا","Tidak ada"],benar:2,jelas:"رَاكِبًا hal menjelaskan keadaan Zaid."},
-{bab:"Bab 17",soal:"Hal itu biasanya isim apa?",arab:"الْحَالُ",pilihan:["Ma'rifat","Nakiroh","Dhomir","Alam"],benar:1,jelas:"Hal itu nakiroh, shohibul hal ma'rifat."},
-{bab:"Bab 17",soal:"Hal ditanya dengan kata apa?",arab:"كَيْفَ",pilihan:["Kapan","Di mana","Bagaimana","Berapa"],benar:2,jelas:"Hal menjawab pertanyaan bagaimana keadaannya."},
-{bab:"Bab 18",soal:"Mana tamyiznya?",arab:"اِشْتَرَيْتُ عِشْرِينَ كِتَابًا",pilihan:["اِشْتَرَيْتُ","عِشْرِينَ","كِتَابًا","Tidak ada"],benar:2,jelas:"كِتَابًا tamyiz menjelaskan عِشْرِينَ."},
-{bab:"Bab 18",soal:"Tamyiz itu isim apa?",arab:"التَّمْيِيزُ",pilihan:["Ma'rifat","Nakiroh","Dhomir","Fi'il"],benar:1,jelas:"Tamyiz nakiroh yang menjelaskan kesamaran."},
-{bab:"Bab 18",soal:"Tamyiz sesudah lafadz apa saja?",arab:"التَّمْيِيزُ",pilihan:["Bilangan, takaran, timbangan, ukuran","Fi'il madhi saja","Harf jar saja","Mubtada' saja"],benar:0,jelas:"Tamyiz datang sesudah bilangan, takaran, timbangan, dan ukuran."},
-{bab:"Bab 19",soal:"Mana mustatsnanya?",arab:"قَامَ الْقَوْمُ إِلَّا زَيْدًا",pilihan:["قَامَ","الْقَوْمُ","إِلَّا","زَيْدًا"],benar:3,jelas:"زَيْدًا mustatsna nashob karena kalam tam mujab."},
-{bab:"Bab 19",soal:"Kalau kalamnya tam manfi, mustatsna boleh apa?",arab:"مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ",pilihan:["Nashob saja","Badal atau nashob","Khofadh saja","Jazm"],benar:1,jelas:"Boleh jadi badal mengikuti mustatsna minhu, boleh nashob."},
-{bab:"Bab 19",soal:"Kalau kalamnya naqish, mustatsna hukumnya apa?",arab:"مَا قَامَ إِلَّا زَيْدٌ",pilihan:["Selalu nashob","Menurut amilnya","Selalu khofadh","Mabni"],benar:1,jelas:"Menurut amil, seolah-olah illa tidak ada."},
-{bab:"Bab 20",soal:"Isim laa yang mufrod hukumnya apa?",arab:"لَا رَجُلَ فِي الدَّارِ",pilihan:["Rofa'","Mabni atas fathah","Khofadh","Jazm"],benar:1,jelas:"Isim laa mufrod mabni atas fathah."},
-{bab:"Bab 20",soal:"Isim laa yang mudhof hukumnya apa?",arab:"لَا صَاحِبَ عِلْمٍ مَمْقُوتٌ",pilihan:["Mabni fathah","Nashob","Rofa'","Khofadh"],benar:1,jelas:"Isim laa mudhof dan syibhul mudhof nashob."},
-{bab:"Bab 20",soal:"Laa menashobkan apa?",arab:"لَا النَّافِيَةُ لِلْجِنْسِ",pilihan:["Isimnya","Khobarnya","Dua-duanya","Tidak ada"],benar:0,jelas:"Laa seperti inna: menashobkan isim, merofa'kan khobar."},
-{bab:"Bab 21",soal:"Munada mufrod alam hukumnya apa?",arab:"يَا زَيْدُ",pilihan:["Nashob fathah","Mabni atas dhommah","Khofadh","Jazm"],benar:1,jelas:"Munada mufrod alam mabni atas dhommah."},
-{bab:"Bab 21",soal:"Munada mudhof hukumnya apa?",arab:"يَا عَبْدَ اللهِ",pilihan:["Mabni dhommah","Nashob","Rofa'","Khofadh"],benar:1,jelas:"Munada mudhof nashob."},
-{bab:"Bab 21",soal:"Munada ada berapa macam?",arab:"الْمُنَادَى",pilihan:["Tiga","Empat","Lima","Tujuh"],benar:2,jelas:"Munada ada lima: mufrod alam, nakiroh maqshudah, nakiroh ghoiru maqshudah, mudhof, syibhul mudhof."},
-{bab:"Bab 22",soal:"Mana maf'ul min ajlihnya?",arab:"قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو",pilihan:["قَامَ","زَيْدٌ","إِجْلَالًا","لِعَمْرٍو"],benar:2,jelas:"إِجْلَالًا alasan berdirinya, maf'ul min ajlih."},
-{bab:"Bab 22",soal:"Maf'ul min ajlih ditanya dengan apa?",arab:"لِمَاذَا",pilihan:["Kapan","Mengapa","Bagaimana","Di mana"],benar:1,jelas:"Maf'ul min ajlih menjelaskan sebab, ditanya mengapa."},
-{bab:"Bab 22",soal:"Maf'ul min ajlih itu isim apa?",arab:"الْمَفْعُولُ مِنْ أَجْلِهِ",pilihan:["Masdar","Dhomir","Alam","Fi'il"],benar:0,jelas:"Maf'ul min ajlih ialah masdar nashob yang menjelaskan sebab."},
-{bab:"Bab 23",soal:"Mana maf'ul ma'ahnya?",arab:"جَاءَ الْأَمِيرُ وَالْجَيْشَ",pilihan:["جَاءَ","الْأَمِيرُ","وَ","الْجَيْشَ"],benar:3,jelas:"الْجَيْشَ maf'ul ma'ah sesudah wawu ma'iyyah."},
-{bab:"Bab 23",soal:"Wawu pada maf'ul ma'ah artinya apa?",arab:"وَاوُ الْمَعِيَّةِ",pilihan:["Dan","Bersama","Demi","Atau"],benar:1,jelas:"Wawu ma'iyyah artinya bersama."},
-{bab:"Bab 23",soal:"Maf'ul ma'ah hukumnya apa?",arab:"الْمَفْعُولُ مَعَهُ",pilihan:["Rofa'","Nashob","Khofadh","Jazm"],benar:1,jelas:"Maf'ul ma'ah isim nashob sesudah wawu ma'iyyah."},
-{bab:"Bab 24",soal:"Makhfudhatul asma' ada berapa?",arab:"مَخْفُوضَاتُ الْأَسْمَاءِ",pilihan:["Tiga","Empat","Tujuh","Lima belas"],benar:0,jelas:"Ada tiga: dengan harf, dengan idhofah, dan tabi'."},
-{bab:"Bab 24",soal:"Mana yang khofadh dengan idhofah?",arab:"كِتَابُ زَيْدٍ",pilihan:["كِتَابُ","زَيْدٍ","Dua-duanya","Tidak ada"],benar:1,jelas:"زَيْدٍ mudhof ilaih, khofadh kasroh."},
-{bab:"Bab 24",soal:"Harf khofadh ada berapa?",arab:"حُرُوفُ الْخَفْضِ",pilihan:["Sepuluh","Tujuh belas","Tiga","Empat"],benar:1,jelas:"Harf khofadh ada tujuh belas."}
+["Awal Kitab","Kalam harus memenuhi syarat apa saja?","","Lafadz, murokkab, mufid, wadho'|Isim dan fi'il saja|Rofa' dan nashob|Madhi dan mudhori'",0,"Kalam ialah lafadz yang murokkab, mufid, dan bil wadho'."],
+["Awal Kitab","Kata ini termasuk apa?","الْكِتَابُ","Fi'il|Harf|Isim|Fa'il",2,"Ada alif lam di depannya, itu tanda isim."],
+["Awal Kitab","Kata قَدْ adalah tanda apa?","قَدْ كَتَبَ","Isim|Fi'il|Harf jar|Na'at",1,"Fi'il ditandai qod, sin, saufa, dan ta' ta'nits sakinah."],
+["Bab 1","I'rab ialah berubahnya apa?","","Awal kalimat|Tengah kalimat|Akhir kalimat|Arti kalimat",2,"I'rab ialah berubahnya akhir kalimat karena masuknya amil."],
+["Bab 1","I'rab yang khusus untuk isim apa?","","Jazm|Khofadh|Rofa'|Nashob",1,"Khofadh khusus isim, jazm khusus fi'il."],
+["Bab 1","I'rab yang khusus untuk fi'il apa?","","Khofadh|Rofa'|Jazm|Nashob",2,"Jazm hanya masuk pada fi'il mudhori'."],
+["Bab 2","Isim mufrod rofa'nya dengan apa?","زَيْدٌ","Dhommah|Alif|Wawu|Nun",0,"Isim mufrod rofa' dhommah, nashob fathah, khofadh kasroh."],
+["Bab 2","Isim tatsniyah nashobnya dengan apa?","رَأَيْتُ الرَّجُلَيْنِ","Alif|Ya'|Fathah|Kasroh",1,"Tatsniyah rofa' alif, nashob dan khofadh ya'."],
+["Bab 2","Jama' muannats salim nashobnya dengan apa?","رَأَيْتُ الْمُسْلِمَاتِ","Fathah|Dhommah|Kasroh|Ya'",2,"Jama' muannats salim rofa' dhommah, nashob dan khofadh kasroh."],
+["Bab 3","Fi'il madhi mabni atas apa?","كَتَبَ","Sukun|Fathah|Dhommah|Kasroh",1,"Fi'il madhi mabni atas fathah."],
+["Bab 3","Fi'il amr mabni atas apa?","اُكْتُبْ","Fathah|Dhommah|Sukun|Kasroh",2,"Fi'il amr mabni atas sukun."],
+["Bab 3","Af'alul khomsah rofa'nya dengan apa?","يَكْتُبُونَ","Dhommah|Wawu|Tetapnya nun|Alif",2,"Rofa' dengan tetapnya nun, nashob dan jazm dengan membuang nun."],
+["Bab 4","Marfu'atul asma' ada berapa?","","Tiga|Empat|Tujuh|Lima belas",2,"Ada tujuh: fa'il, na'ibul fa'il, mubtada', khobar, isim kana, khobar inna, tabi'."],
+["Bab 4","Mana yang termasuk marfu'atul asma'?","","Fa'il|Maf'ul bih|Hal|Tamyiz",0,"Fa'il termasuk isim yang rofa'."],
+["Bab 4","Tabi' yang rofa' mengikuti apa?","","Yang diikutinya|Fi'ilnya|Harfnya|Khobarnya",0,"Tabi' mengikuti matbu'nya dalam i'rab."],
+["Bab 5","Mana fa'ilnya?","كَتَبَ زَيْدٌ الدَّرْسَ","كَتَبَ|زَيْدٌ|الدَّرْسَ|Tidak ada",1,"زَيْدٌ fa'il, الدَّرْسَ maf'ul bih."],
+["Bab 5","Fa'il itu hukumnya apa?","","Nashob|Khofadh|Rofa'|Jazm",2,"Fa'il ialah isim rofa' yang disebut sesudah fi'ilnya."],
+["Bab 5","Fa'il pada kalimat ini apa?","كَتَبْتُ الدَّرْسَ","Dhomir ta'|الدَّرْسَ|كَتَبَ|Tidak ada",0,"Ta' pada كَتَبْتُ dhomir fa'il, artinya saya."],
+["Bab 6","Mana na'ibul fa'ilnya?","كُتِبَ الدَّرْسُ","كُتِبَ|الدَّرْسُ|Dhomir|Tidak ada",1,"الدَّرْسُ asalnya maf'ul bih, menjadi na'ibul fa'il sesudah fa'il dibuang."],
+["Bab 6","Fi'il madhi majhul harakat awalnya apa?","","Fathah|Dhommah|Kasroh|Sukun",1,"Awalnya didhommahkan dan huruf sebelum akhir dikasrohkan."],
+["Bab 6","Fi'il mudhori' majhul huruf sebelum akhirnya apa?","","Kasroh|Dhommah|Fathah|Sukun",2,"Awalnya didhommahkan dan huruf sebelum akhir difathahkan."],
+["Bab 7","Mana mubtada'nya?","زَيْدٌ قَائِمٌ","زَيْدٌ|قَائِمٌ|Dua-duanya|Tidak ada",0,"زَيْدٌ mubtada', قَائِمٌ khobar."],
+["Bab 7","Khobar itu ada berapa macam?","","Dua|Tiga|Empat|Tujuh",0,"Khobar ada dua: mufrod dan ghoiru mufrod."],
+["Bab 7","Khobar pada kalimat ini termasuk apa?","زَيْدٌ فِي الدَّارِ","Mufrod|Jar majrur|Fi'il|Dhomir",1,"فِي الدَّارِ jar majrur, termasuk khobar ghoiru mufrod."],
+["Bab 8","Kana menashobkan apa?","كَانَ زَيْدٌ قَائِمًا","Isimnya|Khobarnya|Dua-duanya|Tidak ada",1,"Kana merofa'kan isim dan menashobkan khobar."],
+["Bab 8","Inna menashobkan apa?","إِنَّ زَيْدًا قَائِمٌ","Isimnya|Khobarnya|Dua-duanya|Tidak ada",0,"Inna menashobkan isim dan merofa'kan khobar."],
+["Bab 8","Saudara inna yang artinya semoga apa?","","لَيْتَ|لَعَلَّ|كَأَنَّ|لَكِنَّ",1,"لَعَلَّ artinya semoga, لَيْتَ artinya andai."],
+["Bab 9","Mana na'atnya?","جَاءَ زَيْدٌ الْعَالِمُ","جَاءَ|زَيْدٌ|الْعَالِمُ|Tidak ada",2,"الْعَالِمُ na'at mengikuti زَيْدٌ."],
+["Bab 9","Na'at mengikuti man'ut dalam berapa hal?","","Dua dari sepuluh|Empat dari sepuluh|Sepuluh semua|Satu saja",1,"Na'at mengikuti empat dari sepuluh hal."],
+["Bab 9","Ma'rifat ada berapa?","","Tiga|Empat|Lima|Tujuh",2,"Ma'rifat ada lima: dhomir, alam, isim isyaroh, isim maushul, dan yang kemasukan alif lam."],
+["Bab 10","Huruf athof ada berapa?","","Tiga|Empat|Sepuluh|Lima belas",2,"Huruf athof ada sepuluh."],
+["Bab 10","Mana ma'thufnya?","جَاءَ زَيْدٌ وَعَمْرٌو","جَاءَ|زَيْدٌ|وَ|عَمْرٌو",3,"عَمْرٌو ma'thuf mengikuti زَيْدٌ, wawu huruf athofnya."],
+["Bab 10","Huruf athof yang artinya kemudian dengan jeda apa?","","فَ|ثُمَّ|أَوْ|بَلْ",1,"ثُمَّ artinya kemudian dengan jeda, فَ kemudian langsung."],
+["Bab 11","Lafadz taukid ada berapa?","","Empat|Tujuh|Sepuluh|Dua",1,"Lafadz taukid ada tujuh: nafsu, ain, kullu, ajma', dan ikutannya."],
+["Bab 11","Mana taukidnya?","جَاءَ زَيْدٌ نَفْسُهُ","جَاءَ|زَيْدٌ|نَفْسُهُ|Tidak ada",2,"نَفْسُهُ taukid mengikuti زَيْدٌ."],
+["Bab 11","Ikutan ajma' yang pertama apa?","","أَكْتَعُ|أَبْتَعُ|أَبْصَعُ|كُلُّ",0,"Urutannya ajma', akta', abta', absho'."],
+["Bab 12","Badal ada berapa macam?","","Dua|Tiga|Empat|Tujuh",2,"Badal ada empat: kullu min kulli, ba'dhu min kulli, isytimal, dan gholath."],
+["Bab 12","Mana badalnya?","جَاءَ زَيْدٌ أَخُوكَ","جَاءَ|زَيْدٌ|أَخُوكَ|Tidak ada",2,"أَخُوكَ badal dari زَيْدٌ, badal kullu min kulli."],
+["Bab 12","Badal ba'dhu min kulli contohnya yang mana?","أَكَلْتُ الرَّغِيفَ ثُلُثَهُ","ثُلُثَهُ|الرَّغِيفَ|أَكَلْتُ|Tidak ada",0,"ثُلُثَهُ sebagian dari roti, jadi badal ba'dhu min kulli."],
+["Bab 13","Manshubatul asma' ada berapa?","","Tiga|Tujuh|Lima belas|Sepuluh",2,"Manshubatul asma' ada lima belas."],
+["Bab 13","Mana yang termasuk manshubat?","","Fa'il|Hal|Mubtada'|Khobar",1,"Hal termasuk isim yang nashob."],
+["Bab 13","Khobar kana hukumnya apa?","","Rofa'|Nashob|Khofadh|Jazm",1,"Khobar kana nashob, isim inna juga nashob."],
+["Bab 14","Mana maf'ul bihnya?","ضَرَبْتُ زَيْدًا","ضَرَبْتُ|Ta'|زَيْدًا|Tidak ada",2,"زَيْدًا maf'ul bih nashob fathah."],
+["Bab 14","Maf'ul bih itu ada berapa macam?","","Dua|Tiga|Empat|Tujuh",0,"Maf'ul bih ada dua: zhohir dan dhomir."],
+["Bab 14","Dhomir pada إِيَّاكَ kedudukannya apa?","إِيَّاكَ نَعْبُدُ","Fa'il|Maf'ul bih|Mubtada'|Hal",1,"إِيَّاكَ dhomir nashob munfashil, maf'ul bih."],
+["Bab 15","Mana masdarnya?","ضَرَبْتُ ضَرْبًا","ضَرَبْتُ|ضَرْبًا|Ta'|Tidak ada",1,"ضَرْبًا masdar, maf'ul muthlaq."],
+["Bab 15","Masdar ada berapa macam?","","Dua|Tiga|Empat|Lima",0,"Masdar ada dua: lafdzi dan ma'nawi."],
+["Bab 15","Masdar ma'nawi contohnya yang mana?","جَلَسْتُ قُعُودًا","جَلَسْتُ|قُعُودًا|Dua-duanya|Tidak ada",1,"قُعُودًا semakna dengan جَلَسْتُ tapi lafadznya beda."],
+["Bab 16","Mana zhorof zamannya?","سَافَرْتُ يَوْمَ الْجُمُعَةِ","سَافَرْتُ|يَوْمَ|الْجُمُعَةِ|Tidak ada",1,"يَوْمَ zhorof zaman, nashob."],
+["Bab 16","Mana zhorof makannya?","جَلَسْتُ أَمَامَ الشَّيْخِ","جَلَسْتُ|أَمَامَ|الشَّيْخِ|Tidak ada",1,"أَمَامَ zhorof makan, artinya di depan."],
+["Bab 16","Zhorof juga disebut apa?","","Maf'ul fih|Maf'ul bih|Maf'ul ma'ah|Maf'ul muthlaq",0,"Zhorof disebut maf'ul fih."],
+["Bab 17","Mana halnya?","جَاءَ زَيْدٌ رَاكِبًا","جَاءَ|زَيْدٌ|رَاكِبًا|Tidak ada",2,"رَاكِبًا hal menjelaskan keadaan Zaid."],
+["Bab 17","Hal itu biasanya isim apa?","","Ma'rifat|Nakiroh|Dhomir|Alam",1,"Hal itu nakiroh, shohibul hal ma'rifat."],
+["Bab 17","Hal ditanya dengan kata apa?","","Kapan|Di mana|Bagaimana|Berapa",2,"Hal menjawab pertanyaan bagaimana keadaannya."],
+["Bab 18","Mana tamyiznya?","اِشْتَرَيْتُ عِشْرِينَ كِتَابًا","اِشْتَرَيْتُ|عِشْرِينَ|كِتَابًا|Tidak ada",2,"كِتَابًا tamyiz menjelaskan عِشْرِينَ."],
+["Bab 18","Tamyiz itu isim apa?","","Ma'rifat|Nakiroh|Dhomir|Fi'il",1,"Tamyiz nakiroh yang menjelaskan kesamaran."],
+["Bab 18","Tamyiz datang sesudah lafadz apa saja?","","Bilangan, takaran, timbangan, ukuran|Fi'il madhi saja|Harf jar saja|Mubtada' saja",0,"Tamyiz datang sesudah bilangan, takaran, timbangan, dan ukuran."],
+["Bab 19","Mana mustatsnanya?","قَامَ الْقَوْمُ إِلَّا زَيْدًا","قَامَ|الْقَوْمُ|إِلَّا|زَيْدًا",3,"زَيْدًا mustatsna nashob karena kalam tam mujab."],
+["Bab 19","Kalau kalamnya tam manfi, mustatsna boleh apa?","مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ","Nashob saja|Badal atau nashob|Khofadh saja|Jazm",1,"Boleh jadi badal mengikuti mustatsna minhu, boleh nashob."],
+["Bab 19","Kalau kalamnya naqish, mustatsna hukumnya apa?","مَا قَامَ إِلَّا زَيْدٌ","Selalu nashob|Menurut amilnya|Selalu khofadh|Mabni",1,"Menurut amil, seolah-olah illa tidak ada."],
+["Bab 20","Isim laa yang mufrod hukumnya apa?","لَا رَجُلَ فِي الدَّارِ","Rofa'|Mabni atas fathah|Khofadh|Jazm",1,"Isim laa mufrod mabni atas fathah."],
+["Bab 20","Isim laa yang mudhof hukumnya apa?","لَا صَاحِبَ عِلْمٍ مَمْقُوتٌ","Mabni fathah|Nashob|Rofa'|Khofadh",1,"Isim laa mudhof dan syibhul mudhof nashob."],
+["Bab 20","Laa nafiyah lil jinsi menashobkan apa?","","Isimnya|Khobarnya|Dua-duanya|Tidak ada",0,"Laa seperti inna: menashobkan isim, merofa'kan khobar."],
+["Bab 21","Munada mufrod alam hukumnya apa?","يَا زَيْدُ","Nashob fathah|Mabni atas dhommah|Khofadh|Jazm",1,"Munada mufrod alam mabni atas dhommah."],
+["Bab 21","Munada mudhof hukumnya apa?","يَا عَبْدَ اللهِ","Mabni dhommah|Nashob|Rofa'|Khofadh",1,"Munada mudhof nashob."],
+["Bab 21","Munada ada berapa macam?","","Tiga|Empat|Lima|Tujuh",2,"Munada ada lima: mufrod alam, nakiroh maqshudah, nakiroh ghoiru maqshudah, mudhof, syibhul mudhof."],
+["Bab 22","Mana maf'ul min ajlihnya?","قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو","قَامَ|زَيْدٌ|إِجْلَالًا|لِعَمْرٍو",2,"إِجْلَالًا alasan berdirinya, maf'ul min ajlih."],
+["Bab 22","Maf'ul min ajlih ditanya dengan apa?","","Kapan|Mengapa|Bagaimana|Di mana",1,"Maf'ul min ajlih menjelaskan sebab, ditanya mengapa."],
+["Bab 22","Maf'ul min ajlih itu isim apa?","","Masdar|Dhomir|Alam|Fi'il",0,"Maf'ul min ajlih ialah masdar nashob yang menjelaskan sebab."],
+["Bab 23","Mana maf'ul ma'ahnya?","جَاءَ الْأَمِيرُ وَالْجَيْشَ","جَاءَ|الْأَمِيرُ|وَ|الْجَيْشَ",3,"الْجَيْشَ maf'ul ma'ah sesudah wawu ma'iyyah."],
+["Bab 23","Wawu pada maf'ul ma'ah artinya apa?","","Dan|Bersama|Demi|Atau",1,"Wawu ma'iyyah artinya bersama."],
+["Bab 23","Maf'ul ma'ah hukumnya apa?","","Rofa'|Nashob|Khofadh|Jazm",1,"Maf'ul ma'ah isim nashob sesudah wawu ma'iyyah."],
+["Bab 24","Makhfudhatul asma' ada berapa?","","Tiga|Empat|Tujuh|Lima belas",0,"Ada tiga: dengan harf, dengan idhofah, dan tabi'."],
+["Bab 24","Mana yang khofadh dengan idhofah?","كِتَابُ زَيْدٍ","كِتَابُ|زَيْدٍ|Dua-duanya|Tidak ada",1,"زَيْدٍ mudhof ilaih, khofadh kasroh."],
+["Bab 24","Harf khofadh ada berapa?","","Sepuluh|Tujuh belas|Tiga|Empat",1,"Harf khofadh ada tujuh belas."]
 ];
+
 let skor=0,terjawab=0;
 document.getElementById("jumlah").textContent=SOAL.length;
 document.getElementById("total").textContent=SOAL.length;
+
 document.getElementById("daftar-soal").innerHTML=SOAL.map(function(s,i){
-return '<div class="bg-white rounded-3xl p-5 shadow border-t-4 border-orange-400"><span class="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Soal '+(i+1)+' · '+s.bab+'</span><p class="arab text-3xl text-center my-4">'+s.arab+'</p><p class="font-bold text-slate-800 mb-3">'+s.soal+'</p><div class="space-y-2">'+s.pilihan.map(function(p,j){return '<button class="pilihan" onclick="jawab(this,'+i+','+j+')">'+'ABCD'[j]+'. '+p+'</button>'}).join("")+'</div><div id="jelas-'+i+'" class="hidden mt-3 bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-sm"></div></div>';
+  const pilihan=s[3].split("|");
+  return `<div class="bg-white rounded-3xl p-5 shadow border-t-4 border-orange-400">
+    <span class="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Soal ${i+1} · ${s[0]}</span>
+    ${s[2] ? `<p class="arab text-3xl text-center my-4">${s[2]}</p>` : `<div class="my-2"></div>`}
+    <p class="font-bold text-slate-800 mb-3">${s[1]}</p>
+    <div class="space-y-2">${pilihan.map(function(p,j){
+      return `<button class="pilihan" onclick="jawab(this,${i},${j})">${"ABCD"[j]}. ${p}</button>`;
+    }).join("")}</div>
+    <div id="jelas-${i}" class="hidden mt-3 bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-sm"></div>
+  </div>`;
 }).join("");
+
 function jawab(el,i,j){
-const s=SOAL[i],tombol=el.parentElement.querySelectorAll(".pilihan");
-tombol.forEach(function(b){b.disabled=true});
-tombol[s.benar].classList.add("benar");
-if(j===s.benar){skor++}else{el.classList.add("salah")}
-terjawab++;
-const kotak=document.getElementById("jelas-"+i);
-kotak.classList.remove("hidden");
-kotak.innerHTML="<b>"+(j===s.benar?"Benar. ":"Kurang tepat. ")+"</b>"+s.jelas;
-document.getElementById("skor").textContent=skor;
-document.getElementById("terjawab").textContent=terjawab+" terjawab";
-document.getElementById("bar").style.width=(terjawab/SOAL.length*100)+"%";
-if(terjawab===SOAL.length){
-const hasil=document.getElementById("hasil");
-hasil.classList.remove("hidden");
-let pesan="Skor kamu "+skor+" dari "+SOAL.length+". ";
-if(skor===SOAL.length)pesan+="Sempurna, semua benar.";
-else if(skor>=60)pesan+="Bagus sekali, tinggal sedikit lagi.";
-else if(skor>=40)pesan+="Sudah lumayan, ulangi bab yang salah ya.";
-else pesan+="Tidak apa-apa, baca lagi babnya lalu coba lagi.";
-document.getElementById("hasil-teks").textContent=pesan;
-hasil.scrollIntoView({behavior:"smooth"});
-}
+  const s=SOAL[i],tombol=el.parentElement.querySelectorAll(".pilihan");
+  tombol.forEach(function(b){b.disabled=true});
+  tombol[s[4]].classList.add("benar");
+  if(j===s[4]){skor++}else{el.classList.add("salah")}
+  terjawab++;
+  const kotak=document.getElementById("jelas-"+i);
+  kotak.classList.remove("hidden");
+  kotak.innerHTML="<b>"+(j===s[4]?"Benar. ":"Kurang tepat. ")+"</b>"+s[5];
+  document.getElementById("skor").textContent=skor;
+  document.getElementById("terjawab").textContent=terjawab+" terjawab";
+  document.getElementById("bar").style.width=(terjawab/SOAL.length*100)+"%";
+  if(terjawab===SOAL.length){
+    const hasil=document.getElementById("hasil");
+    hasil.classList.remove("hidden");
+    let pesan="Skor kamu "+skor+" dari "+SOAL.length+". ";
+    if(skor===SOAL.length)pesan+="Sempurna, semua benar.";
+    else if(skor>=60)pesan+="Bagus sekali, tinggal sedikit lagi.";
+    else if(skor>=40)pesan+="Sudah lumayan, ulangi bab yang salah ya.";
+    else pesan+="Tidak apa-apa, baca lagi babnya lalu coba lagi.";
+    document.getElementById("hasil-teks").textContent=pesan;
+    hasil.scrollIntoView({behavior:"smooth"});
+  }
 }
 </script>
 </body>
