@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buat Ikon</title>
+<style>
+body{font-family:sans-serif;text-align:center;padding:24px;background:#fffdf4}
+canvas{width:256px;height:256px;border-radius:24px;box-shadow:0 10px 24px rgba(0,0,0,.2)}
+button{display:block;margin:14px auto;background:#065f46;color:#fff;border:0;
+padding:14px 26px;border-radius:999px;font-size:16px;font-weight:bold}
+</style>
+</head>
+<body>
+<h2>Buat Ikon Ajurrumiyyah</h2>
+<canvas id="c" width="512" height="512"></canvas>
+<button onclick="unduh(512)">Download icon-512.png</button>
+<button onclick="unduh(192)">Download icon-192.png</button>
+
+<script>
+const c = document.getElementById('c');
+const x = c.getContext('2d');
+
+const g = x.createLinearGradient(0,0,512,512);
+g.addColorStop(0,'#064e3b');
+g.addColorStop(1,'#0a4f5e');
+x.fillStyle = g;
+x.fillRect(0,0,512,512);
+
+x.strokeStyle = '#d4af37';
+x.lineWidth = 10;
+x.strokeRect(26,26,460,460);
+x.lineWidth = 3;
+x.strokeRect(46,46,420,420);
+
+x.textAlign = 'center';
+x.fillStyle = '#f5d67b';
+x.font = 'bold 92px serif';
+x.fillText('الْآجُرُّومِيَّةُ', 256, 215);
+
+x.fillStyle = '#fff8e7';
+x.beginPath();
+x.moveTo(256,300);
+x.quadraticCurveTo(180,265,110,285);
+x.lineTo(110,410);
+x.quadraticCurveTo(180,390,256,425);
+x.quadraticCurveTo(332,390,402,410);
+x.lineTo(402,285);
+x.quadraticCurveTo(332,265,256,300);
+x.closePath();
+x.fill();
+
+x.strokeStyle = '#d4af37';
+x.lineWidth = 5;
+x.beginPath();
+x.moveTo(256,300);
+x.lineTo(256,425);
+x.stroke();
+
+x.strokeStyle = '#b8a888';
+x.lineWidth = 4;
+[330,360,390].forEach(function(y){
+  x.beginPath(); x.moveTo(140,y-18); x.quadraticCurveTo(195,y-32,238,y-12); x.stroke();
+  x.beginPath(); x.moveTo(274,y-12); x.quadraticCurveTo(317,y-32,372,y-18); x.stroke();
+});
+
+function unduh(ukuran) {
+  const t = document.createElement('canvas');
+  t.width = ukuran; t.height = ukuran;
+  t.getContext('2d').drawImage(c,0,0,ukuran,ukuran);
+  const a = document.createElement('a');
+  a.download = 'icon-' + ukuran + '.png';
+  a.href = t.toDataURL('image/png');
+  a.click();
+}
+</script>
+</body>
+</html>
