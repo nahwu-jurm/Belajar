@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 20 Laa | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#450a0a,#b91c1c 55%,#dc2626)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#450a0a;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab20">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-red-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-ban"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-red-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ لَا</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">LAA</h1>
+      <p class="font-semibold text-slate-600">(Laa nafi lil jinsi, tidak ada sama sekali)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-red-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 20</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-red-300 rounded-3xl p-5 bg-red-50/60">
+        <span class="bg-red-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">لَا</span></span>
+        <p class="arab text-2xl text-center mt-3">اِعْلَمْ أَنَّ لَا تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ لَا</p>
+        <p class="arab text-3xl text-center mt-2">لَا رَجُلَ فِي الدَّارِ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Ketahuilah, laa menashobkan nakiroh tanpa tanwin, apabila langsung bertemu nakirohnya dan laa tidak diulang.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Laa ini meniadakan semuanya, tidak ada satu pun. Beda dengan لَيْسَ dan مَا.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">لَا رَجُلَ فِي الدَّارِ</span><span>Tidak ada seorang laki-laki pun di rumah. رَجُلَ nashob fathah, tanpa tanwin</span></p>
+          <p class="baris"><span class="arab text-2xl">لَا طَالِبَ فِي الْفَصْلِ</span><span>Tidak ada seorang siswa pun di kelas</span></p>
+          <p class="baris"><span class="arab text-2xl">لَا إِلَهَ إِلَّا اللهُ</span><span>Tidak ada tuhan selain Allah. إِلَهَ isim laa, nashob fathah</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Ada tiga keadaan, <span class="text-red-700">klik kotaknya</span></p>
+
+    <div class="grid lg:grid-cols-3 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-red-50 text-red-800" onclick="buka('mubasyaroh',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-red-500">1</span>
+          <div><p class="arab text-3xl font-bold">بَاشَرَتِ النَّكِرَةَ</p>
+          <p class="font-extrabold">LANGSUNG BERTEMU</p></div></div>
+          <p class="arab text-3xl text-center mt-2">لَا رَجُلَ فِي الدَّارِ</p>
+          <p class="text-sm text-slate-600 text-center">Nashob tanpa tanwin</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-mubasyaroh" class="detail bg-white border-2 border-red-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-red-50 rounded-2xl p-2">تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ لَا</p>
+          <p>Laa langsung diikuti nakirohnya, tidak ada pemisah, dan laa tidak diulang. Isim laa nashob, tanwinnya dibuang.</p>
+          <p class="baris"><span><span class="arab text-2xl">لَا رَجُلَ فِي الدَّارِ</span>رَجُلَ isim laa nashob fathah, فِي الدَّارِ khobarnya</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لَا شَكَّ فِيهِ</span>tidak ada keraguan padanya. شَكَّ isim laa</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-orange-50 text-orange-800" onclick="buka('fashl',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-orange-500">2</span>
+          <div><p class="arab text-3xl font-bold">لَمْ تُبَاشِرْهَا</p>
+          <p class="font-extrabold">ADA PEMISAH</p></div></div>
+          <p class="arab text-3xl text-center mt-2">لَا فِي الدَّارِ رَجُلٌ</p>
+          <p class="text-sm text-slate-600 text-center">Wajib rofa', wajib diulang</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-fashl" class="detail bg-white border-2 border-orange-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-orange-50 rounded-2xl p-2">فَإِنْ لَمْ تُبَاشِرْهَا وَجَبَ الرَّفْعُ وَوَجَبَ تَكْرَارُ لَا</p>
+          <p>Kalau ada pemisah antara laa dan nakirohnya, wajib rofa' dan wajib mengulang laa.</p>
+          <p class="baris"><span><span class="arab text-2xl">لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ</span>di rumah tidak ada laki-laki dan tidak ada perempuan. Dua-duanya rofa' dhommah tanwin</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-rose-50 text-rose-800" onclick="buka('takrar',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-rose-500">3</span>
+          <div><p class="arab text-3xl font-bold">تَكَرَّرَتْ لَا</p>
+          <p class="font-extrabold">LAA DIULANG</p></div></div>
+          <p class="arab text-3xl text-center mt-2">لَا رَجُلَ وَلَا امْرَأَةَ</p>
+          <p class="text-sm text-slate-600 text-center">Boleh diamalkan, boleh dibatalkan</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-takrar" class="detail bg-white border-2 border-rose-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-rose-50 rounded-2xl p-2">فَإِنْ تَكَرَّرَتْ لَا جَازَ إِعْمَالُهَا وَإِلْغَاؤُهَا</p>
+          <p>Kalau laa diulang, boleh diamalkan, boleh dibatalkan.</p>
+          <p class="baris"><span><span class="arab text-2xl">لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ</span>diamalkan, nashob tanpa tanwin</span></p>
+          <p class="baris"><span><span class="arab text-2xl">لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ</span>dibatalkan, rofa' pakai tanwin</span></p>
+        </div>
+    </div>
+    </div>
+
+    <div class="bg-white border-2 border-red-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-red-900">TABEL RINGKASANNYA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-red-600 to-rose-600 text-white">
+          <th class="text-left rounded-tl-2xl">Keadaan</th><th>Contoh</th><th class="rounded-tr-2xl">Hukumnya</th></tr>
+        <tr class="border-b"><td class="text-left font-bold">Langsung bertemu</td>
+          <td class="arab text-xl">لَا رَجُلَ فِي الدَّارِ</td><td>Nashob tanpa tanwin</td></tr>
+        <tr class="border-b bg-red-50"><td class="text-left font-bold">Ada pemisah</td>
+          <td class="arab text-xl">لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ</td><td>Wajib rofa', wajib diulang</td></tr>
+        <tr class="bg-red-50"><td class="text-left font-bold">Laa diulang</td>
+          <td class="arab text-xl">لَا رَجُلَ وَلَا امْرَأَةَ</td><td>Boleh nashob atau rofa'</td></tr>
+      </table>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-red-50 border-2 border-red-300 rounded-3xl p-5">
+        <p class="arab text-3xl">لَا رَجُلَ فِي الدَّارِ</p>
+        <p class="font-bold text-red-700 mt-2">Laa nafi lil jinsi</p>
+        <p class="text-slate-500">Tidak ada seorang laki-laki pun. Isim laa nashob tanpa tanwin</p></div>
+      <div class="bg-sky-50 border-2 border-sky-300 rounded-3xl p-5">
+        <p class="arab text-3xl">لَيْسَ رَجُلٌ فِي الدَّارِ</p>
+        <p class="font-bold text-sky-700 mt-2">Laisa, Bab 8</p>
+        <p class="text-slate-500">Bukan seorang laki-laki di rumah. Isim laisa rofa' pakai tanwin</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-red-900 text-white p-6 text-center">
+    <p class="text-sm text-red-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('rajul',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-red-100" style="line-height:1.9">لَا رَجُلَ فِي الدَّارِ</span>
+        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Nashob</span></button>
+      <button onclick="kata('ilah',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-red-100" style="line-height:1.9">لَا إِلَهَ إِلَّا اللهُ</span>
+        <span class="block bg-rose-500 text-white text-xs font-bold rounded-full px-3 py-1">Isim laa</span></button>
+      <button onclick="kata('fashl',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-red-100" style="line-height:1.9">لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ</span>
+        <span class="block bg-orange-500 text-white text-xs font-bold rounded-full px-3 py-1">Wajib rofa'</span></button>
+      <button onclick="kata('takrar',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-red-100" style="line-height:1.9">لَا رَجُلٌ وَلَا امْرَأَةٌ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Dibatalkan</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Laa menashobkan nakiroh tanpa tanwin</p>
+  </div>
+</div>
+
+<a href="bab21.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 21: Munada</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+rajul:{warna:'text-red-600',latar:'bg-red-50',judul:'لَا رَجُلَ فِي الدَّارِ — Nashob tanpa tanwin',
+isi:`<p>Tidak ada seorang laki-laki pun di rumah.</p>
+<p class="mt-2">رَجُلَ isim laa, nashob fathah tanpa tanwin. فِي الدَّارِ khobarnya.</p>`},
+ilah:{warna:'text-rose-600',latar:'bg-rose-50',judul:'لَا إِلَهَ إِلَّا اللهُ — Isim laa',
+isi:`<p>Tidak ada tuhan selain Allah.</p>
+<p class="mt-2">إِلَهَ isim laa, nashob fathah tanpa tanwin. إِلَّا اللهُ istitsna', Bab 19.</p>`},
+fashl:{warna:'text-orange-600',latar:'bg-orange-50',judul:'لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ — Wajib rofa\'',
+isi:`<p>Di rumah tidak ada laki-laki dan tidak ada perempuan.</p>
+<p class="mt-2">Ada pemisah فِي الدَّارِ, jadi wajib rofa' dan wajib mengulang laa.</p>`},
+takrar:{warna:'text-amber-600',latar:'bg-amber-50',judul:'لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ — Dibatalkan',
+isi:`<p>Laa diulang, jadi boleh dibatalkan: rofa' pakai tanwin.</p>
+<p class="mt-2">Boleh juga diamalkan: لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ.</p>`}
+};
+</script>
+</body>
+</html>
