@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 14 Maf'ul Bih | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#7c2d12,#ea580c 55%,#d97706)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab14">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-orange-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-bullseye"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-orange-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الْمَفْعُولِ بِهِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">MAF'UL BIH</h1>
+      <p class="font-semibold text-slate-600">(Yang dikenai pekerjaan)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-orange-900 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 14</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-orange-300 rounded-3xl p-5 bg-orange-50/60">
+        <span class="bg-orange-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">الْمَفْعُولُ بِهِ</span></span>
+        <p class="arab text-2xl text-center mt-3">هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Maf'ul bih adalah isim yang nashob, yang pekerjaan itu terjadi padanya.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Fa'il yang melakukan, maf'ul bih yang dikenai. Cara mencarinya, tanya <strong>apa atau siapa yang di...</strong></p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">ضَرَبْتُ زَيْدًا</span><span>Saya memukul Zaid. Siapa yang dipukul? Zaid, nashob fathah</span></p>
+          <p class="baris"><span class="arab text-2xl">رَكِبْتُ الْفَرَسَ</span><span>Saya menaiki kuda. Apa yang dinaiki? Kuda, nashob fathah</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="arab text-3xl text-center font-bold text-slate-700">وَهُوَ قِسْمَانِ: ظَاهِرٌ، وَمُضْمَرٌ</p>
+    <p class="text-center font-extrabold text-lg text-slate-700 -mt-3">Maf'ul bih ada dua macam, <span class="text-orange-700">klik kotaknya</span></p>
+
+    <div class="grid lg:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-orange-50 text-orange-800" onclick="buka('dzohir',this)">
+          <p class="arab text-5xl font-bold">ظَاهِرٌ</p>
+          <p class="font-extrabold">MAF'UL BIH DZOHIR</p>
+          <p class="text-sm text-slate-600 mt-1">Kelihatan, berupa isim yang nyata.</p>
+          <p class="arab text-3xl text-center mt-2">ضَرَبْتُ زَيْدًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-dzohir" class="detail bg-white border-2 border-orange-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-orange-50 rounded-2xl p-2">فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ</p>
+          <p>Yang sudah disebutkan tadi, زَيْدًا dan الْفَرَسَ.</p>
+          <p class="baris"><span><span class="arab text-2xl">كَتَبْتُ الدَّرْسَ</span>saya menulis pelajaran</span></p>
+          <p class="baris"><span><span class="arab text-2xl">قَرَأْتُ الْكِتَابَ</span>saya membaca buku</span></p>
+          <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ الطَّالِبَيْنِ</span>saya melihat dua siswa, nashob ya' karena tatsniyah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">رَأَيْتُ الْمُسْلِمِينَ</span>saya melihat orang-orang Islam, nashob ya'</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-amber-50 text-amber-800" onclick="buka('mudhomar',this)">
+          <p class="arab text-5xl font-bold">مُضْمَرٌ</p>
+          <p class="font-extrabold">MAF'UL BIH MUDHOMAR</p>
+          <p class="text-sm text-slate-600 mt-1">Berupa dhomir. Ada dua macam lagi.</p>
+          <p class="arab text-3xl text-center mt-2">ضَرَبَنِي</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-mudhomar" class="detail bg-white border-2 border-amber-200 rounded-3xl p-5 mt-3 text-sm">
+          <p class="arab text-xl text-center bg-amber-50 rounded-2xl p-2">وَالْمُضْمَرُ قِسْمَانِ: مُتَّصِلٌ، وَمُنْفَصِلٌ</p>
+          <p class="mt-2"><strong>Muttashil</strong> nempel di belakang fi'ilnya: ضَرَبَنِي dia memukul saya.</p>
+          <p class="mt-2"><strong>Munfashil</strong> berdiri sendiri, pakai إِيَّا: إِيَّايَ ضَرَبَ saya yang dia pukul.</p>
+          <p class="mt-2 text-slate-500">Dua-duanya dua belas, tabelnya di bawah.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-orange-50 text-orange-800" onclick="buka('muttashil',this)">
+          <p class="arab text-5xl font-bold">مُتَّصِلٌ</p>
+          <p class="font-extrabold">MUTTASHIL, nempel</p>
+          <p class="text-sm text-slate-600 mt-1">Ada dua belas.</p>
+          <p class="arab text-3xl text-center mt-2">ضَرَبَنِي، ضَرَبَهُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik untuk 12 dhomirnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-muttashil" class="detail bg-white border-2 border-orange-200 rounded-3xl p-4 mt-3">
+          <p class="arab text-xl text-center bg-orange-50 rounded-2xl p-2">فَالْمُتَّصِلُ اثْنَا عَشَرَ</p>
+          <table class="text-sm text-center mt-3" id="tabel-muttashil"></table>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-yellow-50 text-yellow-800" onclick="buka('munfashil',this)">
+          <p class="arab text-5xl font-bold">مُنْفَصِلٌ</p>
+          <p class="font-extrabold">MUNFASHIL, berdiri sendiri</p>
+          <p class="text-sm text-slate-600 mt-1">Ada dua belas, semuanya pakai إِيَّا.</p>
+          <p class="arab text-3xl text-center mt-2">إِيَّايَ، إِيَّاهُ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik untuk 12 dhomirnya <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-munfashil" class="detail bg-white border-2 border-yellow-300 rounded-3xl p-4 mt-3">
+          <p class="arab text-xl text-center bg-yellow-50 rounded-2xl p-2">وَالْمُنْفَصِلُ اثْنَا عَشَرَ</p>
+          <table class="text-sm text-center mt-3" id="tabel-munfashil"></table>
+          <p class="bg-amber-50 border-2 border-dashed border-amber-300 rounded-2xl p-3 text-sm mt-3">
+            <strong class="text-amber-700">Perhatikan:</strong> munfashil dipakai kalau maf'ulnya didahulukan, untuk penegasan.
+            <span class="arab text-xl">إِيَّاكَ نَعْبُدُ</span> hanya kepada-Mu kami menyembah.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-4 text-center text-sm">
+      <div class="bg-emerald-50 border-2 border-emerald-300 rounded-3xl p-5">
+        <p class="arab text-3xl">ضَرَبَ زَيْدٌ عَمْرًا</p>
+        <p class="font-bold text-emerald-700 mt-2">Fa'il rofa'</p>
+        <p class="text-slate-500">Zaid memukul Amr. زَيْدٌ yang memukul, dhommah</p></div>
+      <div class="bg-orange-50 border-2 border-orange-300 rounded-3xl p-5">
+        <p class="arab text-3xl">ضَرَبَ زَيْدٌ عَمْرًا</p>
+        <p class="font-bold text-orange-700 mt-2">Maf'ul bih nashob</p>
+        <p class="text-slate-500">عَمْرًا yang dipukul, fathah</p></div>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-orange-900 text-white p-6 text-center">
+    <p class="text-sm text-orange-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('zaid',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-orange-100" style="line-height:1.9">ضَرَبْتُ زَيْدًا</span>
+        <span class="block bg-orange-500 text-white text-xs font-bold rounded-full px-3 py-1">Dzohir</span></button>
+      <button onclick="kata('faras',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-orange-100" style="line-height:1.9">رَكِبْتُ الْفَرَسَ</span>
+        <span class="block bg-amber-500 text-white text-xs font-bold rounded-full px-3 py-1">Dzohir</span></button>
+      <button onclick="kata('dhorobani',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-orange-100" style="line-height:1.9">ضَرَبَنِي</span>
+        <span class="block bg-red-500 text-white text-xs font-bold rounded-full px-3 py-1">Muttashil</span></button>
+      <button onclick="kata('dhorobahu',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-orange-100" style="line-height:1.9">ضَرَبَهُ</span>
+        <span class="block bg-rose-500 text-white text-xs font-bold rounded-full px-3 py-1">Muttashil</span></button>
+      <button onclick="kata('iyyaka',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-orange-100" style="line-height:1.9">إِيَّاكَ نَعْبُدُ</span>
+        <span class="block bg-yellow-600 text-white text-xs font-bold rounded-full px-3 py-1">Munfashil</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Maf'ul bih nashob, dzohir atau mudhomar</p>
+  </div>
+</div>
+
+<a href="bab15.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 15: Mashdar</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const muttashil = [
+['نِي','ضَرَبَنِي','Dia memukul saya'],['نَا','ضَرَبَنَا','Dia memukul kami'],
+['كَ','ضَرَبَكَ','Dia memukul kamu laki-laki'],['كِ','ضَرَبَكِ','Dia memukul kamu perempuan'],
+['كُمَا','ضَرَبَكُمَا','Dia memukul kalian berdua'],['كُمْ','ضَرَبَكُمْ','Dia memukul kalian laki-laki'],
+['كُنَّ','ضَرَبَكُنَّ','Dia memukul kalian perempuan'],['هُ','ضَرَبَهُ','Dia memukul dia laki-laki'],
+['هَا','ضَرَبَهَا','Dia memukul dia perempuan'],['هُمَا','ضَرَبَهُمَا','Dia memukul mereka berdua'],
+['هُمْ','ضَرَبَهُمْ','Dia memukul mereka laki-laki'],['هُنَّ','ضَرَبَهُنَّ','Dia memukul mereka perempuan']];
+const munfashil = [
+['إِيَّايَ','إِيَّايَ ضَرَبَ','Saya yang dia pukul'],['إِيَّانَا','إِيَّانَا ضَرَبَ','Kami yang dia pukul'],
+['إِيَّاكَ','إِيَّاكَ ضَرَبَ','Kamu laki-laki yang dia pukul'],['إِيَّاكِ','إِيَّاكِ ضَرَبَ','Kamu perempuan yang dia pukul'],
+['إِيَّاكُمَا','إِيَّاكُمَا ضَرَبَ','Kalian berdua yang dia pukul'],['إِيَّاكُمْ','إِيَّاكُمْ ضَرَبَ','Kalian laki-laki yang dia pukul'],
+['إِيَّاكُنَّ','إِيَّاكُنَّ ضَرَبَ','Kalian perempuan yang dia pukul'],['إِيَّاهُ','إِيَّاهُ ضَرَبَ','Dia laki-laki yang dia pukul'],
+['إِيَّاهَا','إِيَّاهَا ضَرَبَ','Dia perempuan yang dia pukul'],['إِيَّاهُمَا','إِيَّاهُمَا ضَرَبَ','Mereka berdua yang dia pukul'],
+['إِيَّاهُمْ','إِيَّاهُمْ ضَرَبَ','Mereka laki-laki yang dia pukul'],['إِيَّاهُنَّ','إِيَّاهُنَّ ضَرَبَ','Mereka perempuan yang dia pukul']];
+function tabel(id,data,warna){
+  document.getElementById(id).innerHTML =
+  `<tr class="bg-gradient-to-r from-${warna}-600 to-${warna}-500 text-white">
+   <th class="text-left rounded-tl-2xl">Dhomir</th><th>Contoh</th><th class="rounded-tr-2xl">Artinya</th></tr>` +
+  data.map((d,i)=>`<tr class="${i%2?'bg-orange-50':''} border-b">
+   <td class="arab text-lg">${d[0]}</td><td class="arab text-xl">${d[1]}</td>
+   <td class="text-left">${d[2]}</td></tr>`).join('');
+}
+tabel('tabel-muttashil',muttashil,'orange');
+tabel('tabel-munfashil',munfashil,'yellow');
+
+const isiKata = {
+zaid:{warna:'text-orange-600',latar:'bg-orange-50',judul:'ضَرَبْتُ زَيْدًا — Maf\'ul bih dzohir',
+isi:`<p>Saya memukul Zaid. Siapa yang dipukul? Zaid.</p>
+<p class="mt-2">زَيْدًا maf'ul bih dzohir, nashob fathah. Fa'ilnya تُ, saya.</p>`},
+faras:{warna:'text-amber-600',latar:'bg-amber-50',judul:'رَكِبْتُ الْفَرَسَ — Maf\'ul bih dzohir',
+isi:`<p>Saya menaiki kuda. Apa yang dinaiki? Kuda.</p>
+<p class="mt-2">الْفَرَسَ maf'ul bih dzohir, nashob fathah.</p>`},
+dhorobani:{warna:'text-red-600',latar:'bg-red-50',judul:'ضَرَبَنِي — Maf\'ul bih muttashil',
+isi:`<p>Dia memukul saya. Maf'ul bihnya نِي, nempel di belakang fi'ilnya.</p>
+<p class="mt-2">Fa'ilnya tersembunyi, dia.</p>`},
+dhorobahu:{warna:'text-rose-600',latar:'bg-rose-50',judul:'ضَرَبَهُ — Maf\'ul bih muttashil',
+isi:`<p>Dia memukul dia. Maf'ul bihnya هُ.</p>
+<p class="mt-2">Bandingkan ضَرَبَ dia memukul, fa'ilnya tersembunyi. Ditambah هُ jadi ada yang dipukul.</p>`},
+iyyaka:{warna:'text-yellow-700',latar:'bg-yellow-50',judul:'إِيَّاكَ نَعْبُدُ — Maf\'ul bih munfashil',
+isi:`<p>Hanya kepada-Mu kami menyembah. إِيَّاكَ maf'ul bih munfashil, didahulukan untuk penegasan.</p>
+<p class="mt-2">Kalau biasa saja: نَعْبُدُكَ kami menyembah-Mu.</p>`}
+};
+</script>
+</body>
+</html>
