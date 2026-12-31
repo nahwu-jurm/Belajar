@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan Soal | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:36px 16px 28px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#7c2d12,#ea580c 55%,#b45309)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#7c2d12;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.pilihan{display:block;width:100%;text-align:left;background:#fff;border:2px solid #fed7aa;
+border-radius:1rem;padding:12px 16px;font-weight:600;transition:.2s}
+.pilihan:hover{border-color:#ea580c;background:#fff7ed}
+.pilihan.benar{background:#dcfce7;border-color:#16a34a;color:#14532d}
+.pilihan.salah{background:#fee2e2;border-color:#dc2626;color:#7f1d1d}
+.pilihan:disabled{cursor:default}
+</style>
+</head>
+<body data-halaman="latihan">
+
+<div id="kepala-web"></div>
+
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+
+  <div class="kepala-poster">
+    <p class="text-amber-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-pen-to-square"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-amber-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">التَّدْرِيبَاتُ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">LATIHAN SOAL</h1>
+      <p class="font-semibold text-slate-600">(20 soal, awal kitab sampai Bab 24)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-orange-700 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">KLIK JAWABANNYA</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="sticky top-20 z-40 bg-white/95 backdrop-blur border-2 border-orange-200 rounded-full px-5 py-3 flex items-center gap-3 shadow">
+      <span class="font-extrabold text-orange-700">Skor: <span id="skor">0</span>/20</span>
+      <div class="flex-1 h-3 bg-orange-100 rounded-full overflow-hidden">
+        <div id="bar" class="h-full bg-gradient-to-r from-orange-500 to-amber-400 rounded-full" style="width:0%"></div>
+      </div>
+      <span id="terjawab" class="text-sm font-semibold text-slate-500">0 terjawab</span>
+    </div>
+
+    <div id="daftar-soal" class="space-y-5"></div>
+
+    <div id="hasil" class="hidden text-center border-2 border-dashed border-orange-300 rounded-3xl p-6 bg-orange-50">
+      <p class="arab text-4xl font-bold text-orange-700">بَارَكَ اللهُ فِيكَ</p>
+      <p id="hasil-teks" class="font-bold text-slate-700 mt-2"></p>
+      <button onclick="location.reload()" class="mt-4 bg-gradient-to-r from-orange-500 to-amber-500 text-white font-bold px-6 py-3 rounded-full shadow-lg">Ulangi Latihan</button>
+    </div>
+  </div>
+
+</div>
+</main>
+
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const SOAL = [
+{bab:'Awal Kitab', soal:'Kalam itu tersusun dari apa saja?', arab:'الْكَلَامُ هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ',
+ pilihan:['Isim, fi\'il, harf','Rofa\', nashob, khofadh','Madhi, mudhori\', amr','Mubtada\' dan khobar'], benar:0,
+ jelas:'Bagian-bagian kalam ada tiga: isim, fi\'il, dan harf.'},
+
+{bab:'Awal Kitab', soal:'Kata فِي termasuk apa?', arab:'فِي',
+ pilihan:['Isim','Fi\'il','Harf','Fa\'il'], benar:2,
+ jelas:'فِي harf jar, artinya di dalam. Tanda harf: tidak bisa menerima tanda isim dan tanda fi\'il.'},
+
+{bab:'Bab 1', soal:'I\'rab itu ada berapa?', arab:'الْإِعْرَابُ',
+ pilihan:['Dua','Tiga','Empat','Tujuh'], benar:2,
+ jelas:'I\'rab ada empat: rofa\', nashob, khofadh, dan jazm.'},
+
+{bab:'Bab 2', soal:'Jama\' mudzakkar salim rofa\'nya dengan apa?', arab:'الْمُسْلِمُونَ',
+ pilihan:['Dhommah','Wawu','Alif','Nun'], benar:1,
+ jelas:'Jama\' mudzakkar salim rofa\' dengan wawu, nashob dan khofadh dengan ya\'.'},
+
+{bab:'Bab 2', soal:'Asma\'ul khomsah nashobnya dengan apa?', arab:'رَأَيْتُ أَبَاكَ',
+ pilihan:['Dhommah','Wawu','Alif','Ya\''], benar:2,
+ jelas:'Asma\'ul khomsah: rofa\' dengan wawu, nashob dengan alif, khofadh dengan ya\'.'},
+
+{bab:'Bab 3', soal:'Fi\'il mudhori\' yang kemasukan لَمْ menjadi apa?', arab:'لَمْ يَكْتُبْ',
+ pilihan:['Rofa\'','Nashob','Khofadh','Jazm'], benar:3,
+ jelas:'لَمْ termasuk amil jazm. Tanda jazmnya sukun.'},
+
+{bab:'Bab 4', soal:'Isim yang rofa\' ada berapa?', arab:'مَرْفُوعَاتُ الْأَسْمَاءِ',
+ pilihan:['Tiga','Empat','Tujuh','Lima belas'], benar:2,
+ jelas:'Marfu\'atul asma\' ada tujuh: fa\'il, na\'ibul fa\'il, mubtada\', khobar, isim kana, khobar inna, dan tabi\' yang rofa\'.'},
+
+{bab:'Bab 5', soal:'Pada kalimat ini, mana fa\'ilnya?', arab:'كَتَبَ زَيْدٌ الدَّرْسَ',
+ pilihan:['كَتَبَ','زَيْدٌ','الدَّرْسَ','Tidak ada'], benar:1,
+ jelas:'زَيْدٌ fa\'il, isim rofa\' yang disebut sesudah fi\'ilnya. الدَّرْسَ maf\'ul bih.'},
+
+{bab:'Bab 6', soal:'Kalimat ini fi\'ilnya majhul, mana na\'ibul fa\'ilnya?', arab:'كُتِبَ الدَّرْسُ',
+ pilihan:['كُتِبَ','الدَّرْسُ','Dhomir tersembunyi','Tidak ada'], benar:1,
+ jelas:'الدَّرْسُ asalnya maf\'ul bih, lalu fa\'ilnya dibuang, maka dia rofa\' menjadi na\'ibul fa\'il.'},
+
+{bab:'Bab 7', soal:'Mana khobarnya?', arab:'زَيْدٌ قَائِمٌ',
+ pilihan:['زَيْدٌ','قَائِمٌ','Dua-duanya','Tidak ada'], benar:1,
+ jelas:'زَيْدٌ mubtada\', قَائِمٌ khobar. Dua-duanya rofa\' dhommah.'},
+
+{bab:'Bab 8', soal:'Kana menashobkan apa?', arab:'كَانَ زَيْدٌ قَائِمًا',
+ pilihan:['Isimnya','Khobarnya','Dua-duanya','Tidak ada'], benar:1,
+ jelas:'Kana merofa\'kan isim dan menashobkan khobar. Kebalikan inna.'},
+
+{bab:'Bab 8', soal:'Inna menashobkan apa?', arab:'إِنَّ زَيْدًا قَائِمٌ',
+ pilihan:['Isimnya','Khobarnya','Dua-duanya','Tidak ada'], benar:0,
+ jelas:'Inna menashobkan isim dan merofa\'kan khobar.'},
+
+{bab:'Bab 9', soal:'Mana na\'atnya?', arab:'جَاءَ زَيْدٌ الْعَالِمُ',
+ pilihan:['جَاءَ','زَيْدٌ','الْعَالِمُ','Tidak ada'], benar:2,
+ jelas:'الْعَالِمُ na\'at, mengikuti man\'utnya زَيْدٌ dalam rofa\', ma\'rifat, mudzakkar, dan mufrod.'},
+
+{bab:'Bab 10', soal:'Huruf athof ada berapa?', arab:'حُرُوفُ الْعَطْفِ',
+ pilihan:['Tiga','Empat','Sepuluh','Lima belas'], benar:2,
+ jelas:'Huruf athof ada sepuluh: wawu, fa\', tsumma, aw, am, imma, bal, la, lakin, hatta.'},
+
+{bab:'Bab 14', soal:'Mana maf\'ul bihnya?', arab:'ضَرَبْتُ زَيْدًا',
+ pilihan:['ضَرَبْتُ','التَّاءُ','زَيْدًا','Tidak ada'], benar:2,
+ jelas:'زَيْدًا maf\'ul bih, nashob fathah. Ta\' pada ضَرَبْتُ itu fa\'ilnya.'},
+
+{bab:'Bab 17', soal:'Mana halnya?', arab:'جَاءَ زَيْدٌ رَاكِبًا',
+ pilihan:['جَاءَ','زَيْدٌ','رَاكِبًا','Tidak ada'], benar:2,
+ jelas:'رَاكِبًا hal, isim nashob yang menjelaskan keadaan fa\'il. Ditanya dengan bagaimana.'},
+
+{bab:'Bab 19', soal:'Mana mustatsnanya?', arab:'قَامَ الْقَوْمُ إِلَّا زَيْدًا',
+ pilihan:['قَامَ','الْقَوْمُ','إِلَّا','زَيْدًا'], benar:3,
+ jelas:'زَيْدًا mustatsna, nashob karena kalamnya tam mujab. الْقَوْمُ mustatsna minhu.'},
+
+{bab:'Bab 20', soal:'Isim laa pada kalimat ini hukumnya apa?', arab:'لَا رَجُلَ فِي الدَّارِ',
+ pilihan:['Rofa\' dhommah','Nashob fathah','Mabni atas fathah','Khofadh kasroh'], benar:2,
+ jelas:'Isim laa yang mufrod mabni atas fathah. Khobarnya فِي الدَّارِ.'},
+
+{bab:'Bab 21', soal:'Munada yang mufrod alam hukumnya apa?', arab:'يَا زَيْدُ',
+ pilihan:['Nashob fathah','Mabni atas dhommah','Rofa\' dhommah','Khofadh kasroh'], benar:1,
+ jelas:'Munada mufrod alam mabni atas dhommah, kedudukannya nashob.'},
+
+{bab:'Bab 24', soal:'Isim yang khofadh ada berapa?', arab:'مَخْفُوضَاتُ الْأَسْمَاءِ',
+ pilihan:['Tiga','Empat','Tujuh','Lima belas'], benar:0,
+ jelas:'Makhfudhat ada tiga: khofadh dengan harf, khofadh dengan idhofah, dan tabi\' yang khofadh.'}
+];
+
+let skor = 0, terjawab = 0;
+
+document.getElementById('daftar-soal').innerHTML = SOAL.map(function(s, i) {
+  return '<div class="bg-white rounded-3xl p-5 shadow border-t-4 border-orange-400">' +
+    '<span class="bg-orange-600 text-white text-xs font-bold px-3 py-1 rounded-full">Soal ' + (i+1) + ' · ' + s.bab + '</span>' +
+    '<p class="arab text-3xl text-center my-4">' + s.arab + '</p>' +
+    '<p class="font-bold text-slate-800 mb-3">' + s.soal + '</p>' +
+    '<div class="space-y-2">' +
+      s.pilihan.map(function(p, j) {
+        return '<button class="pilihan" onclick="jawab(this,' + i + ',' + j + ')">' +
+          'ABCD'[j] + '. ' + p + '</button>';
+      }).join('') +
+    '</div>' +
+    '<div id="jelas-' + i + '" class="hidden mt-3 bg-amber-50 border-2 border-amber-200 rounded-2xl p-4 text-sm"></div>' +
+  '</div>';
+}).join('');
+
+function jawab(el, i, j) {
+  const s = SOAL[i];
+  const tombol = el.parentElement.querySelectorAll('.pilihan');
+  tombol.forEach(function(b) { b.disabled = true; });
+  tombol[s.benar].classList.add('benar');
+  if (j === s.benar) {
+    skor++;
+  } else {
+    el.classList.add('salah');
+  }
+  terjawab++;
+  const kotak = document.getElementById('jelas-' + i);
+  kotak.classList.remove('hidden');
+  kotak.innerHTML = '<b>' + (j === s.benar ? 'Benar. ' : 'Kurang tepat. ') + '</b>' + s.jelas;
+
+  document.getElementById('skor').textContent = skor;
+  document.getElementById('terjawab').textContent = terjawab + ' terjawab';
+  document.getElementById('bar').style.width = (terjawab / SOAL.length * 100) + '%';
+
+  if (terjawab === SOAL.length) {
+    const hasil = document.getElementById('hasil');
+    hasil.classList.remove('hidden');
+    let pesan = 'Skor kamu ' + skor + ' dari ' + SOAL.length + '. ';
+    if (skor === SOAL.length) pesan += 'Sempurna, semua benar.';
+    else if (skor >= 16) pesan += 'Bagus sekali, tinggal sedikit lagi.';
+    else if (skor >= 11) pesan += 'Sudah lumayan, ulangi bab yang salah ya.';
+    else pesan += 'Tidak apa-apa, baca lagi babnya lalu coba lagi.';
+    document.getElementById('hasil-teks').textContent = pesan;
+    hasil.scrollIntoView({behavior:'smooth'});
+  }
+}
+</script>
+</body>
+</html>
