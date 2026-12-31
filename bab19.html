@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bab 19 Istitsna' | Ajurrumiyyah</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css?v=3">
+<style>
+.poster{border-radius:2rem;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.18);background:#fffdf4;border:3px solid #f3e5c3}
+.kepala-poster{position:relative;text-align:center;color:#fff;padding:34px 16px 26px;
+background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.25),transparent 40%),
+linear-gradient(135deg,#0c4a6e,#0284c7 55%,#2563eb)}
+.kepala-poster::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:22px;
+background:#fffdf4;border-radius:50% 50% 0 0/100% 100% 0 0}
+.judul-putih{display:inline-block;background:#fff8e7;color:#0c4a6e;border-radius:1.4rem;
+padding:10px 26px;box-shadow:0 8px 20px rgba(0,0,0,.25)}
+.kotak-jenis{border-radius:1.4rem;padding:18px;cursor:pointer;transition:.25s;border:2px solid transparent}
+.kotak-jenis:hover{transform:translateY(-4px);box-shadow:0 16px 28px rgba(0,0,0,.15)}
+.kotak-jenis.terbuka{border-color:currentColor}
+.detail{display:none}.detail.muncul{display:block;animation:naik .45s ease both}
+.nomor{width:28px;height:28px;border-radius:50%;color:#fff;font-weight:800;font-size:14px;
+display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.putar{transition:.3s}.terbuka .putar{transform:rotate(180deg)}
+.baris{display:flex;gap:10px;align-items:flex-start;background:#f8fafc;border-radius:1rem;padding:10px 12px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:10px 6px}
+</style>
+</head>
+<body data-halaman="bab19">
+<div id="kepala-web"></div>
+<main class="max-w-5xl mx-auto px-3 sm:px-4 py-6 space-y-6">
+<div class="poster naik">
+  <div class="kepala-poster">
+    <p class="text-sky-200 text-sm"><i class="fa-solid fa-star"></i> <i class="fa-solid fa-user-minus"></i> <i class="fa-solid fa-star"></i></p>
+    <p class="arab text-6xl sm:text-7xl font-bold text-sky-100" style="text-shadow:0 3px 0 rgba(0,0,0,.25)">بَابُ الِاسْتِثْنَاءِ</p>
+    <div class="judul-putih mt-2">
+      <h1 class="font-extrabold text-2xl sm:text-4xl tracking-wide">ISTITSNA'</h1>
+      <p class="font-semibold text-slate-600">(Pengecualian, kecuali)</p>
+    </div>
+    <p class="relative z-10 inline-block bg-sky-950 text-white text-xs sm:text-sm font-bold px-5 py-1.5 rounded-full mt-4 shadow">ILMU NAHWU &middot; BAB 19</p>
+  </div>
+
+  <div class="p-4 sm:p-6 space-y-5">
+    <div class="grid md:grid-cols-2 gap-4">
+      <div class="border-2 border-dashed border-sky-300 rounded-3xl p-5 bg-sky-50/60">
+        <span class="bg-sky-700 text-white font-bold px-4 py-1 rounded-xl"><span class="arab text-xl">حُرُوفُ الِاسْتِثْنَاءِ</span></span>
+        <p class="arab text-2xl text-center mt-3">ثَمَانِيَةٌ، وَهِيَ: إِلَّا، وَغَيْرُ، وَسِوَى، وَسُوَى، وَسَوَاءٌ، وَخَلَا، وَعَدَا، وَحَاشَا</p>
+        <p class="text-sm text-slate-600 text-center mt-2">Huruf istitsna' ada delapan.</p>
+      </div>
+      <div class="rounded-3xl p-5 bg-amber-50 border-2 border-amber-200">
+        <p class="font-bold text-amber-700"><i class="fa-solid fa-lightbulb"></i> Penjelasan mudahnya:</p>
+        <p class="text-sm text-slate-600 mt-1">Istitsna' itu mengecualikan. Yang dikecualikan namanya mustatsna, yang dikecualikan darinya namanya mustatsna minhu.</p>
+        <div class="space-y-2 mt-3 text-sm">
+          <p class="baris"><span class="arab text-2xl">قَامَ الْقَوْمُ إِلَّا زَيْدًا</span><span>Kaum itu berdiri kecuali Zaid. زَيْدًا mustatsna, nashob</span></p>
+          <p class="baris"><span class="arab text-2xl">خَرَجَ النَّاسُ إِلَّا عَمْرًا</span><span>Orang-orang keluar kecuali Amr</span></p>
+        </div>
+      </div>
+    </div>
+
+    <p class="text-center font-extrabold text-lg text-slate-700">Mustatsna dengan إِلَّا ada tiga keadaan, <span class="text-sky-700">klik kotaknya</span></p>
+
+    <div class="grid lg:grid-cols-3 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-sky-50 text-sky-800" onclick="buka('mujab',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-sky-500">1</span>
+          <div><p class="arab text-3xl font-bold">تَامٌّ مُوجَبٌ</p>
+          <p class="font-extrabold">SEMPURNA DAN POSITIF</p></div></div>
+          <p class="arab text-3xl text-center mt-2">قَامَ الْقَوْمُ إِلَّا زَيْدًا</p>
+          <p class="text-sm text-slate-600 text-center">Wajib nashob</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-mujab" class="detail bg-white border-2 border-sky-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-sky-50 rounded-2xl p-2">فَالْمُسْتَثْنَى بِإِلَّا يُنْصَبُ إِذَا كَانَ الْكَلَامُ تَامًّا مُوجَبًا</p>
+          <p>Mustatsna minhu disebut, dan tidak ada kata tidak. Maka mustatsnanya wajib nashob.</p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ الْقَوْمُ إِلَّا زَيْدًا</span>زَيْدًا nashob fathah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">خَرَجَ النَّاسُ إِلَّا عَمْرًا</span>عَمْرًا nashob fathah</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-blue-50 text-blue-800" onclick="buka('manfi',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-blue-500">2</span>
+          <div><p class="arab text-3xl font-bold">مَنْفِيٌّ تَامٌّ</p>
+          <p class="font-extrabold">SEMPURNA TAPI NEGATIF</p></div></div>
+          <p class="arab text-3xl text-center mt-2">مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ</p>
+          <p class="text-sm text-slate-600 text-center">Boleh badal, boleh nashob</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-manfi" class="detail bg-white border-2 border-blue-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-blue-50 rounded-2xl p-2">وَإِنْ كَانَ الْكَلَامُ مَنْفِيًّا تَامًّا جَازَ فِيهِ الْبَدَلُ وَالنَّصْبُ عَلَى الِاسْتِثْنَاءِ</p>
+          <p>Mustatsna minhu disebut, tapi ada kata tidak. Boleh dua cara.</p>
+          <p class="baris"><span><span class="arab text-2xl">مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ</span>badal, ikut rofa' seperti الْقَوْمُ</span></p>
+          <p class="baris"><span><span class="arab text-2xl">مَا قَامَ الْقَوْمُ إِلَّا زَيْدًا</span>nashob karena istitsna'</span></p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-indigo-50 text-indigo-800" onclick="buka('naqish',this)">
+          <div class="flex gap-3 items-start"><span class="nomor bg-indigo-500">3</span>
+          <div><p class="arab text-3xl font-bold">نَاقِصٌ</p>
+          <p class="font-extrabold">TIDAK SEMPURNA</p></div></div>
+          <p class="arab text-3xl text-center mt-2">مَا قَامَ إِلَّا زَيْدٌ</p>
+          <p class="text-sm text-slate-600 text-center">Menurut amilnya</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-naqish" class="detail bg-white border-2 border-indigo-200 rounded-3xl p-5 mt-3 text-sm space-y-2">
+          <p class="arab text-xl text-center bg-indigo-50 rounded-2xl p-2">وَإِنْ كَانَ الْكَلَامُ نَاقِصًا كَانَ عَلَى حَسَبِ الْعَوَامِلِ</p>
+          <p>Mustatsna minhunya tidak disebut. إِلَّا dianggap tidak ada, i'rabnya menurut kedudukannya.</p>
+          <p class="baris"><span><span class="arab text-2xl">مَا قَامَ إِلَّا زَيْدٌ</span>زَيْدٌ fa'il, rofa' dhommah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">مَا ضَرَبْتُ إِلَّا زَيْدًا</span>زَيْدًا maf'ul bih, nashob fathah</span></p>
+          <p class="baris"><span><span class="arab text-2xl">مَا مَرَرْتُ إِلَّا بِزَيْدٍ</span>زَيْدٍ sesudah huruf jar, khofadh kasroh</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-4 items-start">
+      <div>
+        <div class="kotak-jenis bg-cyan-50 text-cyan-800" onclick="buka('ghairu',this)">
+          <p class="arab text-4xl font-bold">غَيْرُ، سِوَى، سُوَى، سَوَاءٌ</p>
+          <p class="font-extrabold">GHOIRU DAN SAUDARANYA</p>
+          <p class="text-sm text-slate-600 mt-1">Mustatsnanya majrur, tidak boleh lain.</p>
+          <p class="arab text-3xl text-center mt-2">قَامَ الْقَوْمُ غَيْرَ زَيْدٍ</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-ghairu" class="detail bg-white border-2 border-cyan-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-cyan-50 rounded-2xl p-2">وَالْمُسْتَثْنَى بِغَيْرِ، وَسِوَى، وَسُوَى، وَسَوَاءٍ، مَجْرُورٌ لَا غَيْرُ</p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ الْقَوْمُ غَيْرَ زَيْدٍ</span>زَيْدٍ majrur kasroh, mudhof ilaih</span></p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ الْقَوْمُ سِوَى زَيْدٍ</span>زَيْدٍ majrur kasroh</span></p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ الْقَوْمُ سَوَاءَ زَيْدٍ</span>زَيْدٍ majrur kasroh</span></p>
+          <p class="bg-cyan-50 rounded-2xl p-3">غَيْرُ-nya sendiri yang mengambil i'rab mustatsna: غَيْرَ nashob fathah.</p>
+        </div>
+      </div>
+
+      <div>
+        <div class="kotak-jenis bg-teal-50 text-teal-800" onclick="buka('khala',this)">
+          <p class="arab text-4xl font-bold">خَلَا، عَدَا، حَاشَا</p>
+          <p class="font-extrabold">KHOLA, 'ADA, HASYA</p>
+          <p class="text-sm text-slate-600 mt-1">Boleh nashob, boleh jar.</p>
+          <p class="arab text-3xl text-center mt-2">قَامَ الْقَوْمُ خَلَا زَيْدًا</p>
+          <p class="text-center font-bold text-sm mt-2">Klik <i class="fa-solid fa-chevron-down putar"></i></p>
+        </div>
+        <div id="detail-khala" class="detail bg-white border-2 border-teal-200 rounded-3xl p-5 mt-3 space-y-2 text-sm">
+          <p class="arab text-xl text-center bg-teal-50 rounded-2xl p-2">وَالْمُسْتَثْنَى بِخَلَا، وَعَدَا، وَحَاشَا، يَجُوزُ نَصْبُهُ وَجَرُّهُ</p>
+          <p class="baris"><span><span class="arab text-2xl">قَامَ الْقَوْمُ خَلَا زَيْدًا، وَزَيْدٍ</span>boleh زَيْدًا nashob, boleh زَيْدٍ jar</span></p>
+          <p class="baris"><span><span class="arab text-2xl">عَدَا عَمْرًا، وَعَمْرٍو</span>boleh عَمْرًا, boleh عَمْرٍو</span></p>
+          <p class="baris"><span><span class="arab text-2xl">حَاشَا بَكْرًا، وَبَكْرٍ</span>boleh بَكْرًا, boleh بَكْرٍ</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="bg-white border-2 border-sky-200 rounded-3xl p-4 sm:p-5">
+      <p class="text-center font-extrabold text-sky-900">TABEL RINGKASANNYA</p>
+      <table class="text-sm text-center mt-3">
+        <tr class="bg-gradient-to-r from-sky-600 to-blue-600 text-white">
+          <th class="text-left rounded-tl-2xl">Keadaan</th><th>Contoh</th><th class="rounded-tr-2xl">I'rab mustatsna</th></tr>
+        <tr class="border-b"><td class="text-left font-bold">Sempurna positif</td>
+          <td class="arab text-xl">قَامَ الْقَوْمُ إِلَّا زَيْدًا</td><td>Wajib nashob</td></tr>
+        <tr class="border-b bg-sky-50"><td class="text-left font-bold">Sempurna negatif</td>
+          <td class="arab text-xl">مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ</td><td>Boleh badal atau nashob</td></tr>
+        <tr class="border-b"><td class="text-left font-bold">Tidak sempurna</td>
+          <td class="arab text-xl">مَا قَامَ إِلَّا زَيْدٌ</td><td>Menurut amilnya</td></tr>
+        <tr class="border-b bg-sky-50"><td class="text-left font-bold">Ghoiru, siwa</td>
+          <td class="arab text-xl">غَيْرَ زَيْدٍ</td><td>Majrur saja</td></tr>
+        <tr class="bg-sky-50"><td class="text-left font-bold">Khola, 'ada, hasya</td>
+          <td class="arab text-xl">خَلَا زَيْدًا</td><td>Boleh nashob atau jar</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <div class="bg-gradient-to-r from-slate-900 to-sky-900 text-white p-6 text-center">
+    <p class="text-sm text-sky-200">Klik kalimatnya:</p>
+    <div class="flex flex-wrap justify-center gap-2 mt-4" dir="rtl">
+      <button onclick="kata('mujab',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-sky-100" style="line-height:1.9">قَامَ الْقَوْمُ إِلَّا زَيْدًا</span>
+        <span class="block bg-sky-500 text-white text-xs font-bold rounded-full px-3 py-1">Wajib nashob</span></button>
+      <button onclick="kata('manfi',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-sky-100" style="line-height:1.9">مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ</span>
+        <span class="block bg-blue-500 text-white text-xs font-bold rounded-full px-3 py-1">Badal</span></button>
+      <button onclick="kata('naqish',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-sky-100" style="line-height:1.9">مَا قَامَ إِلَّا زَيْدٌ</span>
+        <span class="block bg-indigo-500 text-white text-xs font-bold rounded-full px-3 py-1">Menurut amil</span></button>
+      <button onclick="kata('ghairu',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-sky-100" style="line-height:1.9">قَامَ الْقَوْمُ غَيْرَ زَيْدٍ</span>
+        <span class="block bg-cyan-600 text-white text-xs font-bold rounded-full px-3 py-1">Majrur</span></button>
+      <button onclick="kata('khala',this)" class="kata-btn rounded-3xl px-5 py-2 transition hover:bg-white/10">
+        <span class="arab block text-4xl font-bold text-sky-100" style="line-height:1.9">قَامَ الْقَوْمُ خَلَا زَيْدًا</span>
+        <span class="block bg-teal-500 text-white text-xs font-bold rounded-full px-3 py-1">Boleh dua</span></button>
+    </div>
+    <div id="penjelasan-kata" class="hidden text-left bg-white text-slate-800 rounded-3xl p-5 mt-5 shadow-xl"></div>
+    <p class="bg-amber-300 text-amber-950 font-bold rounded-2xl px-5 py-3 mt-5 inline-block">Huruf istitsna' ada delapan</p>
+  </div>
+</div>
+
+<a href="bab20.html" class="block text-center w-full bg-gradient-to-r from-emerald-500 to-teal-600 text-white font-bold py-4 rounded-full text-lg shadow-xl kartu">Lanjut Bab 20: Laa</a>
+</main>
+<div id="kaki-web"></div>
+
+<script src="app.js"></script>
+<script>
+const isiKata = {
+mujab:{warna:'text-sky-700',latar:'bg-sky-50',judul:'قَامَ الْقَوْمُ إِلَّا زَيْدًا — Wajib nashob',
+isi:`<p>Kaum itu berdiri kecuali Zaid. Kalamnya sempurna dan positif.</p>
+<p class="mt-2">زَيْدًا mustatsna, wajib nashob fathah.</p>`},
+manfi:{warna:'text-blue-700',latar:'bg-blue-50',judul:'مَا قَامَ الْقَوْمُ إِلَّا زَيْدٌ — Boleh badal',
+isi:`<p>Kaum itu tidak berdiri kecuali Zaid. Sempurna tapi negatif.</p>
+<p class="mt-2">Boleh زَيْدٌ badal ikut rofa', boleh زَيْدًا nashob istitsna'.</p>`},
+naqish:{warna:'text-indigo-600',latar:'bg-indigo-50',judul:'مَا قَامَ إِلَّا زَيْدٌ — Menurut amilnya',
+isi:`<p>Tidak ada yang berdiri kecuali Zaid. Mustatsna minhunya tidak disebut.</p>
+<p class="mt-2">زَيْدٌ fa'il, rofa' dhommah. إِلَّا dianggap tidak ada.</p>`},
+ghairu:{warna:'text-cyan-700',latar:'bg-cyan-50',judul:'قَامَ الْقَوْمُ غَيْرَ زَيْدٍ — Majrur',
+isi:`<p>Kaum itu berdiri selain Zaid.</p>
+<p class="mt-2">زَيْدٍ majrur kasroh, mudhof ilaih. غَيْرَ yang nashob.</p>`},
+khala:{warna:'text-teal-700',latar:'bg-teal-50',judul:'قَامَ الْقَوْمُ خَلَا زَيْدًا — Boleh dua',
+isi:`<p>Kaum itu berdiri kecuali Zaid.</p>
+<p class="mt-2">Boleh زَيْدًا nashob, boleh زَيْدٍ jar.</p>`}
+};
+</script>
+</body>
+</html>
