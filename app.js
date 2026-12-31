@@ -53,6 +53,31 @@ function buka(nama, el) {
   if (el) el.classList.toggle("terbuka");
 }
 
+function kata(nama, el) {
+  const kotak = document.getElementById("penjelasan-kata");
+  if (!kotak || typeof isiKata === "undefined" || !isiKata[nama]) return;
+
+  document.querySelectorAll(".kata-btn").forEach(function (b) {
+    b.classList.remove("bg-white/20", "ring-2", "ring-amber-300");
+  });
+
+  if (kotak.dataset.aktif === nama && !kotak.classList.contains("hidden")) {
+    kotak.classList.add("hidden");
+    kotak.dataset.aktif = "";
+    return;
+  }
+
+  const d = isiKata[nama];
+  kotak.dataset.aktif = nama;
+  kotak.className = "text-left rounded-3xl p-5 mt-5 shadow-xl " + d.latar;
+  kotak.innerHTML =
+    '<p class="arab text-3xl font-bold ' + d.warna + '">' + d.judul + "</p>" +
+    '<div class="text-slate-700 mt-2">' + d.isi + "</div>";
+
+  if (el) el.classList.add("bg-white/20", "ring-2", "ring-amber-300");
+  kotak.scrollIntoView({ behavior: "smooth", block: "nearest" });
+}
+
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js");
 }
